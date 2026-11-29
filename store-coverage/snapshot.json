@@ -3,7 +3,7 @@
     {
       "name": "A.P.C.",
       "status": "monitored",
-      "checkpoint": "2026-11-28",
+      "checkpoint": "2026-11-29",
       "unit": "variants",
       "total": 6619,
       "cached": 1236,
@@ -232,8 +232,8 @@
       "fields": {
         "color": 2109,
         "category": 1950,
-        "named": 1923,
-        "composition": 1798,
+        "named": null,
+        "composition": null,
         "size": 2060,
         "price": 2193,
         "currency": 2193,
@@ -298,7 +298,7 @@
     {
       "name": "Rains",
       "status": "monitored",
-      "checkpoint": "2026-11-28",
+      "checkpoint": "2026-11-29",
       "unit": "variants",
       "total": 2551,
       "cached": 286,
@@ -347,7 +347,7 @@
     {
       "name": "Sandro",
       "status": "monitored",
-      "checkpoint": "2026-11-24",
+      "checkpoint": "2026-11-29",
       "unit": "variants",
       "total": 593,
       "cached": null,
@@ -357,11 +357,11 @@
         "color": 593,
         "category": 450,
         "named": 555,
-        "composition": null,
+        "composition": 555,
         "size": 0,
-        "price": 591,
-        "currency": 591,
-        "sale": 591,
+        "price": 586,
+        "currency": 586,
+        "sale": 586,
         "available": 593,
         "image": 593
       }
@@ -369,7 +369,7 @@
     {
       "name": "SCRT",
       "status": "monitored",
-      "checkpoint": "2026-11-28",
+      "checkpoint": "2026-11-29",
       "unit": "variants",
       "total": 1398,
       "cached": 347,
@@ -418,29 +418,29 @@
     {
       "name": "The Frankie Shop",
       "status": "monitored",
-      "checkpoint": "2026-11-28",
+      "checkpoint": "2026-11-29",
       "unit": "variants",
-      "total": 11056,
+      "total": 11066,
       "cached": 3037,
       "discovered": 3037,
       "scope": "Sitemap 2026-11-23: exact product URLs matched to saved feed records. Field coverage uses variants.",
       "fields": {
-        "color": 5697,
-        "category": 8557,
-        "named": 10764,
-        "composition": 10760,
-        "size": 10205,
-        "price": 11056,
+        "color": 5707,
+        "category": 8567,
+        "named": 10774,
+        "composition": 10770,
+        "size": 10215,
+        "price": 11066,
         "currency": 0,
-        "sale": 11056,
-        "available": 11056,
-        "image": 11056
+        "sale": 11066,
+        "available": 11066,
+        "image": 11066
       }
     },
     {
       "name": "Yitai",
       "status": "monitored",
-      "checkpoint": "2026-11-28",
+      "checkpoint": "2026-11-29",
       "unit": "variants",
       "total": 679,
       "cached": 84,
@@ -462,7 +462,7 @@
     {
       "name": "Yohji Yamamoto",
       "status": "monitored",
-      "checkpoint": "2026-11-28",
+      "checkpoint": "2026-11-29",
       "unit": "variants",
       "total": 15134,
       "cached": 9260,
@@ -484,7 +484,7 @@
     {
       "name": "Études",
       "status": "monitored",
-      "checkpoint": "2026-11-28",
+      "checkpoint": "2026-11-29",
       "unit": "variants",
       "total": 2920,
       "cached": 523,
