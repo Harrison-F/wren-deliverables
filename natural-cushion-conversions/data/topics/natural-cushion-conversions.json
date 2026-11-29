@@ -1,0 +1,559 @@
+{
+  "id": "natural-cushion-conversions",
+  "title": "Natural-fiber couch builds",
+  "summary": "White and light-colored combinations, ranked by known component cost",
+  "updated": "2026-11-29",
+  "layout": "natural-basics",
+  "catalog": true,
+  "clinicalCatalog": true,
+  "defaultSort": "price",
+  "recommendation": {
+    "title": "Start with the white cotton pillows",
+    "text": "Six 24-inch wool inserts in White 100% cotton covers on the BONDHOLMEN frame give the lowest priced white combination found: $894.19 including the observed six-insert shipping, but excluding IKEA delivery and taxes. Choose the $1,284 futon route instead if a proper Full-size sleeping platform matters more than the lowest cost.",
+    "test": "Retailer claims are labeled as such; no cushions or frames were physically tested. Product photos are manufacturer references, not a rendered finished package or photographic proof of fit. Prices and promotions are a November 29, 2026 snapshot. Recheck exact configuration, shipping and returns before purchase. Unknown shipping is never treated as free."
+  },
+  "evidenceNote": "Bare frames or a futon platform paired with separately replaceable natural-fiber cushions. These are multi-merchant projects, not preassembled sofas. Natural primary surfaces and fills do not establish that every thread, zipper, fastener, wheel, foot or finish is plastic-free.",
+  "caveat": "Four workable directions from the searches actually performed, not an exhaustive marketplace census. Two use a Full futon. The fitted-seat route remains incomplete until its back cushions and exact fabric are chosen. A separate apartment-furnishings board remains unchanged.",
+  "products": [
+    {
+      "id": "white-pillow-build",
+      "name": "White cotton pillows · BONDHOLMEN",
+      "category": "White pillow conversion",
+      "selectedSKU": "1 × IKEA BONDHOLMEN brown loveseat · 805.581.84",
+      "url": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+      "store": "IKEA + CeCe's Wool + The Company Store",
+      "color": "White cotton covers · brown wood frame",
+      "unitPriceUSD": 894.19,
+      "priceLabel": "$894.19 known cost",
+      "complete_project": true,
+      "verdict": "Lowest white known-cost combination",
+      "summary": "Use two pillows across the seat, one on each end, and one pillow at each back corner (six total), leaving minimal gaps. This is a loose-pillow layering plan, not a verified factory-fit cushion set.",
+      "fit": "24-inch square pillows against a nominal 24 3/8-inch seat depth. Approximate fit; cushion compression and layout have not been physically tested.",
+      "price_basis": "Known component cost includes the observed six-insert shipping. Excludes unresolved IKEA delivery and all taxes. CeCe's $62.90 unit price reflects a 15% anonymous-cart discount; no manual coupon or email signup was used. Promotions are not guaranteed to continue.",
+      "facts": {
+        "Color / exterior": "White cotton covers · brown wood frame",
+        "Fit": "24-inch square pillows against a nominal 24 3/8-inch seat depth. Approximate fit; cushion compression and layout have not been physically tested."
+      },
+      "components": [
+        {
+          "role": "Bare frame",
+          "name": "1 × IKEA BONDHOLMEN brown loveseat · 805.581.84",
+          "url_key": "frame",
+          "unit": 229.99,
+          "qty": 1,
+          "shipping": null,
+          "shipping_note": "Frame freight and tax are calculated at next checkout step; no delivered quote verified.",
+          "material": "Stained solid eucalyptus; manufacturer discloses polyamide feet. Cushions are not included.",
+          "image": null,
+          "url": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "image_record": null,
+          "subtotal_usd": 229.99
+        },
+        {
+          "role": "Seat + back inserts",
+          "name": "6 × CeCe's Wool 24 × 24-inch insert · CCW-24X24-WOOL",
+          "url_key": "inserts",
+          "unit": 62.9,
+          "qty": 6,
+          "shipping": 60.0,
+          "shipping_note": "Observed six-unit estimate. Two-unit shipping was $20; verify current promotion, stock and freight.",
+          "material": "Wool batting with organic cotton muslin casing, per retailer.",
+          "image": "wool_insert",
+          "photo_label": "Manufacturer range reference; exact 24-inch size selected separately.",
+          "url": "https://www.ceceswool.com/home-goods/wool-filled-pillow-inserts/",
+          "image_record": {
+            "key": "wool_insert",
+            "local": "assets/images/cece-wool-pillow.webp",
+            "product_url": "https://www.ceceswool.com/home-goods/wool-filled-pillow-inserts/",
+            "remote_original": null,
+            "sha256": "2963c28b9acae032cb0a3364a14df843caf7627812be359b532cc389c580998c",
+            "bytes": 43582,
+            "alt": "6 × CeCe's Wool 24 × 24-inch insert · CCW-24X24-WOOL · Manufacturer range reference; exact 24-inch size selected separately.",
+            "kind": "Product reference",
+            "src": "assets/images/cece-wool-pillow.webp",
+            "source": "https://www.ceceswool.com/home-goods/wool-filled-pillow-inserts/",
+            "sourcePage": "https://www.ceceswool.com/home-goods/wool-filled-pillow-inserts/",
+            "original_asset_url_recorded": false
+          },
+          "subtotal_usd": 437.4
+        },
+        {
+          "role": "White covers",
+          "name": "6 × White 24-inch 100% cotton cover · 58028J-24X24-WHITE",
+          "url_key": "covers",
+          "unit": 37.8,
+          "qty": 6,
+          "shipping": 0.0,
+          "shipping_note": "Observed six-cover cart: $226.80. Two-cover cart was $108, so the six-cover discount is quantity-dependent; do not reuse $37.80 for a two-cover purchase without checking. Seller advertised free shipping over $100; tax not included.",
+          "material": "100% cotton exterior; White. Covers are sold individually; inserts are separate.",
+          "image": "white_cover",
+          "photo_label": "Retailer White cover reference; 24-inch variant and price selected separately.",
+          "url": "https://www.thecompanystore.com/texture-decorative-square-pillow-cover/58028J.html?dwvar_58028J_color=WHITE&dwvar_58028J_size=24X24",
+          "image_record": {
+            "key": "white_cover",
+            "local": "assets/images/company-store-white-cover.webp",
+            "product_url": "https://www.thecompanystore.com/texture-decorative-square-pillow-cover/58028J.html?dwvar_58028J_color=WHITE",
+            "remote_original": null,
+            "sha256": "fbc23c9412a5f578de61e158c1748f7b61f831f082b5687c7c7bdb6ca3eb4453",
+            "bytes": 31622,
+            "alt": "6 × White 24-inch 100% cotton cover · 58028J-24X24-WHITE · Retailer White cover reference; 24-inch variant and price selected separately.",
+            "kind": "Product reference",
+            "src": "assets/images/company-store-white-cover.webp",
+            "source": "https://www.thecompanystore.com/texture-decorative-square-pillow-cover/58028J.html?dwvar_58028J_color=WHITE",
+            "sourcePage": "https://www.thecompanystore.com/texture-decorative-square-pillow-cover/58028J.html?dwvar_58028J_color=WHITE",
+            "original_asset_url_recorded": false
+          },
+          "subtotal_usd": 226.8
+        }
+      ],
+      "images": [
+        {
+          "key": "bondholmen",
+          "local": "assets/images/bondholmen-frame.webp",
+          "product_url": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "remote_original": null,
+          "sha256": "58fec9e65c7db9ff11d18cd677c2b4cc450f6dc51d2c2627711cdd8f1de9f1d7",
+          "bytes": 48470,
+          "alt": "Bare brown BONDHOLMEN loveseat frame; the fitted seat is a separate custom product",
+          "kind": "Manufacturer frame reference",
+          "src": "assets/images/bondholmen-frame.webp",
+          "source": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "sourcePage": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "original_asset_url_recorded": false
+        }
+      ],
+      "image": "assets/images/bondholmen-frame.webp",
+      "imageAlt": "IKEA BONDHOLMEN bare brown eucalyptus loveseat frame; cushions are sold separately",
+      "imageNote": "Manufacturer reference for the bare Brown BONDHOLMEN frame, not a rendering of this assembled pillow build. The separate cover and insert photos below belong to their own products.",
+      "materialCaveat": "Component-specific natural materials are described in the listing; whole-item thread, zippers, fasteners, finishes and support compositions are not established.",
+      "sources": [
+        "frame",
+        "inserts",
+        "covers",
+        "frame_dimensions"
+      ],
+      "integrityRank": 0,
+      "naturalPercent": null,
+      "reviewed_body_row": true
+    },
+    {
+      "id": "natural-futon-build",
+      "name": "Natural cotton cover · Studio Full",
+      "category": "Natural futon conversion",
+      "selectedSKU": "1 × KD Studio Bifold · Full · 4722-BI-F",
+      "url": "https://kdframes.com/products/copy-of-studio-bifold-futon?variant=28925182544",
+      "store": "KD Frames + Bio Sleep Concept + Comfort Pure",
+      "color": "Natural warm off-white cover · unfinished wood",
+      "unitPriceUSD": 898.83,
+      "priceLabel": "$898.83 known cost",
+      "complete_project": true,
+      "verdict": "Sleeper option · not literal white",
+      "summary": "A nominal Full-size wood bifold, a 6-inch cotton-and-wool futon and a zippered Natural cotton cover. It addresses sitting and sleeping, but daily folding compatibility and delivery still need confirmation.",
+      "fit": "Full Studio and Full futon are compatible product categories and nominal sizes; Bio Sleep daily-fold behavior is not explicitly established. The cover accepts 6–9-inch loft and is not a made-to-measure upholstery cover.",
+      "price_basis": "$898.83 known component subtotal, including the observed $0 frame freight. Bio Sleep and Comfort Pure freight and taxes are excluded. The cheaper $808.84 alternative without a removable exterior cover is deliberately not the recommended covered build.",
+      "facts": {
+        "Color / exterior": "Natural warm off-white cover · unfinished wood",
+        "Fit": "Full Studio and Full futon are compatible product categories and nominal sizes; Bio Sleep daily-fold behavior is not explicitly established. The cover accepts 6–9-inch loft and is not a made-to-measure upholstery cover."
+      },
+      "components": [
+        {
+          "role": "Platform",
+          "name": "1 × KD Studio Bifold · Full · 4722-BI-F",
+          "url_key": "kd_frame",
+          "unit": 199.0,
+          "qty": 1,
+          "shipping": 0.0,
+          "shipping_note": "$0 shipping observed at the destination quote; tax still excluded. Mattress is not included.",
+          "material": "Unfinished wooden platform with rear wheels and four adjustable positions. Wheel/pad and adhesive compositions are not established.",
+          "image": null,
+          "url": "https://kdframes.com/products/copy-of-studio-bifold-futon?variant=28925182544",
+          "image_record": null,
+          "subtotal_usd": 199.0
+        },
+        {
+          "role": "Futon",
+          "name": "1 × Bio Sleep Saumur · Full · Organic case",
+          "url_key": "bio_futon",
+          "unit": 609.84,
+          "qty": 1,
+          "shipping": null,
+          "shipping_note": "Variation 4287 · BSC-CCF-04-03-1-1-Full-Organic case. Advertised $649 reference is not included in the total. Promotional BF20 and checkout shipping were not verified; the attempted add left the cart empty.",
+          "material": "Cotton core with surrounding wool layers and an organic cotton case, per retailer.",
+          "image": "bio_futon",
+          "photo_label": "Manufacturer mattress reference, not the completed sofa package.",
+          "url": "https://biosleepconcept.com/product/6-inch-cotton-and-wool-fiber-futon-bed/",
+          "image_record": {
+            "key": "bio_futon",
+            "local": "assets/images/biosleep-saumur.webp",
+            "product_url": "https://biosleepconcept.com/product/6-inch-cotton-and-wool-fiber-futon-bed/",
+            "remote_original": "https://biosleepconcept.com/wp-content/uploads/2023/08/products-futon_extracted_1.png",
+            "sha256": "a029a14cfdf9a1a683fb9d150e2e0c658f57c945730561ae5f8e4d8c317542c7",
+            "bytes": 24532,
+            "alt": "1 × Bio Sleep Saumur · Full · Organic case · Manufacturer mattress reference, not the completed sofa package.",
+            "kind": "Product reference",
+            "src": "assets/images/biosleep-saumur.webp",
+            "source": "https://biosleepconcept.com/wp-content/uploads/2023/08/products-futon_extracted_1.png",
+            "sourcePage": "https://biosleepconcept.com/product/6-inch-cotton-and-wool-fiber-futon-bed/",
+            "original_asset_url_recorded": true
+          },
+          "subtotal_usd": 609.84
+        },
+        {
+          "role": "Natural cover",
+          "name": "1 × Natural / Full / 6–9 in cover · PF-DFSP-IMPORTED-NL-FL",
+          "url_key": "natural_cover",
+          "unit": 89.99,
+          "qty": 1,
+          "shipping": null,
+          "shipping_note": "Exact Shopify variant was available at check; destination freight could not be verified because the shipping endpoint was unavailable. Natural is a warm off-white, not a strict white or light gray.",
+          "material": "100% cotton twill, three-sided zipper. Zipper material and thread composition are not established.",
+          "image": "natural_cover",
+          "photo_label": "Exact Natural product variant's manufacturer reference.",
+          "url": "https://comfortpure.com/products/premium-twill-cotton-futon-cover?variant=43832624971956",
+          "image_record": {
+            "key": "natural_cover",
+            "local": "assets/images/comfortpure-natural-cover.webp",
+            "product_url": "https://comfortpure.com/products/premium-twill-cotton-futon-cover?variant=43832624971956",
+            "remote_original": "https://cdn.shopify.com/s/files/1/0613/4985/5412/files/Premium-Solid-Natural-Lg-0.jpg?v=1794335601",
+            "sha256": "7f984e42e3ef9be0f1cc11eb4990bdc444ad96ed14d050c0902df26a497424ed",
+            "bytes": 14362,
+            "alt": "1 × Natural / Full / 6–9 in cover · PF-DFSP-IMPORTED-NL-FL · Exact Natural product variant's manufacturer reference.",
+            "kind": "Product reference",
+            "src": "assets/images/comfortpure-natural-cover.webp",
+            "source": "https://cdn.shopify.com/s/files/1/0613/4985/5412/files/Premium-Solid-Natural-Lg-0.jpg?v=1794335601",
+            "sourcePage": "https://comfortpure.com/products/premium-twill-cotton-futon-cover?variant=43832624971956",
+            "original_asset_url_recorded": true
+          },
+          "subtotal_usd": 89.99
+        }
+      ],
+      "images": [
+        {
+          "key": "kd_frame",
+          "local": "assets/images/kd-studio-frame.webp",
+          "product_url": "https://kdframes.com/products/copy-of-studio-bifold-futon?variant=28925182544",
+          "remote_original": "https://cdn.shopify.com/s/files/1/1773/2151/products/Main_URL_bc9f42cb-71d8-46de-95da-a2f96029f7b6.jpg?v=1609856874",
+          "sha256": "988f9b9bb120f80ca94ebe0a60b4bf903d95c1d0195e8953480f052dbe6b6bd5",
+          "bytes": 43624,
+          "alt": "KD Frames Studio Bifold frame; the cotton-and-wool Full futon and white cotton cover are separate products",
+          "kind": "Manufacturer frame reference",
+          "src": "assets/images/kd-studio-frame.webp",
+          "source": "https://cdn.shopify.com/s/files/1/1773/2151/products/Main_URL_bc9f42cb-71d8-46de-95da-a2f96029f7b6.jpg?v=1609856874",
+          "sourcePage": "https://kdframes.com/products/copy-of-studio-bifold-futon?variant=28925182544",
+          "original_asset_url_recorded": true
+        }
+      ],
+      "image": "assets/images/kd-studio-frame.webp",
+      "imageAlt": "KD Frames Studio Bifold frame; futon mattress and cover are sold separately",
+      "imageNote": "Manufacturer Studio Bifold frame reference. Mattress and Natural cover are separate products below; this is not a finished Natural package photo.",
+      "materialCaveat": "Component-specific natural materials are described in the listing; whole-item thread, zippers, fasteners, finishes and support compositions are not established.",
+      "sources": [
+        "kd_frame",
+        "bio_futon",
+        "natural_cover"
+      ],
+      "integrityRank": 0,
+      "naturalPercent": null,
+      "reviewed_body_row": true
+    },
+    {
+      "id": "white-futon-build",
+      "name": "White cotton-and-wool futon · Studio Full",
+      "category": "White futon conversion",
+      "selectedSKU": "1 × KD Studio Bifold · Full · 4722-BI-F",
+      "url": "https://kdframes.com/products/copy-of-studio-bifold-futon?variant=28925182544",
+      "store": "KD Frames + Cotton Cloud Futons + SIS Covers",
+      "color": "White 100% cotton cover · unfinished wood",
+      "unitPriceUSD": 1284.0,
+      "priceLabel": "$1,284.00 known cost",
+      "complete_project": true,
+      "verdict": "Best white sleeper · higher cost",
+      "summary": "A purpose-made Full folding-futon mattress in a white cotton cover on a natural-wood platform. This is the strongest simple white sleeper combination found, but the shipped mattress costs much more and is final sale.",
+      "fit": "Exact selected variants are Full 54 × 75 for frame and mattress, with the cover supporting up to 8-inch loft. Mattress is marketed primarily for a folding couch frame; specify 8-inch loft in the cover order note. Loft can compact from about 8 to 6 inches over 3–6 months of use, per seller.",
+      "price_basis": "$1,284 known component subtotal. The $690 mattress variant includes continental-U.S. shipping, the $395 cover description includes home shipping, and frame freight was $0. Taxes excluded. This is a much higher cost than the pillow route, but it is a purpose-made Full folding futon rather than a stack of seat pillows.",
+      "facts": {
+        "Color / exterior": "White 100% cotton cover · unfinished wood",
+        "Fit": "Exact selected variants are Full 54 × 75 for frame and mattress, with the cover supporting up to 8-inch loft. Mattress is marketed primarily for a folding couch frame; specify 8-inch loft in the cover order note. Loft can compact from about 8 to 6 inches over 3–6 months of use, per seller."
+      },
+      "components": [
+        {
+          "role": "Platform",
+          "name": "1 × KD Studio Bifold · Full · 4722-BI-F",
+          "url_key": "kd_frame",
+          "unit": 199.0,
+          "qty": 1,
+          "shipping": 0.0,
+          "shipping_note": "$0 shipping observed at the destination quote. No mattress included.",
+          "material": "Unfinished wooden frame with rear wheels and four positions. Not every small component's composition is documented.",
+          "image": null,
+          "url": "https://kdframes.com/products/copy-of-studio-bifold-futon?variant=28925182544",
+          "image_record": null,
+          "subtotal_usd": 199.0
+        },
+        {
+          "role": "White futon insert",
+          "name": "1 × All Cotton & Wool · Full 54×75 · Shipping for Full Size",
+          "url_key": "cloud_futon",
+          "unit": 690.0,
+          "qty": 1,
+          "shipping": 0.0,
+          "shipping_note": "Exact shipped variant 43362569683093. Price includes shipping within the 48 contiguous U.S. states, per seller. Shipped orders are final sale. Local Pickup is $495 but is not substituted into this New York delivery comparison.",
+          "material": "All cotton and wool; cover and frame not included. Seller describes it as primarily for a folding couch frame.",
+          "image": "cloud_futon",
+          "photo_label": "Cotton-and-wool futon product reference. External white SIS cover shown separately.",
+          "url": "https://www.cottoncloudfutons.com/products/8-all-cotton-wool-futon?variant=43362569683093",
+          "image_record": {
+            "key": "cloud_futon",
+            "local": "assets/images/cottoncloud-futon.webp",
+            "product_url": "https://www.cottoncloudfutons.com/products/8-all-cotton-wool-futon?variant=43362569683093",
+            "remote_original": "https://cdn.shopify.com/s/files/1/0592/5106/4981/products/AllCotton1_338ecbe3-396d-4181-aca0-f4ec1f4bab8d.jpg?v=1681152964",
+            "sha256": "4ef362d6ef9a55ba4f48cfc658781ae9f8565c5aadd9547d2a7babef0a551142",
+            "bytes": 104110,
+            "alt": "1 × All Cotton & Wool · Full 54×75 · Shipping for Full Size · Cotton-and-wool futon product reference. External white SIS cover shown separately.",
+            "kind": "Product reference",
+            "src": "assets/images/cottoncloud-futon.webp",
+            "source": "https://cdn.shopify.com/s/files/1/0592/5106/4981/products/AllCotton1_338ecbe3-396d-4181-aca0-f4ec1f4bab8d.jpg?v=1681152964",
+            "sourcePage": "https://www.cottoncloudfutons.com/products/8-all-cotton-wool-futon?variant=43362569683093",
+            "original_asset_url_recorded": true
+          },
+          "subtotal_usd": 690.0
+        },
+        {
+          "role": "White exterior",
+          "name": "1 × Overall White SIS · Full 54×75 · Grade E",
+          "url_key": "white_futon_cover",
+          "unit": 395.0,
+          "qty": 1,
+          "shipping": 0.0,
+          "shipping_note": "Exact variant 41162379460757. Seller states that home shipping is included; allow approximately 3–4 weeks for the cover. Specify 8-inch mattress loft in the notes to seller. Tax not included.",
+          "material": "100% cotton white denim, removable and machine washable per listing. Check zipper and care details before ordering.",
+          "image": "white_futon_cover",
+          "photo_kind": "Retailer color swatch",
+          "photo_label": "Selected color's retailer fabric swatch, not a preview of the actual finished sofa.",
+          "url": "https://cottoncloudfutons.com/products/overall-white?variant=41162379460757",
+          "image_record": {
+            "key": "white_futon_cover",
+            "local": "assets/images/white-futon-cover.webp",
+            "product_url": "https://cottoncloudfutons.com/products/overall-white?variant=41162379460757",
+            "remote_original": "https://cdn.shopify.com/s/files/1/0592/5106/4981/products/OVWH-768x768_thumbnail.jpg?v=1632308177",
+            "sha256": "3204524218ba3b0ecfc379efe4d2a643149472ff83c50851f566fa9a164319ec",
+            "bytes": 498,
+            "alt": "1 × Overall White SIS · Full 54×75 · Grade E · Selected color's retailer fabric swatch, not a preview of the actual finished sofa.",
+            "kind": "Retailer color swatch",
+            "src": "assets/images/white-futon-cover.webp",
+            "source": "https://cdn.shopify.com/s/files/1/0592/5106/4981/products/OVWH-768x768_thumbnail.jpg?v=1632308177",
+            "sourcePage": "https://cottoncloudfutons.com/products/overall-white?variant=41162379460757",
+            "original_asset_url_recorded": true
+          },
+          "subtotal_usd": 395.0
+        }
+      ],
+      "images": [
+        {
+          "key": "kd_frame",
+          "local": "assets/images/kd-studio-frame.webp",
+          "product_url": "https://kdframes.com/products/copy-of-studio-bifold-futon?variant=28925182544",
+          "remote_original": "https://cdn.shopify.com/s/files/1/1773/2151/products/Main_URL_bc9f42cb-71d8-46de-95da-a2f96029f7b6.jpg?v=1609856874",
+          "sha256": "988f9b9bb120f80ca94ebe0a60b4bf903d95c1d0195e8953480f052dbe6b6bd5",
+          "bytes": 43624,
+          "alt": "KD Frames Studio Bifold frame; the cotton-and-wool Full futon and white cotton cover are separate products",
+          "kind": "Manufacturer frame reference",
+          "src": "assets/images/kd-studio-frame.webp",
+          "source": "https://cdn.shopify.com/s/files/1/1773/2151/products/Main_URL_bc9f42cb-71d8-46de-95da-a2f96029f7b6.jpg?v=1609856874",
+          "sourcePage": "https://kdframes.com/products/copy-of-studio-bifold-futon?variant=28925182544",
+          "original_asset_url_recorded": true
+        }
+      ],
+      "image": "assets/images/kd-studio-frame.webp",
+      "imageAlt": "KD Frames Studio Bifold frame; the cotton-and-wool Full futon and white cotton cover are separate products",
+      "imageNote": "Manufacturer frame reference. The lower gallery products make the actual build; no finished-package composite is represented.",
+      "materialCaveat": "Component-specific natural materials are described in the listing; whole-item thread, zippers, fasteners, finishes and support compositions are not established.",
+      "sources": [
+        "kd_frame",
+        "cloud_futon",
+        "white_futon_cover"
+      ],
+      "integrityRank": 0,
+      "naturalPercent": null,
+      "reviewed_body_row": true
+    },
+    {
+      "id": "custom-fitted-seat-build",
+      "name": "Fitted wool seat · BONDHOLMEN",
+      "category": "Seat-only project",
+      "selectedSKU": "1 × IKEA BONDHOLMEN · 805.581.84",
+      "url": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+      "store": "IKEA + Home of Wool",
+      "color": "Organic cotton seat · exact shade not yet selected",
+      "unitPriceUSD": 955.99,
+      "priceLabel": "$955.99 incomplete subtotal",
+      "complete_project": false,
+      "verdict": "Seat quoted · back still unresolved",
+      "summary": "One custom rectangular wool-filled bench cushion was configured for the full BONDHOLMEN seat. It avoids loose seat pillows and gives one continuous surface, but the back cushions are not included and the exact organic-cotton fabric family/shade still requires selection.",
+      "fit": "Configured 48.875 × 24.375 × 4 inches; the merchant review rounded these to 48.8 × 24.4 × 3.9 inches. The source reference cushion is 4.75 inch thick. Confirm one-bench-seat geometry and fabric before ordering, rather than treating the quote as manufacturer-approved fit.",
+      "price_basis": "$955.99 known cost for the frame and fitted seat, including the quoted shipping method; no back cushions, their covers, or IKEA freight/tax are included. This is not a complete sofa price. The separate $406 Replacement Sofa Cushion Insert quote was one small insert without an outer cover and should not be substituted for this covered bench seat.",
+      "facts": {
+        "Color / exterior": "Organic cotton seat · exact shade not yet selected",
+        "Fit": "Configured 48.875 × 24.375 × 4 inches; the merchant review rounded these to 48.8 × 24.4 × 3.9 inches. The source reference cushion is 4.75 inch thick. Confirm one-bench-seat geometry and fabric before ordering, rather than treating the quote as manufacturer-approved fit."
+      },
+      "components": [
+        {
+          "role": "Bare frame",
+          "name": "1 × IKEA BONDHOLMEN · 805.581.84",
+          "url_key": "frame",
+          "unit": 229.99,
+          "qty": 1,
+          "shipping": null,
+          "shipping_note": "IKEA freight and tax remain unverified. All cushions must be acquired separately.",
+          "material": "Stained solid eucalyptus; polyamide feet disclosed.",
+          "image": null,
+          "url": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "image_record": null,
+          "subtotal_usd": 229.99
+        },
+        {
+          "role": "Seat only",
+          "name": "1 × Home of Wool rectangular seat · 48.8 × 24.4 × 3.9 in review",
+          "url_key": "fitted",
+          "unit": 726.0,
+          "qty": 1,
+          "shipping": 0.0,
+          "shipping_note": "Manufacturer review quoted FedEx Economy (7–10 days), standard 15-business-day make time, full piping, no second removable cover. Post-review Add to Cart was not clicked. Tax not quoted.",
+          "material": "Pure wool filling, linen tufting thread, removable 100% organic cotton cover per review and item description. Exact fabric style/shade remains to be chosen at material selection.",
+          "image": "fitted_seat",
+          "photo_label": "Generic custom-seat example on another bench, not the quoted dimensions or a proven White color.",
+          "url": "https://homeofwool.com/shop/seat-cushion/",
+          "image_record": {
+            "key": "fitted_seat",
+            "local": "assets/images/home-of-wool-seat-cover.webp",
+            "product_url": "https://homeofwool.com/shop/seat-cushion/",
+            "remote_original": null,
+            "sha256": "03cbd1834fdf071d3c5554e161fa0fed4610062776dd7d75275e9ca60e2fd6e0",
+            "bytes": 95668,
+            "alt": "1 × Home of Wool rectangular seat · 48.8 × 24.4 × 3.9 in review · Generic custom-seat example on another bench, not the quoted dimensions or a proven White color.",
+            "kind": "Product reference",
+            "src": "assets/images/home-of-wool-seat-cover.webp",
+            "source": "https://homeofwool.com/shop/seat-cushion/",
+            "sourcePage": "https://homeofwool.com/shop/seat-cushion/",
+            "original_asset_url_recorded": false
+          },
+          "subtotal_usd": 726.0
+        }
+      ],
+      "images": [
+        {
+          "key": "bondholmen",
+          "local": "assets/images/bondholmen-frame.webp",
+          "product_url": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "remote_original": null,
+          "sha256": "58fec9e65c7db9ff11d18cd677c2b4cc450f6dc51d2c2627711cdd8f1de9f1d7",
+          "bytes": 48470,
+          "alt": "Bare brown BONDHOLMEN loveseat frame; the fitted seat is a separate custom product",
+          "kind": "Manufacturer frame reference",
+          "src": "assets/images/bondholmen-frame.webp",
+          "source": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "sourcePage": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "original_asset_url_recorded": false
+        }
+      ],
+      "image": "assets/images/bondholmen-frame.webp",
+      "imageAlt": "Bare brown BONDHOLMEN loveseat frame; the fitted seat is a separate custom product",
+      "imageNote": "Bare-frame manufacturer reference. Home of Wool's photo below is a generic custom-seat example on a different bench, not a fitted mockup or proof of exact shade.",
+      "materialCaveat": "Component-specific natural materials are described in the listing; whole-item thread, zippers, fasteners, finishes and support compositions are not established.",
+      "sources": [
+        "frame",
+        "fitted",
+        "frame_dimensions"
+      ],
+      "integrityRank": 0,
+      "naturalPercent": null,
+      "reviewed_body_row": true
+    }
+  ],
+  "sources": [
+    {
+      "id": "frame",
+      "url": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+      "type": "Retailer / manufacturer",
+      "title": "Frame",
+      "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
+    },
+    {
+      "id": "inserts",
+      "url": "https://www.ceceswool.com/home-goods/wool-filled-pillow-inserts/",
+      "type": "Retailer / manufacturer",
+      "title": "Inserts",
+      "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
+    },
+    {
+      "id": "covers",
+      "url": "https://www.thecompanystore.com/texture-decorative-square-pillow-cover/58028J.html?dwvar_58028J_color=WHITE&dwvar_58028J_size=24X24",
+      "type": "Retailer / manufacturer",
+      "title": "Covers",
+      "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
+    },
+    {
+      "id": "fitted",
+      "url": "https://homeofwool.com/shop/seat-cushion/",
+      "type": "Retailer / manufacturer",
+      "title": "Fitted",
+      "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
+    },
+    {
+      "id": "frame_dimensions",
+      "url": "https://www.ikea.com/us/en/files/pdf/11/91/11917e59/bondholmen_apr_2023_np.pdf",
+      "type": "Retailer / manufacturer",
+      "title": "Frame Dimensions",
+      "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
+    },
+    {
+      "id": "kd_frame",
+      "url": "https://kdframes.com/products/copy-of-studio-bifold-futon?variant=28925182544",
+      "type": "Retailer / manufacturer",
+      "title": "Kd Frame",
+      "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
+    },
+    {
+      "id": "bio_futon",
+      "url": "https://biosleepconcept.com/product/6-inch-cotton-and-wool-fiber-futon-bed/",
+      "type": "Retailer / manufacturer",
+      "title": "Bio Futon",
+      "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
+    },
+    {
+      "id": "natural_cover",
+      "url": "https://comfortpure.com/products/premium-twill-cotton-futon-cover?variant=43832624971956",
+      "type": "Retailer / manufacturer",
+      "title": "Natural Cover",
+      "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
+    },
+    {
+      "id": "cloud_futon",
+      "url": "https://www.cottoncloudfutons.com/products/8-all-cotton-wool-futon?variant=43362569683093",
+      "type": "Retailer / manufacturer",
+      "title": "Cloud Futon",
+      "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
+    },
+    {
+      "id": "white_futon_cover",
+      "url": "https://cottoncloudfutons.com/products/overall-white?variant=41162379460757",
+      "type": "Retailer / manufacturer",
+      "title": "White Futon Cover",
+      "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
+    }
+  ],
+  "exclusions": [
+    {
+      "name": "IKEA ROCKSJÖN and UPPLAND",
+      "reason": "Cotton exterior leads were not converted into simple cushion-swap packages. ROCKSJÖN's sewn upholstery makes replacement a reupholstery exercise; UPPLAND's disclosed synthetic seat/back fills would require complete cushion-system replacement rather than an easy insert purchase. They remain outside the costed viable builds, not proof of a natural interior package."
+    },
+    {
+      "name": "J-Life All-Natural Shikifuton",
+      "reason": "Strong disclosure: 100% unbleached cotton duck cover and 100% American cotton batting, without foam or innersprings. It was not promoted to a main couch build because a Full futon-frame setup and intended sofa use/fit were not established; its exterior is unbleached rather than white. Confirm foldability, thickness and intended frame use with the maker before treating it as a substitute."
+    },
+    {
+      "name": "CeCe's organic-cotton cover alternative",
+      "reason": "A less-bright natural cotton-cover family exists, but no compatible six-cover price, exact White shade and freight combination was verified. It is not counted as a cheaper replacement for the Company Store covers."
+    }
+  ]
+}

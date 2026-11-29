@@ -1,0 +1,86 @@
+{
+  ".nojekyll": {
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "assets/app.js": {
+    "bytes": 20529,
+    "sha256": "499526d1be512de4a0bb28adc0c3fe91c3921668abe8054a6deb8e72a48a495d"
+  },
+  "assets/build-board.css": {
+    "bytes": 5798,
+    "sha256": "5a1ab8d362cad80acfb5955209b128f46b6e246110d9beb56bdaeaf9cfafc890"
+  },
+  "assets/display-template.css": {
+    "bytes": 3433,
+    "sha256": "87a76f840de67f1362f973c71401317376df3a4e2a1b6973c30d2f85ca98aabc"
+  },
+  "assets/images/biosleep-saumur.webp": {
+    "bytes": 24532,
+    "sha256": "a029a14cfdf9a1a683fb9d150e2e0c658f57c945730561ae5f8e4d8c317542c7"
+  },
+  "assets/images/bondholmen-frame.webp": {
+    "bytes": 48470,
+    "sha256": "58fec9e65c7db9ff11d18cd677c2b4cc450f6dc51d2c2627711cdd8f1de9f1d7"
+  },
+  "assets/images/cece-wool-pillow.webp": {
+    "bytes": 43582,
+    "sha256": "2963c28b9acae032cb0a3364a14df843caf7627812be359b532cc389c580998c"
+  },
+  "assets/images/comfortpure-natural-cover.webp": {
+    "bytes": 14362,
+    "sha256": "7f984e42e3ef9be0f1cc11eb4990bdc444ad96ed14d050c0902df26a497424ed"
+  },
+  "assets/images/company-store-white-cover.webp": {
+    "bytes": 31622,
+    "sha256": "fbc23c9412a5f578de61e158c1748f7b61f831f082b5687c7c7bdb6ca3eb4453"
+  },
+  "assets/images/cottoncloud-futon.webp": {
+    "bytes": 104110,
+    "sha256": "4ef362d6ef9a55ba4f48cfc658781ae9f8565c5aadd9547d2a7babef0a551142"
+  },
+  "assets/images/home-of-wool-seat-cover.webp": {
+    "bytes": 95668,
+    "sha256": "03cbd1834fdf071d3c5554e161fa0fed4610062776dd7d75275e9ca60e2fd6e0"
+  },
+  "assets/images/kd-studio-frame.webp": {
+    "bytes": 43624,
+    "sha256": "988f9b9bb120f80ca94ebe0a60b4bf903d95c1d0195e8953480f052dbe6b6bd5"
+  },
+  "assets/images/white-futon-cover.webp": {
+    "bytes": 498,
+    "sha256": "3204524218ba3b0ecfc379efe4d2a643149472ff83c50851f566fa9a164319ec"
+  },
+  "assets/product-sort.js": {
+    "bytes": 721,
+    "sha256": "231c31b7c085ee263503e43e30f59434d4fac24fb483bc334dc3c8b3d78d12e6"
+  },
+  "assets/public-manifest.json": {
+    "bytes": 3127,
+    "sha256": "c8a4800493a3436daff9b925f8d25f747966106c2f2336bd92e00e4fcc9a0f05"
+  },
+  "assets/research.css": {
+    "bytes": 17206,
+    "sha256": "2da7d00ec4f1aac4fcc8257a3ccfa270fdbec1a707c2819bfef7d4a949533b54"
+  },
+  "assets/styles.css": {
+    "bytes": 6926,
+    "sha256": "3e38fda94a7e5ad74ad09ea65ae5dab6efe5416b397ef058859607f1b1cb50c2"
+  },
+  "build-report.json": {
+    "bytes": 358,
+    "sha256": "a7142e73b2e4c82afc52c71a4074cebea606979a3ed0cb5a4b4f9a8f410013d0"
+  },
+  "data/library.json": {
+    "bytes": 368,
+    "sha256": "477597fab47026a78a63cc158df7772cfd3db931977ef48e616248c59e8e5be7"
+  },
+  "data/topics/natural-cushion-conversions.json": {
+    "bytes": 35441,
+    "sha256": "6a2907703198e5992013f3ca13884d849d058cbcaf9547411b11ea83e8e0f290"
+  },
+  "index.html": {
+    "bytes": 2260,
+    "sha256": "ddc9323f750b22522f7999005b098769be05d942823ef6ba562ceb5d58782371"
+  }
+}
