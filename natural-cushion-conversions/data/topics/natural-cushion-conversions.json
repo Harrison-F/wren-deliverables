@@ -8,16 +8,16 @@
   "clinicalCatalog": true,
   "defaultSort": "price",
   "recommendation": {
-    "title": "Start with the white cotton pillows",
-    "text": "Six 24-inch wool inserts in White 100% cotton covers on the BONDHOLMEN frame give the lowest priced white combination found: $894.19 including the observed six-insert shipping, but excluding IKEA delivery and taxes. Choose the $1,284 futon route instead if a proper Full-size sleeping platform matters more than the lowest cost.",
+    "title": "Start with the cotton-covered wool pillows",
+    "text": "Six 24-inch wool inserts in White 100% cotton covers on the BONDHOLMEN frame give the lowest priced white combination found: $894.19 including the observed six-insert shipping, but excluding IKEA delivery and taxes. Choose the $1,284 futon route instead if a proper Full-size sleeping platform matters more than the lowest cost. For cotton-only fill, compare the $1,302.79 organic-cotton pillow alternative; it retains the loose-pillow compromise rather than creating a fitted seat or back.",
     "test": "Retailer claims are labeled as such; no cushions or frames were physically tested. Product photos are manufacturer references, not a rendered finished package or photographic proof of fit. Prices and promotions are a November 29, 2026 snapshot. Recheck exact configuration, shipping and returns before purchase. Unknown shipping is never treated as free."
   },
   "evidenceNote": "Bare frames or a futon platform paired with separately replaceable natural-fiber cushions. These are multi-merchant projects, not preassembled sofas. Natural primary surfaces and fills do not establish that every thread, zipper, fastener, wheel, foot or finish is plastic-free.",
-  "caveat": "Four workable directions from the searches actually performed, not an exhaustive marketplace census. Two use a Full futon. The fitted-seat route remains incomplete until its back cushions and exact fabric are chosen. A separate apartment-furnishings board remains unchanged.",
+  "caveat": "Five selected-part projects from this bounded search, not an exhaustive marketplace census: two loose-pillow builds using the same frame and covers with different fills, two Full futons, and an incomplete fitted-seat project. No exact fitted natural-core BONDHOLMEN seat-and-back conversion below $1,000 was verified. The separate apartment-furnishings board remains unchanged.",
   "products": [
     {
       "id": "white-pillow-build",
-      "name": "White cotton pillows · BONDHOLMEN",
+      "name": "White cotton-covered wool pillows · BONDHOLMEN",
       "category": "White pillow conversion",
       "selectedSKU": "1 × IKEA BONDHOLMEN brown loveseat · 805.581.84",
       "url": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
@@ -28,11 +28,11 @@
       "complete_project": true,
       "verdict": "Lowest white known-cost combination",
       "summary": "Use two pillows across the seat, one on each end, and one pillow at each back corner (six total), leaving minimal gaps. This is a loose-pillow layering plan, not a verified factory-fit cushion set.",
-      "fit": "24-inch square pillows against a nominal 24 3/8-inch seat depth. Approximate fit; cushion compression and layout have not been physically tested.",
+      "fit": "The seller describes a 3-inch finished loft and a 24-inch square footprint against a nominal 24 3/8-inch seat depth. This is a loose-pillow compromise, not an exact 4.75-inch-seat/5.5-inch-back profile or a load-tested seating assembly.",
       "price_basis": "Known component cost includes the observed six-insert shipping. Excludes unresolved IKEA delivery and all taxes. CeCe's $62.90 unit price reflects a 15% anonymous-cart discount; no manual coupon or email signup was used. Promotions are not guaranteed to continue.",
       "facts": {
         "Color / exterior": "White cotton covers · brown wood frame",
-        "Fit": "24-inch square pillows against a nominal 24 3/8-inch seat depth. Approximate fit; cushion compression and layout have not been physically tested."
+        "Fit": "The seller describes a 3-inch finished loft and a 24-inch square footprint against a nominal 24 3/8-inch seat depth. This is a loose-pillow compromise, not an exact 4.75-inch-seat/5.5-inch-back profile or a load-tested seating assembly."
       },
       "components": [
         {
@@ -114,7 +114,7 @@
           "remote_original": null,
           "sha256": "58fec9e65c7db9ff11d18cd677c2b4cc450f6dc51d2c2627711cdd8f1de9f1d7",
           "bytes": 48470,
-          "alt": "Bare brown BONDHOLMEN loveseat frame; the fitted seat is a separate custom product",
+          "alt": "IKEA BONDHOLMEN bare brown loveseat frame; separate cotton inserts and white cotton covers are not included",
           "kind": "Manufacturer frame reference",
           "src": "assets/images/bondholmen-frame.webp",
           "source": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
@@ -448,7 +448,7 @@
           "remote_original": null,
           "sha256": "58fec9e65c7db9ff11d18cd677c2b4cc450f6dc51d2c2627711cdd8f1de9f1d7",
           "bytes": 48470,
-          "alt": "Bare brown BONDHOLMEN loveseat frame; the fitted seat is a separate custom product",
+          "alt": "IKEA BONDHOLMEN bare brown loveseat frame; separate cotton inserts and white cotton covers are not included",
           "kind": "Manufacturer frame reference",
           "src": "assets/images/bondholmen-frame.webp",
           "source": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
@@ -463,6 +463,127 @@
       "sources": [
         "frame",
         "fitted",
+        "frame_dimensions"
+      ],
+      "integrityRank": 0,
+      "naturalPercent": null,
+      "reviewed_body_row": true
+    },
+    {
+      "id": "white-organic-cotton-pillow-build",
+      "name": "White organic-cotton pillows · BONDHOLMEN",
+      "category": "White pillow conversion",
+      "selectedSKU": "1 × IKEA BONDHOLMEN brown loveseat · 805.581.84",
+      "url": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+      "store": "IKEA + Pure Living Space + The Company Store",
+      "color": "White cotton covers · brown wood frame",
+      "unitPriceUSD": 1302.79,
+      "priceLabel": "$1,302.79 known cost",
+      "complete_project": true,
+      "verdict": "Cotton-filled alternative · higher cost",
+      "summary": "Six cotton-filled decorative inserts in the same White cotton covers used in the cheaper wool-pillow build. This is a cotton-filled loose-pillow alternative, not a made-to-measure cushion system. The retailer warns that cotton compresses over time; there is no seat-load test.",
+      "fit": "24-inch square inserts match the 24-inch covers nominally, but insert loft is not stated. Not a verified 4.75-inch-seat/5.5-inch-back replacement, an exact frame fit or a load-tested assembly.",
+      "price_basis": "$1,302.79 known component cost for the frame, six cotton inserts and six White covers. Pure and IKEA freight remain unresolved in this arithmetic: Pure advertises free contiguous-U.S. shipping, but no six-insert destination quote or taxes were verified. The No Zipper insert was $141; do not substitute the $149 zipper variant. This is more expensive than the wool-pillow build and remains a decorative-pillow compromise, not a fitted seat/back replacement.",
+      "facts": {
+        "Color / exterior": "White cotton covers · brown wood frame",
+        "Fit": "24-inch square inserts match the 24-inch covers nominally, but insert loft is not stated. Not a verified 4.75-inch-seat/5.5-inch-back replacement, an exact frame fit or a load-tested assembly."
+      },
+      "components": [
+        {
+          "role": "Bare frame",
+          "name": "1 × IKEA BONDHOLMEN brown loveseat · 805.581.84",
+          "url_key": "frame",
+          "unit": 229.99,
+          "qty": 1,
+          "shipping": null,
+          "shipping_note": "Frame freight and tax are calculated at next checkout step; no delivered quote verified.",
+          "material": "Stained solid eucalyptus; manufacturer discloses polyamide feet. Cushions are not included.",
+          "image": null,
+          "url": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "image_record": null,
+          "subtotal_usd": 229.99
+        },
+        {
+          "role": "Seat + back cotton inserts",
+          "name": "6 × 100% Organic Cotton Pillow Decorative Inserts · 24 × 24 · No Zipper · PLS764",
+          "url_key": "pure_cotton",
+          "unit": 141.0,
+          "qty": 6,
+          "shipping": null,
+          "shipping_note": "Exact variant 29315854157 was selected on the normal product page at $141 and exposed as available in the public product data. Seller advertises free contiguous-U.S. shipping, but no six-unit destination quote or tax was verified. Seller estimates 1–2 weeks for individually made pillows; this is not a guaranteed arrival date. Returns statement: 30 days for unopened, unused items in original packaging; store credit or refund less a 30% restocking fee. Custom and clearance items are excluded; confirm the policy for this made-to-order stock-size configuration.",
+          "material": "Retailer declares certified organic cotton batting fill and organic cotton twill casing; No Zipper selected. Seller warns cotton will compress over time. Thread and any other component compositions are not established.",
+          "image": "pure_cotton",
+          "photo_label": "Retailer family reference showing two plain inserts, not a pair bundle or proof of 24-inch/no-zipper construction. Material and configuration come from the linked listing.",
+          "url": "https://purelivingspace.com/products/100-organic-pillow-decorative-inserts?variant=29315854157",
+          "image_record": {
+            "key": "pure_cotton",
+            "local": "assets/images/pure-living-cotton.webp",
+            "product_url": "https://purelivingspace.com/products/100-organic-pillow-decorative-inserts?variant=29315854157",
+            "remote_original": "https://cdn.shopify.com/s/files/1/1612/0357/products/organic-cotton-decorative-pillow-inserts-132122733087672304.jpg?v=1743075606",
+            "sha256": "7494cdba3dc68da7c2822231008849410bbb2a07e23fd7d955a585d4ea38963e",
+            "bytes": 77414,
+            "alt": "6 × 100% Organic Cotton Pillow Decorative Inserts · 24 × 24 · No Zipper · PLS764 · Retailer family reference showing two plain inserts, not a pair bundle or proof of 24-inch/no-zipper construction. Material and configuration come from the linked listing.",
+            "kind": "Product reference",
+            "src": "assets/images/pure-living-cotton.webp",
+            "source": "https://cdn.shopify.com/s/files/1/1612/0357/products/organic-cotton-decorative-pillow-inserts-132122733087672304.jpg?v=1743075606",
+            "sourcePage": "https://purelivingspace.com/products/100-organic-pillow-decorative-inserts?variant=29315854157",
+            "original_asset_url_recorded": true
+          },
+          "subtotal_usd": 846.0
+        },
+        {
+          "role": "White covers",
+          "name": "6 × White 24-inch 100% cotton cover · 58028J-24X24-WHITE",
+          "url_key": "covers",
+          "unit": 37.8,
+          "qty": 6,
+          "shipping": 0.0,
+          "shipping_note": "Observed six-cover cart: $226.80. Two-cover cart was $108, so the six-cover discount is quantity-dependent; do not reuse $37.80 for a two-cover purchase without checking. Seller advertised free shipping over $100; tax not included.",
+          "material": "100% cotton exterior; White. Covers are sold individually; inserts are separate.",
+          "image": "white_cover",
+          "photo_label": "Retailer White cover reference; 24-inch variant and price selected separately.",
+          "url": "https://www.thecompanystore.com/texture-decorative-square-pillow-cover/58028J.html?dwvar_58028J_color=WHITE&dwvar_58028J_size=24X24",
+          "image_record": {
+            "key": "white_cover",
+            "local": "assets/images/company-store-white-cover.webp",
+            "product_url": "https://www.thecompanystore.com/texture-decorative-square-pillow-cover/58028J.html?dwvar_58028J_color=WHITE",
+            "remote_original": null,
+            "sha256": "fbc23c9412a5f578de61e158c1748f7b61f831f082b5687c7c7bdb6ca3eb4453",
+            "bytes": 31622,
+            "alt": "6 × White 24-inch 100% cotton cover · 58028J-24X24-WHITE · Retailer White cover reference; 24-inch variant and price selected separately.",
+            "kind": "Product reference",
+            "src": "assets/images/company-store-white-cover.webp",
+            "source": "https://www.thecompanystore.com/texture-decorative-square-pillow-cover/58028J.html?dwvar_58028J_color=WHITE",
+            "sourcePage": "https://www.thecompanystore.com/texture-decorative-square-pillow-cover/58028J.html?dwvar_58028J_color=WHITE",
+            "original_asset_url_recorded": false
+          },
+          "subtotal_usd": 226.8
+        }
+      ],
+      "images": [
+        {
+          "key": "bondholmen",
+          "local": "assets/images/bondholmen-frame.webp",
+          "product_url": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "remote_original": null,
+          "sha256": "58fec9e65c7db9ff11d18cd677c2b4cc450f6dc51d2c2627711cdd8f1de9f1d7",
+          "bytes": 48470,
+          "alt": "IKEA BONDHOLMEN bare brown loveseat frame; separate cotton inserts and white cotton covers are not included",
+          "kind": "Manufacturer frame reference",
+          "src": "assets/images/bondholmen-frame.webp",
+          "source": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "sourcePage": "https://www.ikea.com/us/en/p/bondholmen-loveseat-outdoor-brown-80558184/",
+          "original_asset_url_recorded": false
+        }
+      ],
+      "image": "assets/images/bondholmen-frame.webp",
+      "imageAlt": "IKEA BONDHOLMEN bare brown loveseat frame; separate cotton inserts and white cotton covers are not included",
+      "imageNote": "Manufacturer reference for the bare Brown BONDHOLMEN frame, not an assembled cotton-pillow build. The retailer insert-family photo is not proof of 24-inch dimensions, closure, fill or fit; the White cover is a separate product.",
+      "materialCaveat": "Component-specific natural materials are described in the listing; whole-item thread, zippers, fasteners, finishes and support compositions are not established.",
+      "sources": [
+        "frame",
+        "pure_cotton",
+        "covers",
         "frame_dimensions"
       ],
       "integrityRank": 0,
@@ -540,6 +661,13 @@
       "type": "Retailer / manufacturer",
       "title": "White Futon Cover",
       "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
+    },
+    {
+      "id": "pure_cotton",
+      "url": "https://purelivingspace.com/products/100-organic-pillow-decorative-inserts?variant=29315854157",
+      "type": "Retailer / manufacturer",
+      "title": "Pure Cotton",
+      "note": "Selected configuration and claims observed November 29, 2026; see card for evidence limitations."
     }
   ],
   "exclusions": [
@@ -554,6 +682,14 @@
     {
       "name": "CeCe's organic-cotton cover alternative",
       "reason": "A less-bright natural cotton-cover family exists, but no compatible six-cover price, exact White shade and freight combination was verified. It is not counted as a cheaper replacement for the Company Store covers."
+    },
+    {
+      "name": "Cottoned custom cotton cushions",
+      "reason": "Reported custom forms priced 4-inch seats rather than the reference 4.75-inch thickness; the back form did not expose a loft field, and Max Cotton 000 is not a verified official white or light-gray selection. Fabric, compression and manufacturing-tolerance caveats remain. No complete fitted, color-qualified package was promoted; request exact back loft, final color and custom-return terms before using any form quote."
+    },
+    {
+      "name": "Pure Living Space cotton and kapok alternatives",
+      "reason": "The 24-inch cotton insert is retained as a separately priced, fully selected loose-pillow build, not fitted structural support. The 24-inch cotton add-zipper option is $149 rather than the selected $141 no-zipper configuration. Stock 25-inch kapok inserts were not paired with the verified 24-inch white cover; they require a different cover/fit decision, and their interior ticking is not established by the retailer as white or light-gray upholstery."
     }
   ]
 }

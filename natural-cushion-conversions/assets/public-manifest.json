@@ -45,19 +45,26 @@
       "file": "assets/images/white-futon-cover.webp",
       "sha256": "3204524218ba3b0ecfc379efe4d2a643149472ff83c50851f566fa9a164319ec",
       "source_page": "https://cottoncloudfutons.com/products/overall-white?variant=41162379460757"
+    },
+    {
+      "file": "assets/images/pure-living-cotton.webp",
+      "sha256": "7494cdba3dc68da7c2822231008849410bbb2a07e23fd7d955a585d4ea38963e",
+      "source_page": "https://purelivingspace.com/products/100-organic-pillow-decorative-inserts?variant=29315854157"
     }
   ],
   "calculated_subtotals_usd": {
     "white-pillow-build": 894.19,
     "natural-futon-build": 898.83,
     "white-futon-build": 1284.0,
-    "custom-fitted-seat-build": 955.99
+    "custom-fitted-seat-build": 955.99,
+    "white-organic-cotton-pillow-build": 1302.79
   },
   "complete_project": {
     "white-pillow-build": true,
     "natural-futon-build": true,
     "white-futon-build": true,
-    "custom-fitted-seat-build": false
+    "custom-fitted-seat-build": false,
+    "white-organic-cotton-pillow-build": true
   },
   "unresolved_freight": {
     "white-pillow-build": [
@@ -70,6 +77,10 @@
     "white-futon-build": [],
     "custom-fitted-seat-build": [
       "1 × IKEA BONDHOLMEN · 805.581.84"
+    ],
+    "white-organic-cotton-pillow-build": [
+      "1 × IKEA BONDHOLMEN brown loveseat · 805.581.84",
+      "6 × 100% Organic Cotton Pillow Decorative Inserts · 24 × 24 · No Zipper · PLS764"
     ]
   },
   "none_of_these_are_delivered_totals": true

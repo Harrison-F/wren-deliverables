@@ -47,6 +47,10 @@
     "bytes": 43624,
     "sha256": "988f9b9bb120f80ca94ebe0a60b4bf903d95c1d0195e8953480f052dbe6b6bd5"
   },
+  "assets/images/pure-living-cotton.webp": {
+    "bytes": 77414,
+    "sha256": "7494cdba3dc68da7c2822231008849410bbb2a07e23fd7d955a585d4ea38963e"
+  },
   "assets/images/white-futon-cover.webp": {
     "bytes": 498,
     "sha256": "3204524218ba3b0ecfc379efe4d2a643149472ff83c50851f566fa9a164319ec"
@@ -56,8 +60,8 @@
     "sha256": "231c31b7c085ee263503e43e30f59434d4fac24fb483bc334dc3c8b3d78d12e6"
   },
   "assets/public-manifest.json": {
-    "bytes": 3127,
-    "sha256": "c8a4800493a3436daff9b925f8d25f747966106c2f2336bd92e00e4fcc9a0f05"
+    "bytes": 3697,
+    "sha256": "346b129911ed89e82368332ee68c9d6cff15820cd7db60491eac2e9996b52f63"
   },
   "assets/research.css": {
     "bytes": 17206,
@@ -68,16 +72,16 @@
     "sha256": "3e38fda94a7e5ad74ad09ea65ae5dab6efe5416b397ef058859607f1b1cb50c2"
   },
   "build-report.json": {
-    "bytes": 358,
-    "sha256": "a7142e73b2e4c82afc52c71a4074cebea606979a3ed0cb5a4b4f9a8f410013d0"
+    "bytes": 372,
+    "sha256": "3b0db31ea9a5d48cedf046bfb32acbb1203984d6c0c12641b991c2d5bca6d59e"
   },
   "data/library.json": {
     "bytes": 368,
     "sha256": "477597fab47026a78a63cc158df7772cfd3db931977ef48e616248c59e8e5be7"
   },
   "data/topics/natural-cushion-conversions.json": {
-    "bytes": 35441,
-    "sha256": "6a2907703198e5992013f3ca13884d849d058cbcaf9547411b11ea83e8e0f290"
+    "bytes": 46337,
+    "sha256": "cc15545aa3d08b836b86d0e9bddda1d3146881128b3dd8e70aac9f17f267ce7d"
   },
   "index.html": {
     "bytes": 2260,
