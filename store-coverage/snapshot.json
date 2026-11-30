@@ -223,7 +223,7 @@
     {
       "name": "Industry of All Nations",
       "status": "monitored",
-      "checkpoint": "2026-11-28",
+      "checkpoint": "2026-11-30",
       "unit": "variants",
       "total": 2193,
       "cached": 152,
@@ -232,8 +232,8 @@
       "fields": {
         "color": 2109,
         "category": 1950,
-        "named": null,
-        "composition": null,
+        "named": 1923,
+        "composition": 1798,
         "size": 2060,
         "price": 2193,
         "currency": 2193,
