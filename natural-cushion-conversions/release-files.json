@@ -73,7 +73,7 @@
   },
   "build-report.json": {
     "bytes": 372,
-    "sha256": "3b0db31ea9a5d48cedf046bfb32acbb1203984d6c0c12641b991c2d5bca6d59e"
+    "sha256": "2dccd7958b7c1df6ca2087b64745702d2c53778834f30b0591c0fdf4a3b47f62"
   },
   "data/library.json": {
     "bytes": 368,
@@ -84,7 +84,11 @@
     "sha256": "cc15545aa3d08b836b86d0e9bddda1d3146881128b3dd8e70aac9f17f267ce7d"
   },
   "index.html": {
-    "bytes": 2260,
-    "sha256": "ddc9323f750b22522f7999005b098769be05d942823ef6ba562ceb5d58782371"
+    "bytes": 2314,
+    "sha256": "65d14641158cedddd28f46e5e19017810909e931b94a56fc9376ae8f7f6c4a63"
+  },
+  "modern-brass.html": {
+    "bytes": 177475,
+    "sha256": "f0c912c516de3b434820273c592eccb106cbeb71f4886ad6eb31a86eef881c31"
   }
 }
