@@ -1,19 +1,14 @@
 {
   "slug": "natural-cushion-conversions",
-  "builds": 5,
-  "component_links": 14,
-  "local_photos": 10,
+  "builds": 2,
+  "component_links": 6,
+  "local_photos": 6,
   "known_subtotals": [
     894.19,
-    898.83,
-    1284.0,
-    955.99,
-    1302.79
+    898.83
   ],
-  "incomplete_subtotals": [
-    "custom-fitted-seat-build"
-  ],
-  "white_futon_price_difference": "385.17",
+  "incomplete_subtotals": [],
+  "exclusive_budget_usd": 900,
   "output": "natural-cushion-conversions",
-  "public_file_count": 24
+  "public_file_count": 20
 }

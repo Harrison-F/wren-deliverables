@@ -17,11 +17,6 @@
       "source_page": "https://www.thecompanystore.com/texture-decorative-square-pillow-cover/58028J.html?dwvar_58028J_color=WHITE"
     },
     {
-      "file": "assets/images/home-of-wool-seat-cover.webp",
-      "sha256": "03cbd1834fdf071d3c5554e161fa0fed4610062776dd7d75275e9ca60e2fd6e0",
-      "source_page": "https://homeofwool.com/shop/seat-cushion/"
-    },
-    {
       "file": "assets/images/kd-studio-frame.webp",
       "sha256": "988f9b9bb120f80ca94ebe0a60b4bf903d95c1d0195e8953480f052dbe6b6bd5",
       "source_page": "https://kdframes.com/products/copy-of-studio-bifold-futon?variant=28925182544"
@@ -35,36 +30,15 @@
       "file": "assets/images/comfortpure-natural-cover.webp",
       "sha256": "7f984e42e3ef9be0f1cc11eb4990bdc444ad96ed14d050c0902df26a497424ed",
       "source_page": "https://comfortpure.com/products/premium-twill-cotton-futon-cover?variant=43832624971956"
-    },
-    {
-      "file": "assets/images/cottoncloud-futon.webp",
-      "sha256": "4ef362d6ef9a55ba4f48cfc658781ae9f8565c5aadd9547d2a7babef0a551142",
-      "source_page": "https://www.cottoncloudfutons.com/products/8-all-cotton-wool-futon?variant=43362569683093"
-    },
-    {
-      "file": "assets/images/white-futon-cover.webp",
-      "sha256": "3204524218ba3b0ecfc379efe4d2a643149472ff83c50851f566fa9a164319ec",
-      "source_page": "https://cottoncloudfutons.com/products/overall-white?variant=41162379460757"
-    },
-    {
-      "file": "assets/images/pure-living-cotton.webp",
-      "sha256": "7494cdba3dc68da7c2822231008849410bbb2a07e23fd7d955a585d4ea38963e",
-      "source_page": "https://purelivingspace.com/products/100-organic-pillow-decorative-inserts?variant=29315854157"
     }
   ],
   "calculated_subtotals_usd": {
     "white-pillow-build": 894.19,
-    "natural-futon-build": 898.83,
-    "white-futon-build": 1284.0,
-    "custom-fitted-seat-build": 955.99,
-    "white-organic-cotton-pillow-build": 1302.79
+    "natural-futon-build": 898.83
   },
   "complete_project": {
     "white-pillow-build": true,
-    "natural-futon-build": true,
-    "white-futon-build": true,
-    "custom-fitted-seat-build": false,
-    "white-organic-cotton-pillow-build": true
+    "natural-futon-build": true
   },
   "unresolved_freight": {
     "white-pillow-build": [
@@ -73,14 +47,6 @@
     "natural-futon-build": [
       "1 × Bio Sleep Saumur · Full · Organic case",
       "1 × Natural / Full / 6–9 in cover · PF-DFSP-IMPORTED-NL-FL"
-    ],
-    "white-futon-build": [],
-    "custom-fitted-seat-build": [
-      "1 × IKEA BONDHOLMEN · 805.581.84"
-    ],
-    "white-organic-cotton-pillow-build": [
-      "1 × IKEA BONDHOLMEN brown loveseat · 805.581.84",
-      "6 × 100% Organic Cotton Pillow Decorative Inserts · 24 × 24 · No Zipper · PLS764"
     ]
   },
   "none_of_these_are_delivered_totals": true

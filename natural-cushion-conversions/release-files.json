@@ -35,33 +35,17 @@
     "bytes": 31622,
     "sha256": "fbc23c9412a5f578de61e158c1748f7b61f831f082b5687c7c7bdb6ca3eb4453"
   },
-  "assets/images/cottoncloud-futon.webp": {
-    "bytes": 104110,
-    "sha256": "4ef362d6ef9a55ba4f48cfc658781ae9f8565c5aadd9547d2a7babef0a551142"
-  },
-  "assets/images/home-of-wool-seat-cover.webp": {
-    "bytes": 95668,
-    "sha256": "03cbd1834fdf071d3c5554e161fa0fed4610062776dd7d75275e9ca60e2fd6e0"
-  },
   "assets/images/kd-studio-frame.webp": {
     "bytes": 43624,
     "sha256": "988f9b9bb120f80ca94ebe0a60b4bf903d95c1d0195e8953480f052dbe6b6bd5"
-  },
-  "assets/images/pure-living-cotton.webp": {
-    "bytes": 77414,
-    "sha256": "7494cdba3dc68da7c2822231008849410bbb2a07e23fd7d955a585d4ea38963e"
-  },
-  "assets/images/white-futon-cover.webp": {
-    "bytes": 498,
-    "sha256": "3204524218ba3b0ecfc379efe4d2a643149472ff83c50851f566fa9a164319ec"
   },
   "assets/product-sort.js": {
     "bytes": 721,
     "sha256": "231c31b7c085ee263503e43e30f59434d4fac24fb483bc334dc3c8b3d78d12e6"
   },
   "assets/public-manifest.json": {
-    "bytes": 3697,
-    "sha256": "346b129911ed89e82368332ee68c9d6cff15820cd7db60491eac2e9996b52f63"
+    "bytes": 2135,
+    "sha256": "438e345ac90f8e460cc1a3997f0a1ca1ecb551830107442f3c95e878d60a8988"
   },
   "assets/research.css": {
     "bytes": 17206,
@@ -72,23 +56,23 @@
     "sha256": "3e38fda94a7e5ad74ad09ea65ae5dab6efe5416b397ef058859607f1b1cb50c2"
   },
   "build-report.json": {
-    "bytes": 372,
-    "sha256": "2dccd7958b7c1df6ca2087b64745702d2c53778834f30b0591c0fdf4a3b47f62"
+    "bytes": 286,
+    "sha256": "0c888edecfe21fffb2dacf60b7a0d46b800094cfe19d148e06134bd7b18d49ed"
   },
   "data/library.json": {
-    "bytes": 368,
-    "sha256": "477597fab47026a78a63cc158df7772cfd3db931977ef48e616248c59e8e5be7"
+    "bytes": 361,
+    "sha256": "06acc0431cf0681f9184fe19e1a322b9052fd2b7cd17f9f6c41ba908d47bae50"
   },
   "data/topics/natural-cushion-conversions.json": {
-    "bytes": 46337,
-    "sha256": "cc15545aa3d08b836b86d0e9bddda1d3146881128b3dd8e70aac9f17f267ce7d"
+    "bytes": 18902,
+    "sha256": "00c6034ec28d8a65bb52f55e38a7d44a392bebc9d9341e52944e5752dd11bbbf"
   },
   "index.html": {
     "bytes": 2314,
     "sha256": "65d14641158cedddd28f46e5e19017810909e931b94a56fc9376ae8f7f6c4a63"
   },
   "modern-brass.html": {
-    "bytes": 177475,
-    "sha256": "f0c912c516de3b434820273c592eccb106cbeb71f4886ad6eb31a86eef881c31"
+    "bytes": 2426,
+    "sha256": "1e610411d15b4fd8cfaa1be028c7058d794ce70db0c346655783586d09a2fd86"
   }
 }
