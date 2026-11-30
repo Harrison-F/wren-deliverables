@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-11-30T04:36:27Z",
+  "checked_at": "2026-11-30T10:36:27Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-11-30T04:36:06.714019+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-11-30T10:36:06.741795+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -17,7 +17,7 @@
       "name": "Arc’teryx",
       "source": "https://arcteryx.com/us/en",
       "status": "verified_offer",
-      "note": "Observed 2026-11-30T04:36:06.614189+00:00 · Black Friday sale: up to 40% off select gear, not a uniform discount."
+      "note": "Observed 2026-11-30T10:36:06.687668+00:00 · Black Friday sale: up to 40% off select gear, not a uniform discount."
     },
     {
       "name": "ARKET",
@@ -35,7 +35,7 @@
       "name": "Carhartt",
       "source": "https://www.carhartt.com/c/black-friday",
       "status": "verified_offer",
-      "note": "Observed 2026-11-30T04:36:14.880476+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
+      "note": "Observed 2026-11-30T10:36:13.584177+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
     },
     {
       "name": "Carhartt WIP",
@@ -53,7 +53,7 @@
       "name": "Hawes & Curtis",
       "source": "https://www.hawesandcurtis.com/sale",
       "status": "verified_offer",
-      "note": "Observed 2026-11-30T04:36:16.367587+00:00 · Black Friday sale: up to 60% off sale styles, not a uniform discount."
+      "note": "Observed 2026-11-30T10:36:16.289370+00:00 · Black Friday sale: up to 60% off sale styles, not a uniform discount."
     },
     {
       "name": "Helmut Lang",
@@ -125,13 +125,13 @@
       "name": "Yohji Yamamoto",
       "source": "https://theshopyohjiyamamoto.com/blogs/news/bf2026",
       "status": "verified_offer",
-      "note": "Observed 2026-11-30T04:36:24.714361+00:00 · bf26: 10% off eligible brands online; membership and login required. Ends November 30 at 23:59 JST."
+      "note": "Observed 2026-11-30T10:36:23.951889+00:00 · bf26: 10% off eligible brands online; membership and login required. Ends November 30 at 23:59 JST."
     },
     {
       "name": "Études",
       "source": "https://www.etudes-studio.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-11-30T04:36:23.527707+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
+      "note": "Observed 2026-11-30T10:36:22.952224+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
     }
   ]
 }
