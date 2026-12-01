@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-01T10:36:26Z",
+  "checked_at": "2026-12-01T16:36:28Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-01T10:36:05.530099+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-01T16:36:07.827571+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -35,7 +35,7 @@
       "name": "Carhartt",
       "source": "https://www.carhartt.com/c/black-friday",
       "status": "verified_offer",
-      "note": "Observed 2026-12-01T10:36:12.741809+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
+      "note": "Observed 2026-12-01T16:36:16.005397+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
     },
     {
       "name": "Carhartt WIP",
@@ -77,7 +77,7 @@
       "name": "PRM",
       "source": "https://prm.com/us/s/black-friday",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-11-29T10:36+00:00: Page HTTP 403."
+      "note": "Page HTTP 403."
     },
     {
       "name": "Rains",
@@ -95,13 +95,13 @@
       "name": "Sandro",
       "source": "https://us.sandro-paris.com/en/mens/sale/coats-jackets/",
       "status": "stale_evidence",
-      "note": "Redirect outside approved surface. Last public offer observation: 2026-11-26. Current terms unverified. Prior advertisement: Observed 2026-11-26T04:36:20.169516+00:00 · Thanksgiving Event: 30% off Fall/Winter styles; exclusions and stacking unverified. Sale advertises up to 50% off, not a uniform discount."
+      "note": "Not rechecked during retry delay. Last check 2026-12-01T10:36+00:00: Redirect outside approved surface. Last public offer observation: 2026-11-26. Current terms unverified. Prior advertisement: Observed 2026-11-26T04:36:20.169516+00:00 · Thanksgiving Event: 30% off Fall/Winter styles; exclusions and stacking unverified. Sale advertises up to 50% off, not a uniform discount."
     },
     {
       "name": "SCRT",
       "source": "https://scrt.onl/",
-      "status": "ambiguous",
-      "note": "Campaign or discount wording found; no verified general terms."
+      "status": "no_verified_offer",
+      "note": "No general promotion verified on the checked public page."
     },
     {
       "name": "SSENSE",
@@ -131,7 +131,7 @@
       "name": "Études",
       "source": "https://www.etudes-studio.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-01T10:36:22.420649+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
+      "note": "Observed 2026-12-01T16:36:24.936620+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
     }
   ]
 }
