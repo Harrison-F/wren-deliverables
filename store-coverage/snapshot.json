@@ -232,8 +232,8 @@
       "fields": {
         "color": 2109,
         "category": 1950,
-        "named": 1923,
-        "composition": 1798,
+        "named": null,
+        "composition": null,
         "size": 2060,
         "price": 2193,
         "currency": 2193,
