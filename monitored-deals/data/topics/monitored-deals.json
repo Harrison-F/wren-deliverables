@@ -7,7 +7,7 @@
   "updated": "2026-11-23T15:40:03.874420+00:00",
   "recommendation": {
     "title": "All apparel · S or M tops · 30 × 32 trousers · other fits under Check size",
-    "text": "980 size-stock matches · 327 need size checks · saved inventories, not live checkout",
+    "text": "989 size-stock matches · 330 need size checks · saved inventories, not live checkout",
     "test": "Natural fibres + viscose, rayon, modal, lyocell and acetate. No disclosed synthetics."
   },
   "defaultSort": "price",
@@ -89472,6 +89472,712 @@
       "image": "assets/images/gallery-4d35041fbce5973599f5cf3f.webp",
       "imageAlt": "A.P.C. · Item H hoodie",
       "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-b276443057e64c2c",
+      "name": "A.P.C. · Ignore The Beat t-shirt (M)",
+      "url": "https://www.apc-us.com/products/ignore-the-beat-t-shirt-codeu-m26476-aab?variant=43819829461091",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Shirt",
+      "color": "AAB - White",
+      "unitPriceUSD": 65.0,
+      "priceLabel": "$65.00",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "S and M",
+      "summary": "S and M",
+      "verdict": "Shirt",
+      "facts": {
+        "Fabric": "100% organic cotton",
+        "Size": "S and M"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-7bca919fbc686125cdb500d1.webp",
+          "alt": "A.P.C. · Ignore The Beat t-shirt (M)"
+        },
+        {
+          "src": "assets/images/gallery-d09b4e4a24c20153272b819a.webp",
+          "alt": "A.P.C. · Ignore The Beat t-shirt (M)"
+        },
+        {
+          "src": "assets/images/gallery-c78dbea09c4e2f61607a8843.webp",
+          "alt": "A.P.C. · Ignore The Beat t-shirt (M)"
+        },
+        {
+          "src": "assets/images/gallery-a36bc638d83040df8bfd4fb6.webp",
+          "alt": "A.P.C. · Ignore The Beat t-shirt (M)"
+        },
+        {
+          "src": "assets/images/gallery-f267fb3c74287c2ee0c922b4.webp",
+          "alt": "A.P.C. · Ignore The Beat t-shirt (M)"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "matches"
+      ],
+      "sizeLinks": [
+        {
+          "size": "S",
+          "url": "https://www.apc-us.com/products/ignore-the-beat-t-shirt-codeu-m26476-aab?variant=43819829461091",
+          "variantId": "43819829461091",
+          "originalPriceUSD": 130.0
+        },
+        {
+          "size": "M",
+          "url": "https://www.apc-us.com/products/ignore-the-beat-t-shirt-codeu-m26476-aab?variant=43819829493859",
+          "variantId": "43819829493859",
+          "originalPriceUSD": 130.0
+        }
+      ],
+      "image": "assets/images/gallery-7bca919fbc686125cdb500d1.webp",
+      "imageAlt": "A.P.C. · Ignore The Beat t-shirt (M)",
+      "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-41ad2b9a77065463",
+      "name": "A.P.C. · Délavé ample T-shirt",
+      "url": "https://www.apc-us.com/products/delave-ample-t-shirt-cohbs-h26533_aac?variant=43797185265763",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Shirt",
+      "color": "AAC - Off white",
+      "unitPriceUSD": 77.0,
+      "priceLabel": "$77.00",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "M",
+      "summary": "M",
+      "verdict": "Shirt",
+      "facts": {
+        "Fabric": "100% organic cotton",
+        "Size": "M"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-1f6f34cfd528b541a2c83a23.webp",
+          "alt": "A.P.C. · Délavé ample T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-01919a8d65ff506d96a2717b.webp",
+          "alt": "A.P.C. · Délavé ample T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-5a0c1ae3fd741d36470df750.webp",
+          "alt": "A.P.C. · Délavé ample T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-fdc480db71f479063cd9c2ab.webp",
+          "alt": "A.P.C. · Délavé ample T-shirt"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "matches"
+      ],
+      "sizeLinks": [
+        {
+          "size": "M",
+          "url": "https://www.apc-us.com/products/delave-ample-t-shirt-cohbs-h26533_aac?variant=43797185265763",
+          "variantId": "43797185265763",
+          "originalPriceUSD": 110.0
+        }
+      ],
+      "image": "assets/images/gallery-1f6f34cfd528b541a2c83a23.webp",
+      "imageAlt": "A.P.C. · Délavé ample T-shirt",
+      "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-844f3505530967cc",
+      "name": "A.P.C. · Niclas T-shirt",
+      "url": "https://www.apc-us.com/products/niclas-t-shirt-cohmw-h26577_iah?variant=43587373072483",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Shirt",
+      "color": "IAH - Blue",
+      "unitPriceUSD": 87.5,
+      "priceLabel": "$87.50",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "M",
+      "summary": "M",
+      "verdict": "Shirt",
+      "facts": {
+        "Fabric": "100% organic cotton",
+        "Size": "M"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-12dabbf7a033d8c12e49cc09.webp",
+          "alt": "A.P.C. · Niclas T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-11ca9651bb718c1095298c2b.webp",
+          "alt": "A.P.C. · Niclas T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-f8a7295f8a348e653ffb9d25.webp",
+          "alt": "A.P.C. · Niclas T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-456b83507292e4eb9c8b66ec.webp",
+          "alt": "A.P.C. · Niclas T-shirt"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "matches"
+      ],
+      "sizeLinks": [
+        {
+          "size": "M",
+          "url": "https://www.apc-us.com/products/niclas-t-shirt-cohmw-h26577_iah?variant=43587373072483",
+          "variantId": "43587373072483",
+          "originalPriceUSD": 175.0
+        }
+      ],
+      "image": "assets/images/gallery-12dabbf7a033d8c12e49cc09.webp",
+      "imageAlt": "A.P.C. · Niclas T-shirt",
+      "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-c207a49715c047bf",
+      "name": "A.P.C. · Boxy Petit VPC T-shirt",
+      "url": "https://www.apc-us.com/products/boxy-petit-vpc-t-shirt-cohbq-h26391_apa?variant=43581590110307",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Shirt",
+      "color": "APA - Ecru",
+      "unitPriceUSD": 122.5,
+      "priceLabel": "$122.50",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "M",
+      "summary": "M",
+      "verdict": "Shirt",
+      "facts": {
+        "Fabric": "100% organic cotton",
+        "Size": "M"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-ebb927355974cdb3e3eef840.webp",
+          "alt": "A.P.C. · Boxy Petit VPC T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-7349812af839c140e7eefadb.webp",
+          "alt": "A.P.C. · Boxy Petit VPC T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-1d353b953722ec9dbb520b79.webp",
+          "alt": "A.P.C. · Boxy Petit VPC T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-03e98657dc60a933d2b6da9f.webp",
+          "alt": "A.P.C. · Boxy Petit VPC T-shirt"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "matches"
+      ],
+      "sizeLinks": [
+        {
+          "size": "M",
+          "url": "https://www.apc-us.com/products/boxy-petit-vpc-t-shirt-cohbq-h26391_apa?variant=43581590110307",
+          "variantId": "43581590110307",
+          "originalPriceUSD": 175.0
+        }
+      ],
+      "image": "assets/images/gallery-ebb927355974cdb3e3eef840.webp",
+      "imageAlt": "A.P.C. · Boxy Petit VPC T-shirt",
+      "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-be634764679da43a",
+      "name": "A.P.C. · Item sweatshirt",
+      "url": "https://www.apc-us.com/products/item-sweatshirt-lzz?variant=41338564214883",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Sweater",
+      "color": "LZZ - Black",
+      "unitPriceUSD": 127.5,
+      "priceLabel": "$127.50",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "S",
+      "summary": "S",
+      "verdict": "Sweater",
+      "facts": {
+        "Fabric": "100% cotton",
+        "Size": "S"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-8b37925915c6ec66fdbc6337.webp",
+          "alt": "A.P.C. · Item sweatshirt"
+        },
+        {
+          "src": "assets/images/gallery-154f0d032465d4b9f709ed9f.webp",
+          "alt": "A.P.C. · Item sweatshirt"
+        },
+        {
+          "src": "assets/images/gallery-cab5c2e296e63061a606f6b5.webp",
+          "alt": "A.P.C. · Item sweatshirt"
+        },
+        {
+          "src": "assets/images/gallery-219658fc7b4b79a713dc55ff.webp",
+          "alt": "A.P.C. · Item sweatshirt"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "matches"
+      ],
+      "sizeLinks": [
+        {
+          "size": "S",
+          "url": "https://www.apc-us.com/products/item-sweatshirt-lzz?variant=41338564214883",
+          "variantId": "41338564214883",
+          "originalPriceUSD": 255.0
+        }
+      ],
+      "image": "assets/images/gallery-8b37925915c6ec66fdbc6337.webp",
+      "imageAlt": "A.P.C. · Item sweatshirt",
+      "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-07c0e92ad167ff67",
+      "name": "A.P.C. · Miles short-sleeve shirt",
+      "url": "https://www.apc-us.com/products/miles-short-sleeve-shirt-cohng-h12645_lab?variant=43587376808035",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Shirt",
+      "color": "LAB - Pale grey",
+      "unitPriceUSD": 147.5,
+      "priceLabel": "$147.50",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "S and M",
+      "summary": "S and M",
+      "verdict": "Shirt",
+      "facts": {
+        "Fabric": "100% organic cotton",
+        "Size": "S and M"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-43659d0273708a3f38a600fd.webp",
+          "alt": "A.P.C. · Miles short-sleeve shirt"
+        },
+        {
+          "src": "assets/images/gallery-109b213e7b8bc511990b8112.webp",
+          "alt": "A.P.C. · Miles short-sleeve shirt"
+        },
+        {
+          "src": "assets/images/gallery-31c01a2c2d74db37451bbae6.webp",
+          "alt": "A.P.C. · Miles short-sleeve shirt"
+        },
+        {
+          "src": "assets/images/gallery-a5c7f51f1892b11fec984fd3.webp",
+          "alt": "A.P.C. · Miles short-sleeve shirt"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "matches"
+      ],
+      "sizeLinks": [
+        {
+          "size": "S",
+          "url": "https://www.apc-us.com/products/miles-short-sleeve-shirt-cohng-h12645_lab?variant=43587376808035",
+          "variantId": "43587376808035",
+          "originalPriceUSD": 295.0
+        },
+        {
+          "size": "M",
+          "url": "https://www.apc-us.com/products/miles-short-sleeve-shirt-cohng-h12645_lab?variant=43587376840803",
+          "variantId": "43587376840803",
+          "originalPriceUSD": 295.0
+        }
+      ],
+      "image": "assets/images/gallery-43659d0273708a3f38a600fd.webp",
+      "imageAlt": "A.P.C. · Miles short-sleeve shirt",
+      "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-290dd518643a17a4",
+      "name": "A.P.C. · Quarter T-shirt",
+      "url": "https://www.apc-us.com/products/quarter-t-shirt-cohmw-h26545_bld?variant=43587371073635",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Shirt",
+      "color": "BLD - Beige",
+      "unitPriceUSD": 154.0,
+      "priceLabel": "$154.00",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "S and M",
+      "summary": "S and M",
+      "verdict": "Shirt",
+      "facts": {
+        "Fabric": "100% organic cotton",
+        "Size": "S and M"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-911ca13acefbe2fcc2272af5.webp",
+          "alt": "A.P.C. · Quarter T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-591771d2e67bca15f8457193.webp",
+          "alt": "A.P.C. · Quarter T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-acf5d6595eb2ca6743d7ef2b.webp",
+          "alt": "A.P.C. · Quarter T-shirt"
+        },
+        {
+          "src": "assets/images/gallery-aefce7d51ac1ccf30109066e.webp",
+          "alt": "A.P.C. · Quarter T-shirt"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "matches"
+      ],
+      "sizeLinks": [
+        {
+          "size": "S",
+          "url": "https://www.apc-us.com/products/quarter-t-shirt-cohmw-h26545_bld?variant=43587371073635",
+          "variantId": "43587371073635",
+          "originalPriceUSD": 220.0
+        },
+        {
+          "size": "M",
+          "url": "https://www.apc-us.com/products/quarter-t-shirt-cohmw-h26545_bld?variant=43587371106403",
+          "variantId": "43587371106403",
+          "originalPriceUSD": 220.0
+        }
+      ],
+      "image": "assets/images/gallery-911ca13acefbe2fcc2272af5.webp",
+      "imageAlt": "A.P.C. · Quarter T-shirt",
+      "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-b3322ee8c1b58c29",
+      "name": "A.P.C. · Fairfax jeans",
+      "url": "https://www.apc-us.com/products/fairfax-jeans-cohgi-m09156_aad?variant=43937392459875",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Trousers",
+      "color": "AAD - Ecru",
+      "unitPriceUSD": 175.0,
+      "priceLabel": "$175.00",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "30 waist",
+      "summary": "30 waist",
+      "verdict": "Trousers",
+      "facts": {
+        "Fabric": "100% organic cotton",
+        "Size": "30 waist"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-dae2af6b33a353c1c06a029d.webp",
+          "alt": "A.P.C. · Fairfax jeans"
+        },
+        {
+          "src": "assets/images/gallery-c42167d826f90d651d107740.webp",
+          "alt": "A.P.C. · Fairfax jeans"
+        },
+        {
+          "src": "assets/images/gallery-3d174c663fd0bec3d3e0c523.webp",
+          "alt": "A.P.C. · Fairfax jeans"
+        },
+        {
+          "src": "assets/images/gallery-2f63b18b6902b3076b094d51.webp",
+          "alt": "A.P.C. · Fairfax jeans"
+        },
+        {
+          "src": "assets/images/gallery-1418385117ec8bc57009f954.webp",
+          "alt": "A.P.C. · Fairfax jeans"
+        },
+        {
+          "src": "assets/images/gallery-4b7d66cd076871aaa3ecd45f.webp",
+          "alt": "A.P.C. · Fairfax jeans"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "size-review"
+      ],
+      "sizeLinks": [
+        {
+          "size": "30 waist",
+          "url": "https://www.apc-us.com/products/fairfax-jeans-cohgi-m09156_aad?variant=43937392459875",
+          "variantId": "43937392459875",
+          "originalPriceUSD": 350.0
+        }
+      ],
+      "image": "assets/images/gallery-dae2af6b33a353c1c06a029d.webp",
+      "imageAlt": "A.P.C. · Fairfax jeans",
+      "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-b415205fe5e00d57",
+      "name": "A.P.C. · Malo shirt",
+      "url": "https://www.apc-us.com/products/malo-shirt-cohlh-h12553-iaf?variant=43819552407651",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Shirt",
+      "color": "IAF - Glacier blue",
+      "unitPriceUSD": 175.0,
+      "priceLabel": "$175.00",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "S and M",
+      "summary": "S and M",
+      "verdict": "Shirt",
+      "facts": {
+        "Fabric": "100% organic cotton",
+        "Size": "S and M"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-72413c3a3390211e1123460f.webp",
+          "alt": "A.P.C. · Malo shirt"
+        },
+        {
+          "src": "assets/images/gallery-ff46fc0eba9b471810114e8e.webp",
+          "alt": "A.P.C. · Malo shirt"
+        },
+        {
+          "src": "assets/images/gallery-109120b53c6edd0f3bb3bb2a.webp",
+          "alt": "A.P.C. · Malo shirt"
+        },
+        {
+          "src": "assets/images/gallery-2cd1a9eb97b0f3e1297b49ef.webp",
+          "alt": "A.P.C. · Malo shirt"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "matches"
+      ],
+      "sizeLinks": [
+        {
+          "size": "S",
+          "url": "https://www.apc-us.com/products/malo-shirt-cohlh-h12553-iaf?variant=43819552407651",
+          "variantId": "43819552407651",
+          "originalPriceUSD": 350.0
+        },
+        {
+          "size": "M",
+          "url": "https://www.apc-us.com/products/malo-shirt-cohlh-h12553-iaf?variant=43819552440419",
+          "variantId": "43819552440419",
+          "originalPriceUSD": 350.0
+        }
+      ],
+      "image": "assets/images/gallery-72413c3a3390211e1123460f.webp",
+      "imageAlt": "A.P.C. · Malo shirt",
+      "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-257a7dcd79b6674d",
+      "name": "A.P.C. · Aaron Jeans",
+      "url": "https://www.apc-us.com/products/aaron-jeans-cohlw-h09182_caa?variant=43583750733923",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Trousers",
+      "color": "CAA - Brown",
+      "unitPriceUSD": 187.5,
+      "priceLabel": "$187.50",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "30 waist",
+      "summary": "30 waist",
+      "verdict": "Trousers",
+      "facts": {
+        "Fabric": "100% organic cotton",
+        "Size": "30 waist"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-5e8351aae6ffdc263d276b77.webp",
+          "alt": "A.P.C. · Aaron Jeans"
+        },
+        {
+          "src": "assets/images/gallery-d838e5db2be0496cccf5b770.webp",
+          "alt": "A.P.C. · Aaron Jeans"
+        },
+        {
+          "src": "assets/images/gallery-bb5c02af3f59641bbd1d8b22.webp",
+          "alt": "A.P.C. · Aaron Jeans"
+        },
+        {
+          "src": "assets/images/gallery-43e97a6cb3f2fbcfb5433f1a.webp",
+          "alt": "A.P.C. · Aaron Jeans"
+        },
+        {
+          "src": "assets/images/gallery-ebd4445bd7f632724185bf17.webp",
+          "alt": "A.P.C. · Aaron Jeans"
+        },
+        {
+          "src": "assets/images/gallery-eaa5390cb4759c3774681723.webp",
+          "alt": "A.P.C. · Aaron Jeans"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "size-review"
+      ],
+      "sizeLinks": [
+        {
+          "size": "30 waist",
+          "url": "https://www.apc-us.com/products/aaron-jeans-cohlw-h09182_caa?variant=43583750733923",
+          "variantId": "43583750733923",
+          "originalPriceUSD": 375.0
+        }
+      ],
+      "image": "assets/images/gallery-5e8351aae6ffdc263d276b77.webp",
+      "imageAlt": "A.P.C. · Aaron Jeans",
+      "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-f01bde09b585b781",
+      "name": "A.P.C. · Camionneur sweatshirt",
+      "url": "https://www.apc-us.com/products/camionneur-sweatshirt-cohmu-h37014_iab?variant=43587369992291",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Sweater",
+      "color": "IAB - Blue",
+      "unitPriceUSD": 197.5,
+      "priceLabel": "$197.50",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "S and M",
+      "summary": "S and M",
+      "verdict": "Sweater",
+      "facts": {
+        "Fabric": "100% organic cotton",
+        "Size": "S and M"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-d38cd1541c82207e3172db50.webp",
+          "alt": "A.P.C. · Camionneur sweatshirt"
+        },
+        {
+          "src": "assets/images/gallery-d8e8c62ffa234d44c6e2e5cd.webp",
+          "alt": "A.P.C. · Camionneur sweatshirt"
+        },
+        {
+          "src": "assets/images/gallery-2dc532089623cad04fd2480a.webp",
+          "alt": "A.P.C. · Camionneur sweatshirt"
+        },
+        {
+          "src": "assets/images/gallery-4aa92380bdefaae756c4756e.webp",
+          "alt": "A.P.C. · Camionneur sweatshirt"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "matches"
+      ],
+      "sizeLinks": [
+        {
+          "size": "S",
+          "url": "https://www.apc-us.com/products/camionneur-sweatshirt-cohmu-h37014_iab?variant=43587369992291",
+          "variantId": "43587369992291",
+          "originalPriceUSD": 395.0
+        },
+        {
+          "size": "M",
+          "url": "https://www.apc-us.com/products/camionneur-sweatshirt-cohmu-h37014_iab?variant=43587370025059",
+          "variantId": "43587370025059",
+          "originalPriceUSD": 395.0
+        }
+      ],
+      "image": "assets/images/gallery-d38cd1541c82207e3172db50.webp",
+      "imageAlt": "A.P.C. · Camionneur sweatshirt",
+      "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-406f5627367c1c76",
+      "name": "A.P.C. · Clyde jeans",
+      "url": "https://www.apc-us.com/products/clyde-jeans-cohnj-h09248_iat?variant=43748019470435",
+      "store": "A.P.C.",
+      "brand": "A.P.C.",
+      "category": "Trousers",
+      "color": "IAT - Sky blue",
+      "unitPriceUSD": 197.5,
+      "priceLabel": "$197.50",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "30 waist",
+      "summary": "30 waist",
+      "verdict": "Trousers",
+      "facts": {
+        "Fabric": "100% organic cotton",
+        "Size": "30 waist"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-f83aa526980de0585fef1827.webp",
+          "alt": "A.P.C. · Clyde jeans"
+        },
+        {
+          "src": "assets/images/gallery-85c7dca4b08201e63b3b91be.webp",
+          "alt": "A.P.C. · Clyde jeans"
+        },
+        {
+          "src": "assets/images/gallery-7d4a495089c9ab5ec57564fb.webp",
+          "alt": "A.P.C. · Clyde jeans"
+        },
+        {
+          "src": "assets/images/gallery-57228cdde0759d0aa45dd1e2.webp",
+          "alt": "A.P.C. · Clyde jeans"
+        },
+        {
+          "src": "assets/images/gallery-ab618f23971f4ef225c07f69.webp",
+          "alt": "A.P.C. · Clyde jeans"
+        },
+        {
+          "src": "assets/images/gallery-14c0c8410113eb8130b65442.webp",
+          "alt": "A.P.C. · Clyde jeans"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "size-review"
+      ],
+      "sizeLinks": [
+        {
+          "size": "30 waist",
+          "url": "https://www.apc-us.com/products/clyde-jeans-cohnj-h09248_iat?variant=43748019470435",
+          "variantId": "43748019470435",
+          "originalPriceUSD": 395.0
+        }
+      ],
+      "image": "assets/images/gallery-f83aa526980de0585fef1827.webp",
+      "imageAlt": "A.P.C. · Clyde jeans",
+      "materialPercentUnidentified": false
     }
   ],
   "sources": [],
@@ -89479,6 +90185,7 @@
     "deal-0238f788f544e05f",
     "deal-05cf04724bf63473",
     "deal-06851d94a229a96e",
+    "deal-07c0e92ad167ff67",
     "deal-080deb59646c060f",
     "deal-0816ba4fcb691b6b",
     "deal-0bdf26cd59e996bd",
@@ -89496,9 +90203,11 @@
     "deal-23b6077f7fa16b4c",
     "deal-2528733fa61512e6",
     "deal-25779b743a1f8ab5",
+    "deal-257a7dcd79b6674d",
     "deal-26f5c0dd1fecda86",
     "deal-2740f5ab6d5799bf",
     "deal-28202b2fe3820cc2",
+    "deal-290dd518643a17a4",
     "deal-2a3a707faf302f8e",
     "deal-2f90bc191476c94e",
     "deal-3316714b8026f498",
@@ -89510,6 +90219,8 @@
     "deal-3b236733458240bb",
     "deal-3b5b4446288ef2b0",
     "deal-3f457d6d0b6d1c06",
+    "deal-406f5627367c1c76",
+    "deal-41ad2b9a77065463",
     "deal-43e956d988986d63",
     "deal-44ee9b19d80a8762",
     "deal-498535594788fafd",
@@ -89536,6 +90247,7 @@
     "deal-7819c81ed2128fb7",
     "deal-78af8da5ff31ad86",
     "deal-83aedd6068079798",
+    "deal-844f3505530967cc",
     "deal-84e0ec99e58aa705",
     "deal-85bb566c9022e68d",
     "deal-909b93dde37b5b0a",
@@ -89551,14 +90263,19 @@
     "deal-aa8cc205d3d9c043",
     "deal-ac4df684c029ec86",
     "deal-b026038ef5b3ca9d",
+    "deal-b276443057e64c2c",
+    "deal-b3322ee8c1b58c29",
+    "deal-b415205fe5e00d57",
     "deal-b47b9129d61987fa",
     "deal-b625574648ff821e",
     "deal-b90679e56f681154",
     "deal-b9d33bfe965ce2bd",
     "deal-bb5f62f8ed8324eb",
     "deal-bbafce9df8e356fc",
+    "deal-be634764679da43a",
     "deal-bf08639d2147cb80",
     "deal-c1e8e32f80763bd5",
+    "deal-c207a49715c047bf",
     "deal-c4962d2fdb833e3e",
     "deal-c5b1f6727e350f39",
     "deal-c63b8bf6325d2938",
@@ -89582,6 +90299,7 @@
     "deal-ef5ed6e3c975d362",
     "deal-ef88fdfdbdbada40",
     "deal-efbc60ef2cfa80c2",
+    "deal-f01bde09b585b781",
     "deal-f3b97f300ab6cf12",
     "deal-f55e12a08db9b365",
     "deal-f5dd5891002132db",
