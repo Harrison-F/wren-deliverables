@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-01T04:36:27Z",
+  "checked_at": "2026-12-01T10:36:26Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-01T04:36:05.736583+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-01T10:36:05.530099+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -35,13 +35,13 @@
       "name": "Carhartt",
       "source": "https://www.carhartt.com/c/black-friday",
       "status": "verified_offer",
-      "note": "Observed 2026-12-01T04:36:13.556782+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
+      "note": "Observed 2026-12-01T10:36:12.741809+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
     },
     {
       "name": "Carhartt WIP",
       "source": "https://us.carhartt-wip.com/",
-      "status": "ambiguous",
-      "note": "Campaign or discount wording found; no verified general terms."
+      "status": "no_verified_offer",
+      "note": "No general promotion verified on the checked public page."
     },
     {
       "name": "COS",
@@ -52,8 +52,8 @@
     {
       "name": "Hawes & Curtis",
       "source": "https://www.hawesandcurtis.com/sale",
-      "status": "verified_offer",
-      "note": "Observed 2026-12-01T04:36:16.860821+00:00 · Black Friday sale: up to 60% off sale styles, not a uniform discount."
+      "status": "ambiguous",
+      "note": "Campaign or discount wording found; no verified general terms."
     },
     {
       "name": "Helmut Lang",
@@ -64,8 +64,8 @@
     {
       "name": "Industry of All Nations",
       "source": "https://industryofallnations.com/",
-      "status": "ambiguous",
-      "note": "Campaign or discount wording found; no verified general terms."
+      "status": "no_verified_offer",
+      "note": "No general promotion verified on the checked public page."
     },
     {
       "name": "Massimo Dutti",
@@ -89,13 +89,13 @@
       "name": "Saks Fifth Avenue",
       "source": "https://www.saksfifthavenue.com/c/content/black-friday",
       "status": "blocked",
-      "note": "Robots HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-01T04:36+00:00: Robots HTTP 403."
     },
     {
       "name": "Sandro",
       "source": "https://us.sandro-paris.com/en/mens/sale/coats-jackets/",
       "status": "stale_evidence",
-      "note": "Not rechecked during retry delay. Last check 2026-11-30T22:36+00:00: Redirect outside approved surface. Last public offer observation: 2026-11-26. Current terms unverified. Prior advertisement: Observed 2026-11-26T04:36:20.169516+00:00 · Thanksgiving Event: 30% off Fall/Winter styles; exclusions and stacking unverified. Sale advertises up to 50% off, not a uniform discount."
+      "note": "Redirect outside approved surface. Last public offer observation: 2026-11-26. Current terms unverified. Prior advertisement: Observed 2026-11-26T04:36:20.169516+00:00 · Thanksgiving Event: 30% off Fall/Winter styles; exclusions and stacking unverified. Sale advertises up to 50% off, not a uniform discount."
     },
     {
       "name": "SCRT",
@@ -124,14 +124,14 @@
     {
       "name": "Yohji Yamamoto",
       "source": "https://theshopyohjiyamamoto.com/",
-      "status": "ambiguous",
-      "note": "Campaign or discount wording found; no verified general terms."
+      "status": "no_verified_offer",
+      "note": "No general promotion verified on the checked public page."
     },
     {
       "name": "Études",
       "source": "https://www.etudes-studio.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-01T04:36:22.064515+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
+      "note": "Observed 2026-12-01T10:36:22.420649+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
     }
   ]
 }
