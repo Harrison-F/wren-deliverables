@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T23:29:48Z",
+  "generated_at": "2026-12-01T23:31:47Z",
   "refresh_interval_hours": 24,
   "order_count": 14,
   "items": [
@@ -132,8 +132,7 @@
       "ordered_at": "2026-11-02",
       "date_basis": "Order placed in Amazon order history",
       "category": "Clothing",
-      "listing_status": "available",
-      "listing_url": "https://www.amazon.com/dp/B07Z892VPP",
+      "listing_status": "unverified",
       "image_url": "assets/purchased/117970eaf2eec5944d92.webp"
     },
     {
