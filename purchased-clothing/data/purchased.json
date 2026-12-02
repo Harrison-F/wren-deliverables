@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-01T23:31:47Z",
+  "generated_at": "2026-12-02T23:32:49Z",
   "refresh_interval_hours": 24,
   "order_count": 14,
   "items": [
@@ -210,8 +210,7 @@
       "ordered_at": "2026-10-20",
       "date_basis": "Order date in confirmation",
       "category": "Clothing",
-      "listing_status": "available",
-      "listing_url": "https://us.sandro-paris.com/en/p/textured-knit-sweater/SHPTR00627_B303.html",
+      "listing_status": "unverified",
       "image_url": "assets/purchased/58a398a4a6d812896e8e.webp"
     },
     {
