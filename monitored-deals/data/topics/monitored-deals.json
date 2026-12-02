@@ -7,7 +7,7 @@
   "updated": "2026-11-23T15:40:03.874420+00:00",
   "recommendation": {
     "title": "All apparel · S or M tops · 30 × 32 trousers · other fits under Check size",
-    "text": "989 size-stock matches · 330 need size checks · saved inventories, not live checkout",
+    "text": "990 size-stock matches · 330 need size checks · saved inventories, not live checkout",
     "test": "Natural fibres + viscose, rayon, modal, lyocell and acetate. No disclosed synthetics."
   },
   "defaultSort": "price",
@@ -90178,6 +90178,80 @@
       "image": "assets/images/gallery-f83aa526980de0585fef1827.webp",
       "imageAlt": "A.P.C. · Clyde jeans",
       "materialPercentUnidentified": false
+    },
+    {
+      "id": "deal-479504de3efde4fc",
+      "name": "The Frankie Shop · Amomento Linen Oversized Shirt - Khaki Grey",
+      "url": "https://thefrankieshop.com/products/amomento-linen-oversized-shirt-khaki-grey?variant=56889494864032",
+      "store": "The Frankie Shop",
+      "brand": "The Frankie Shop",
+      "category": "Shirt",
+      "color": null,
+      "unitPriceUSD": 182.0,
+      "priceLabel": "$182.00",
+      "naturalPercent": null,
+      "integrityRank": 0,
+      "materialCaveat": "Disclosed fibres pass; undisclosed trims not certified.",
+      "deal": "M",
+      "summary": "M",
+      "verdict": "Shirt",
+      "facts": {
+        "Fabric": "100% linen",
+        "Size": "M"
+      },
+      "images": [
+        {
+          "src": "assets/images/gallery-543c828572150618b6f4b159.webp",
+          "alt": "The Frankie Shop · Amomento Linen Oversized Shirt - Khaki Grey"
+        },
+        {
+          "src": "assets/images/gallery-dccf110ae52bfe9a23a738e5.webp",
+          "alt": "The Frankie Shop · Amomento Linen Oversized Shirt - Khaki Grey"
+        },
+        {
+          "src": "assets/images/gallery-29b22b38e73c6eb8b296fadb.webp",
+          "alt": "The Frankie Shop · Amomento Linen Oversized Shirt - Khaki Grey"
+        },
+        {
+          "src": "assets/images/gallery-0538194f1f6de30d97c80392.webp",
+          "alt": "The Frankie Shop · Amomento Linen Oversized Shirt - Khaki Grey"
+        },
+        {
+          "src": "assets/images/gallery-ad1159639982710f0a19d377.webp",
+          "alt": "The Frankie Shop · Amomento Linen Oversized Shirt - Khaki Grey"
+        },
+        {
+          "src": "assets/images/gallery-971fa850683b713c9c62c8e9.webp",
+          "alt": "The Frankie Shop · Amomento Linen Oversized Shirt - Khaki Grey"
+        },
+        {
+          "src": "assets/images/gallery-5842e759dc11e0e517eb1f01.webp",
+          "alt": "The Frankie Shop · Amomento Linen Oversized Shirt - Khaki Grey"
+        },
+        {
+          "src": "assets/images/gallery-cd6ec8123859305edc6294df.webp",
+          "alt": "The Frankie Shop · Amomento Linen Oversized Shirt - Khaki Grey"
+        },
+        {
+          "src": "assets/images/gallery-e3946db6f3f7ab6962e2003a.webp",
+          "alt": "The Frankie Shop · Amomento Linen Oversized Shirt - Khaki Grey"
+        }
+      ],
+      "imageNote": "Retailer gallery from saved product evidence; stock is a separate snapshot.",
+      "collectionIds": [
+        "matches"
+      ],
+      "sizeLinks": [
+        {
+          "size": "M",
+          "url": "https://thefrankieshop.com/products/amomento-linen-oversized-shirt-khaki-grey?variant=56889494864032",
+          "variantId": "56889494864032",
+          "originalPriceUSD": 260.0
+        }
+      ],
+      "image": "assets/images/gallery-543c828572150618b6f4b159.webp",
+      "imageAlt": "The Frankie Shop · Amomento Linen Oversized Shirt - Khaki Grey",
+      "materialPercentUnidentified": false
     }
   ],
   "sources": [],
@@ -90223,6 +90297,7 @@
     "deal-41ad2b9a77065463",
     "deal-43e956d988986d63",
     "deal-44ee9b19d80a8762",
+    "deal-479504de3efde4fc",
     "deal-498535594788fafd",
     "deal-4d0ecadfa5320c77",
     "deal-4ef23eb26ae80eac",
