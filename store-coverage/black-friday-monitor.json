@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-01T22:36:26Z",
+  "checked_at": "2026-12-02T04:36:26Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-01T22:36:05.304324+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-02T04:36:05.584812+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
       "source": "https://www.abercrombie.com/shop/us/black-friday",
-      "status": "stale_evidence",
-      "note": "Access challenge. Last public offer observation: 2026-11-29. Current terms unverified. Prior advertisement: Observed 2026-11-29T22:36:06.747695+00:00 · US/Canada, November 23, 2026 to November 30, 2026, in stores and online: 25–50% off A&F merchandise, excluding third-party brands, clearance and gift cards. Online prices already reflect the discount."
+      "status": "ambiguous",
+      "note": "Campaign or discount wording found; no verified general terms."
     },
     {
       "name": "Arc’teryx",
@@ -35,7 +35,7 @@
       "name": "Carhartt",
       "source": "https://www.carhartt.com/c/black-friday",
       "status": "verified_offer",
-      "note": "Observed 2026-12-01T22:36:12.752369+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
+      "note": "Observed 2026-12-02T04:36:13.659551+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
     },
     {
       "name": "Carhartt WIP",
@@ -95,7 +95,7 @@
       "name": "Sandro",
       "source": "https://us.sandro-paris.com/en/mens/sale/coats-jackets/",
       "status": "stale_evidence",
-      "note": "Not rechecked during retry delay. Last check 2026-12-01T10:36+00:00: Redirect outside approved surface. Last public offer observation: 2026-11-26. Current terms unverified. Prior advertisement: Observed 2026-11-26T04:36:20.169516+00:00 · Thanksgiving Event: 30% off Fall/Winter styles; exclusions and stacking unverified. Sale advertises up to 50% off, not a uniform discount."
+      "note": "Redirect outside approved surface. Last public offer observation: 2026-11-26. Current terms unverified. Prior advertisement: Observed 2026-11-26T04:36:20.169516+00:00 · Thanksgiving Event: 30% off Fall/Winter styles; exclusions and stacking unverified. Sale advertises up to 50% off, not a uniform discount."
     },
     {
       "name": "SCRT",
@@ -131,7 +131,7 @@
       "name": "Études",
       "source": "https://www.etudes-studio.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-01T22:36:20.481682+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
+      "note": "Observed 2026-12-02T04:36:22.464682+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
     }
   ]
 }
