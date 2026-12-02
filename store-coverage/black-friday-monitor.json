@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-02T10:36:25Z",
+  "checked_at": "2026-12-02T16:36:27Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-02T10:36:04.449496+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-02T16:36:06.674912+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -35,7 +35,7 @@
       "name": "Carhartt",
       "source": "https://www.carhartt.com/c/black-friday",
       "status": "verified_offer",
-      "note": "Observed 2026-12-02T10:36:11.866248+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
+      "note": "Observed 2026-12-02T16:36:14.327110+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
     },
     {
       "name": "Carhartt WIP",
@@ -131,7 +131,7 @@
       "name": "Études",
       "source": "https://www.etudes-studio.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-02T10:36:19.516273+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
+      "note": "Observed 2026-12-02T16:36:22.387669+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
     }
   ]
 }
