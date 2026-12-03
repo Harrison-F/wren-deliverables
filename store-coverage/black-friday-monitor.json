@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-03T16:36:27Z",
+  "checked_at": "2026-12-03T22:36:25Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-03T16:36:07.656577+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-03T22:36:06.578220+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -35,7 +35,7 @@
       "name": "Carhartt",
       "source": "https://www.carhartt.com/c/black-friday",
       "status": "verified_offer",
-      "note": "Observed 2026-12-03T16:36:15.923293+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
+      "note": "Observed 2026-12-03T22:36:13.963469+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
     },
     {
       "name": "Carhartt WIP",
@@ -77,7 +77,7 @@
       "name": "PRM",
       "source": "https://prm.com/us/s/black-friday",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-01T16:36+00:00: Page HTTP 403."
+      "note": "Page HTTP 403."
     },
     {
       "name": "Rains",
