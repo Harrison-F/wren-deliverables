@@ -223,23 +223,23 @@
     {
       "name": "Industry of All Nations",
       "status": "monitored",
-      "checkpoint": "2026-11-30",
+      "checkpoint": "2026-12-03",
       "unit": "variants",
-      "total": 2193,
+      "total": 2204,
       "cached": 152,
       "discovered": 153,
       "scope": "Sitemap 2026-11-23: exact product URLs matched to saved feed records. Field coverage uses variants.",
       "fields": {
-        "color": 2109,
-        "category": 1950,
-        "named": null,
-        "composition": null,
-        "size": 2060,
-        "price": 2193,
-        "currency": 2193,
-        "sale": 2193,
-        "available": 2193,
-        "image": 2193
+        "color": 2119,
+        "category": 1959,
+        "named": 1930,
+        "composition": 1801,
+        "size": 2067,
+        "price": 2204,
+        "currency": 2204,
+        "sale": 2204,
+        "available": 2204,
+        "image": 2204
       }
     },
     {
@@ -440,23 +440,23 @@
     {
       "name": "Yitai",
       "status": "monitored",
-      "checkpoint": "2026-11-29",
+      "checkpoint": "2026-12-03",
       "unit": "variants",
-      "total": 679,
+      "total": 703,
       "cached": 84,
       "discovered": 90,
       "scope": "Sitemap 2026-11-23: exact product URLs matched to saved feed records. Field coverage uses variants.",
       "fields": {
-        "color": 360,
-        "category": 672,
-        "named": null,
-        "composition": null,
-        "size": 679,
-        "price": 679,
-        "currency": 679,
-        "sale": 673,
-        "available": 679,
-        "image": 679
+        "color": 378,
+        "category": 696,
+        "named": 679,
+        "composition": 660,
+        "size": 703,
+        "price": 703,
+        "currency": 703,
+        "sale": 697,
+        "available": 703,
+        "image": 703
       }
     },
     {
