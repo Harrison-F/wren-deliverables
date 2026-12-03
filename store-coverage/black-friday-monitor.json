@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-02T22:36:26Z",
+  "checked_at": "2026-12-03T04:36:28Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-02T22:36:06.800645+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-03T04:36:07.589223+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
       "source": "https://www.abercrombie.com/shop/us/black-friday",
       "status": "stale_evidence",
-      "note": "Not rechecked during retry delay. Last check 2026-12-02T16:36+00:00: Access challenge. Last public offer observation: 2026-11-29. Current terms unverified. Prior advertisement: Observed 2026-11-29T22:36:06.747695+00:00 · US/Canada, November 23, 2026 to November 30, 2026, in stores and online: 25–50% off A&F merchandise, excluding third-party brands, clearance and gift cards. Online prices already reflect the discount."
+      "note": "Access challenge. Last public offer observation: 2026-11-29. Current terms unverified. Prior advertisement: Observed 2026-11-29T22:36:06.747695+00:00 · US/Canada, November 23, 2026 to November 30, 2026, in stores and online: 25–50% off A&F merchandise, excluding third-party brands, clearance and gift cards. Online prices already reflect the discount."
     },
     {
       "name": "Arc’teryx",
@@ -23,7 +23,7 @@
       "name": "ARKET",
       "source": "https://www.arket.com/en/",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-11-30T22:36+00:00: Page HTTP 403."
+      "note": "Page HTTP 403."
     },
     {
       "name": "ASKET",
@@ -35,7 +35,7 @@
       "name": "Carhartt",
       "source": "https://www.carhartt.com/c/black-friday",
       "status": "verified_offer",
-      "note": "Observed 2026-12-02T22:36:14.104605+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
+      "note": "Observed 2026-12-03T04:36:14.830572+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
     },
     {
       "name": "Carhartt WIP",
@@ -47,7 +47,7 @@
       "name": "COS",
       "source": "https://www.cos.com/en-us/black-friday",
       "status": "blocked",
-      "note": "Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-02T22:36+00:00: Page HTTP 403."
     },
     {
       "name": "Hawes & Curtis",
@@ -59,7 +59,7 @@
       "name": "Helmut Lang",
       "source": "https://www.helmutlang.com/sale/",
       "status": "blocked",
-      "note": "Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-02T22:36+00:00: Page HTTP 403."
     },
     {
       "name": "Industry of All Nations",
@@ -71,7 +71,7 @@
       "name": "Massimo Dutti",
       "source": "https://www.massimodutti.com/us/",
       "status": "blocked",
-      "note": "Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-02T22:36+00:00: Page HTTP 403."
     },
     {
       "name": "PRM",
@@ -89,13 +89,13 @@
       "name": "Saks Fifth Avenue",
       "source": "https://www.saksfifthavenue.com/c/content/black-friday",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-01T04:36+00:00: Robots HTTP 403."
+      "note": "Robots HTTP 403."
     },
     {
       "name": "Sandro",
       "source": "https://us.sandro-paris.com/en/mens/sale/coats-jackets/",
-      "status": "stale_evidence",
-      "note": "Not rechecked during retry delay. Last check 2026-12-02T04:36+00:00: Redirect outside approved surface. Last public offer observation: 2026-11-26. Current terms unverified. Prior advertisement: Observed 2026-11-26T04:36:20.169516+00:00 · Thanksgiving Event: 30% off Fall/Winter styles; exclusions and stacking unverified. Sale advertises up to 50% off, not a uniform discount."
+      "status": "ambiguous",
+      "note": "Campaign or discount wording found; no verified general terms."
     },
     {
       "name": "SCRT",
@@ -107,7 +107,7 @@
       "name": "SSENSE",
       "source": "https://www.ssense.com/en-us/men/sale",
       "status": "blocked",
-      "note": "Robots HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-02T22:36+00:00: Robots HTTP 403."
     },
     {
       "name": "The Frankie Shop",
@@ -131,7 +131,7 @@
       "name": "Études",
       "source": "https://www.etudes-studio.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-02T22:36:25.835130+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
+      "note": "Observed 2026-12-03T04:36:23.782326+00:00 · Seasonal outerwear sale: up to 70% off, not a uniform discount."
     }
   ]
 }
