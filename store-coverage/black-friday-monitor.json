@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-04T22:36:30Z",
+  "checked_at": "2026-12-05T04:36:26Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-04T22:36:07.636039+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-05T04:36:06.727629+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -35,7 +35,7 @@
       "name": "Carhartt",
       "source": "https://www.carhartt.com/c/black-friday",
       "status": "verified_offer",
-      "note": "Observed 2026-12-04T22:36:17.450505+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
+      "note": "Observed 2026-12-05T04:36:14.757564+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
     },
     {
       "name": "Carhartt WIP",
@@ -47,7 +47,7 @@
       "name": "COS",
       "source": "https://www.cos.com/en-us/black-friday",
       "status": "blocked",
-      "note": "Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-04T22:36+00:00: Page HTTP 403."
     },
     {
       "name": "Hawes & Curtis",
@@ -59,7 +59,7 @@
       "name": "Helmut Lang",
       "source": "https://www.helmutlang.com/sale/",
       "status": "blocked",
-      "note": "Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-04T22:36+00:00: Page HTTP 403."
     },
     {
       "name": "Industry of All Nations",
@@ -71,7 +71,7 @@
       "name": "Massimo Dutti",
       "source": "https://www.massimodutti.com/us/",
       "status": "blocked",
-      "note": "Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-04T22:36+00:00: Page HTTP 403."
     },
     {
       "name": "PRM",
@@ -107,7 +107,7 @@
       "name": "SSENSE",
       "source": "https://www.ssense.com/en-us/men/sale",
       "status": "blocked",
-      "note": "Robots HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-04T22:36+00:00: Robots HTTP 403."
     },
     {
       "name": "The Frankie Shop",
