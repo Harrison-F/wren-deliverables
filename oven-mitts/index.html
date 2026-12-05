@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natural-Fiber Oven Mitts (Heat-Rated)</title>
+<style>
+  :root { --navy:#14294d; --ink:#1d2433; --sub:#5a6472; --line:#e6e9ee; --bg:#ffffff; --accent:#2e4a7d; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .topbar { display:flex; align-items:center; justify-content:space-between; padding:14px 28px; border-bottom:1px solid var(--line); }
+  .brand { font-size:14px; color:var(--sub); letter-spacing:.02em; }
+  .brand strong { color:var(--navy); font-weight:600; }
+  .head { padding:36px 28px 8px; max-width:1240px; margin:0 auto; }
+  h1 { font-family:Georgia,"Times New Roman",serif; font-weight:500; font-size:48px; line-height:1.1; color:var(--navy); letter-spacing:-.01em; }
+  .subline { color:var(--sub); font-size:14px; margin-top:10px; }
+  .controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; max-width:1240px; margin:18px auto 0; padding:0 28px; }
+  .chip { border:1px solid var(--line); background:#fff; color:var(--ink); font-size:13px; padding:7px 13px; border-radius:16px; cursor:pointer; }
+  .chip.active { background:var(--navy); color:#fff; border-color:var(--navy); }
+  .sortwrap { margin-left:auto; font-size:13px; color:var(--sub); }
+  .sortwrap select { font-size:13px; padding:6px 8px; border:1px solid var(--line); border-radius:6px; color:var(--ink); background:#fff; }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:30px 26px; max-width:1240px; margin:26px auto 40px; padding:0 28px; }
+  .card { display:flex; flex-direction:column; }
+  .card a.imgwrap { display:block; background:#fff; }
+  .card img { width:100%; height:190px; object-fit:contain; display:block; }
+  .c-name { font-family:Georgia,serif; font-size:18px; line-height:1.3; margin-top:12px; color:var(--ink); }
+  .c-name a { color:inherit; }
+  .c-store { font-size:14px; color:var(--sub); margin-top:3px; }
+  .c-price { font-family:Georgia,serif; font-size:22px; color:var(--navy); margin-top:6px; }
+  .c-price .was { font-size:14px; color:var(--sub); text-decoration:line-through; font-family:-apple-system,sans-serif; margin-left:6px; }
+  .c-mat { font-size:14px; color:var(--ink); margin-top:6px; line-height:1.45; }
+  .c-deal { font-size:14px; color:#1d6b3f; margin-top:5px; }
+  .badges { margin-top:7px; display:flex; flex-wrap:wrap; gap:5px; }
+  .badge { font-size:11.5px; padding:2.5px 8px; border-radius:10px; background:#eef1f6; color:var(--navy); }
+  .badge.nat { background:#eaf3ec; color:#1d6b3f; }
+  .badge.warn { background:#fdf3e7; color:#8a5a1c; }
+  details { margin-top:9px; font-size:13px; color:var(--sub); }
+  summary { cursor:pointer; color:var(--accent); font-size:13px; }
+  details p, details li { line-height:1.5; margin-top:6px; }
+  details ul { padding-left:16px; }
+  .note { font-size:12px; color:var(--sub); }
+  footer { border-top:1px solid var(--line); padding:20px 28px 40px; max-width:1240px; margin:0 auto; font-size:12.5px; color:var(--sub); line-height:1.6; }
+  .hidden { display:none !important; }
+  @media (max-width:1000px){ .grid{grid-template-columns:repeat(2,1fr);} h1{font-size:38px;} }
+  @media (max-width:640px){ .grid{grid-template-columns:1fr; gap:26px;} h1{font-size:34px;} .head,.controls,.grid{padding-left:18px;padding-right:18px;} .sortwrap{margin-left:0;width:100%;} }
+</style>
+</head>
+<body>
+<nav class="topbar"><span class="brand"><strong>Research library</strong> · <a href="../">All topics</a> · <a href="../sleep-masks/">Sleep masks</a></span><span class="note">Verified 2026-12-05</span></nav>
+
+<div class="head">
+  <h1>Natural-Fiber Oven Mitts</h1>
+  <p class="subline">Yes — it's possible. Cotton terry, felted wool, and leather are genuinely heat-handling naturals. Ranked: certified heat protection + documented natural fill first. Priorities: 1) natural fibers · 2) heat protection · 3) affordability · 4) black. Expand <em>Sources</em> on any card.</p>
+</div>
+
+<div class="controls">
+  <button class="chip active" data-f="all">All (6)</button>
+  <button class="chip" data-f="nat">100% natural fiber</button>
+  <button class="chip" data-f="black">Black available</button>
+  <button class="chip" data-f="u25">Under $25</button>
+  <span class="sortwrap">Sort:
+    <select id="sortsel">
+      <option value="top">Top recommendation</option>
+      <option value="price">Price ascending</option>
+    </select>
+  </span>
+</div>
+
+<div class="grid" id="grid">
+
+  <div class="card" data-tags="nat" data-price="38.24" data-order="1">
+    <a class="imgwrap" href="https://theorganiccompany.dk/en-us/products/ovnhandske-2-stk" target="_blank" rel="noopener"><img src="images/toc.jpg" alt="The Organic Company GOTS organic cotton oven mitts, clay"></a>
+    <div class="c-name"><a href="https://theorganiccompany.dk/en-us/products/ovnhandske-2-stk" target="_blank" rel="noopener">The Organic Company Oven Mitts (2-Pack)</a></div>
+    <div class="c-store">The Organic Company (Denmark, B Corp)</div>
+    <div class="c-price">$38.24 <span class="was">per 2 mitts</span></div>
+    <div class="c-mat">Material: 100% GOTS certified organic woven cotton. Filling: organic cotton too — documented on the page. <strong>CE / EN 407:2020 certified — withstands up to 350°C (15–30s contact)</strong>, the only third-party heat-certified natural mitt found.</div>
+    <div class="c-deal">Right + left hand pair · hanging straps · Dark grey / Clay / Grey blue</div>
+    <div class="badges"><span class="badge nat">100% natural shell + fill</span><span class="badge">EN 407 heat certified</span><span class="badge">Dark grey (no true black)</span><span class="badge warn">Ships from EU</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Product page verified 2026-12-05: "Materiale: 100% GOTS certified organic woven cotton… CE/EN 407:2020 and has passed to withstand up to 350 degrees (measured from 15 to 30 seconds). The filling is, like the durable canvas, made of organic cotton." $38.24 / 2-pack, 15 × 31 cm.</li>
+        <li>EN 407 is the European standard for protective gloves against heat and flame — this is an independent lab rating, not a marketing adjective. No other natural-fiber mitt found with any third-party heat certification.</li>
+        <li>US shipping cost not published (free EU delivery over €65) — check at checkout.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="nat black u25" data-price="20" data-order="2">
+    <a class="imgwrap" href="https://zangra.com/en_US/products/felted-oven-mitt-grey-handcrafted-fair-trade" target="_blank" rel="noopener"><img src="images/zangra.jpg" alt="Zangra felted sheep's wool oven mitt"></a>
+    <div class="c-name"><a href="https://zangra.com/en_US/products/felted-oven-mitt-grey-handcrafted-fair-trade" target="_blank" rel="noopener">Zangra Felted Sheep's Wool Oven Mitt</a></div>
+    <div class="c-store">Zangra (Belgium, ships international)</div>
+    <div class="c-price">€17.36 <span class="was">≈ $20</span></div>
+    <div class="c-mat">100% natural felted sheep's wool — "heat resistant," fair-trade handmade in Nepal, 100% biodegradable, no toxic inks. Colors: <strong>Grey or Black</strong>. 29 × 14 cm, CE marked.</div>
+    <div class="badges"><span class="badge nat">100% natural, biodegradable</span><span class="badge">Black ✓</span><span class="badge">Wool = naturally flame-resistant</span><span class="badge warn">Heat claim not lab-certified</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Zangra technical description verified 2026-12-05: "This felted sheep's wool oven mitt… is heat resistant… 100% natural · Fair trade product · 100% biodegradable · No toxic inks. Material: Wool. Colour: Grey, Black." €17.36, in stock.</li>
+        <li>Wool felt is inherently flame-resistant — the same reason it's used in welding blankets — but Zangra publishes no EN 407 number; treat "heat resistant" as a maker claim.</li>
+        <li>r/PlasticFreeLiving praises felted-wool holders as the plastic-free answer for hot pans.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black u25" data-price="15.99" data-order="3">
+    <a class="imgwrap" href="https://www.amazon.com/dp/B0067HFRK8" target="_blank" rel="noopener"><img src="images/ritz.jpg" alt="RITZ Classic Cotton Terry Pocket Mitt 2pc, black"></a>
+    <div class="c-name"><a href="https://www.amazon.com/dp/B0067HFRK8" target="_blank" rel="noopener">RITZ Classic Cotton Terry Pocket Mitt (2pc, Black)</a></div>
+    <div class="c-store">Amazon</div>
+    <div class="c-price">$15.99</div>
+    <div class="c-mat">Amazon product-facts table: Outer material Cotton, <strong>Fill material Cotton</strong> — no hidden polyester batting. "100% Terry Cotton For Heat Protection." Machine washable, hanging loop, 8.5" × 7.75".</div>
+    <div class="c-deal">Budget pick · Black ✓ · In Stock</div>
+    <div class="badges"><span class="badge">100% cotton incl. fill</span><span class="badge">Black ✓</span><span class="badge">Under $9/mitt</span><span class="badge warn">No heat cert · 3rd-party seller</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Amazon B0067HFRK8 verified live 2026-12-05: $15.99, Black, In Stock, sold by Value Basics (third party), ships from Amazon Fulfillment.</li>
+        <li>The same listing's brand comparison table shows Ritz's own line includes "100% Polyester Microfiber" and "Cotton Twill, Printed Silicone" variants — the exact traps to avoid. This terry mitt's facts row reads cotton/cotton; double-check the label on arrival.</li>
+        <li>Terry cotton protects by thickness: fine for oven racks and pot handles up to ~30s contact; don't hold a 450° cast-iron handle indefinitely. Ritz publishes heat-threshold specs (500°F) for parts of the line — not certified for this specific mitt.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black" data-price="50" data-order="4">
+    <a class="imgwrap" href="https://www.shopiowa.com/product/handmade-felted-wool-oven-mitts/" target="_blank" rel="noopener"><img src="images/shopiowa.jpg" alt="Handmade felted wool oven mitts, Shop Iowa"></a>
+    <div class="c-name"><a href="https://www.shopiowa.com/product/handmade-felted-wool-oven-mitts/" target="_blank" rel="noopener">Shop Iowa Handmade Felted Wool Oven Mitts</a></div>
+    <div class="c-store">Shop Iowa (US-made)</div>
+    <div class="c-price">$50</div>
+    <div class="c-mat">Knitted 85% wool / 15% mohair, washed to felt. "Felted wool has the characteristics of fire retardant, water resistant, and antimicrobial." One size. <strong>Black</strong> plus 10+ heathers.</div>
+    <div class="badges"><span class="badge nat">Wool + mohair, no synthetics</span><span class="badge">Black ✓</span><span class="badge">Made in Iowa</span><span class="badge warn">$50 for one mitt</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Shop Iowa product page verified 2026-12-05: composition, fire-retardant/water-resistant/antimicrobial claims, Black colorway, $50.</li>
+        <li>Sold per mitt (not a pair) at this price — the priciest lane entry; the natural-fiber and US-made story is what you're paying for.</li>
+        <li>Handmade listing: expect size/shape variation between mitts.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="u25" data-price="13" data-order="5">
+    <a class="imgwrap" href="https://woodsfinelinens.com/products/traditional-double-oven-gloves" target="_blank" rel="noopener"><img src="images/woods.jpg" alt="Woods Traditional Cotton Double Oven Gloves"></a>
+    <div class="c-name"><a href="https://woodsfinelinens.com/products/traditional-double-oven-gloves" target="_blank" rel="noopener">Woods Traditional Cotton Double Oven Gloves</a></div>
+    <div class="c-store">Woods Fine Linens (UK)</div>
+    <div class="c-price">£10.00 <span class="was">≈ $13</span></div>
+    <div class="c-mat">"Made from high quality 100% unbleached cotton… profoundly heat-resistant" — a double glove (one piece, both hands) with 590 reviews. Unbleached natural color only.</div>
+    <div class="badges"><span class="badge nat">100% cotton</span><span class="badge">Cheapest in lane</span><span class="badge warn">UK site · fill not itemized</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Woods product page verified 2026-12-05: £10.00, "100% unbleached cotton," 590 reviews, individual or six-pack.</li>
+        <li>A reviewer who dislikes "sponge-filled ones" praises these for flexibility — implying minimal/no batting, i.e. plain heat-resistant cotton weave; fill fiber not formally documented.</li>
+        <li>UK brand — shipping to the US will likely exceed the product price; included because it's the cheapest 100%-cotton heat glove found anywhere.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="" data-price="38" data-order="6">
+    <a class="imgwrap" href="https://www.objectsofuse.com/organic-cotton-large-oven-mitts-khaki" target="_blank" rel="noopener"><img src="images/oou.jpg" alt="Objects of Use organic cotton large oven mitts, khaki"></a>
+    <div class="c-name"><a href="https://www.objectsofuse.com/organic-cotton-large-oven-mitts-khaki" target="_blank" rel="noopener">Objects of Use Organic Cotton Large Oven Mitts (Khaki)</a></div>
+    <div class="c-store">Objects of Use (UK)</div>
+    <div class="c-price">£29.00 <span class="was">≈ $38</span></div>
+    <div class="c-mat">Organic cotton mitts, oversized cut, khaki. Filling fiber and heat rating <strong>not disclosed</strong> — held at the bottom of the table until composition is documented.</div>
+    <div class="badges"><span class="badge nat">Organic cotton shell</span><span class="badge warn">Fill undisclosed</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Objects of Use page verified 2026-12-05: £29.00, "Organic Cotton Large Oven Mitts, Khaki."</li>
+        <li>Surfaced via r/PlasticFreeLiving as an organic-cotton option. Given the hidden-polyester-batting trap (below), "organic cotton" without a fill line is not enough to rank higher.</li>
+      </ul>
+    </details>
+  </div>
+
+</div>
+
+<footer>
+  <strong>The hidden-polyester-batting trap.</strong> The #1 failure mode in this lane, per r/PlasticFreeLiving: "make sure the insulation inside is cotton too, because sometimes they use polyester for that, even though the outside is cotton." Same shell/fill game as sleep masks. Of six finds, only The Organic Company and RITZ document the fill as cotton; Zangra and Shop Iowa are homogeneous wool (no fill at all); Woods and Objects of Use don't itemize.<br><br>
+  <strong>Heat reality check.</strong> Only one natural mitt found carries a third-party heat certification: The Organic Company's EN 407:2020 rating (350°C, 15–30 second contact). Wool felt is inherently flame-resistant (used in welding blankets); cotton terry protects by thickness for short contact; leather tolerates heat well but is best for grill/pot handles, not sustained oven contact. No natural-fiber mitt matches a silicone or Kevlar mitt for long holds under extreme heat — that's the honest trade: naturals cover everyday oven work (racks, trays, handles), not sustained high-heat holds.<br><br>
+  <strong>Leather lane.</strong> Unslop.shop's kitchen pick is Sullivan Glove Co. Deerskin Classic ($85, unlined American deerskin, made in Bend, Oregon, plastic-free) — a general-purpose glove, not oven-rated; include it only if you want a natural grab-glove for cast iron and grill work.<br><br>
+  <strong>Also seen, unverified or excluded:</strong> Chalk &amp; Moss organic cotton mitts (UK; black/grey/rose; price and padding fiber unverified), Etsy handmade felted-wool mitts (Etsy blocks verification), Maison d'Hermine quilted cotton mitts (Amazon; surfaced via an astroturf-patterned forum comment — verify before buying). Excluded by design: silicone-print "cotton" mitts (printed silicone = plastic contact surface), Kevlar/aramid mitts (synthetic), and every polyester-fill "cotton" mitt.<br><br>
+  Coverage: Unslop.shop kitchen category, r/PlasticFreeLiving + r/BuyItForLife + r/PFAS threads via API, brand catalogs (The Organic Company, Zangra, Woods, Objects of Use, Shop Iowa), Amazon listings verified live. All prices verified 2026-12-05, exclude tax; £/€ converted at ~1.27/1.15 for reference. X-lane sweep for oven-mitt recs from the Tier-1 list pending (Grok credits) — no natural-fiber oven-mitt recommendation has surfaced from any Tier-1 account as of this page.
+</footer>
+
+<script>
+  const chips = document.querySelectorAll('.chip');
+  const sel = document.getElementById('sortsel');
+  const cards = [...document.querySelectorAll('.card')];
+  let filter = 'all';
+  function apply(){
+    cards.forEach(c => {
+      const ok = filter==='all' || c.dataset.tags.split(' ').includes(filter);
+      c.classList.toggle('hidden', !ok);
+    });
+    const sorted = [...cards].sort((a,b) => sel.value==='price' ? (parseFloat(a.dataset.price)||1e9)-(parseFloat(b.dataset.price)||1e9) : a.dataset.order-b.dataset.order);
+    sorted.forEach(c => document.getElementById('grid').appendChild(c));
+  }
+  chips.forEach(ch => ch.addEventListener('click', () => {
+    chips.forEach(x=>x.classList.remove('active')); ch.classList.add('active'); filter = ch.dataset.f; apply();
+  }));
+  sel.addEventListener('change', apply);
+</script>
+</body>
+</html>
