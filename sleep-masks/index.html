@@ -34,7 +34,6 @@
   .c-deal { font-size:14px; color:#1d6b3f; margin-top:5px; }
   .badges { margin-top:7px; display:flex; flex-wrap:wrap; gap:5px; }
   .badge { font-size:11.5px; padding:2.5px 8px; border-radius:10px; background:#eef1f6; color:var(--navy); }
-  .badge.ref { background:#f7ece9; color:#8a3b2e; }
   .badge.nat { background:#eaf3ec; color:#1d6b3f; }
   details { margin-top:9px; font-size:13px; color:var(--sub); }
   summary { cursor:pointer; color:var(--accent); font-size:13px; }
@@ -52,11 +51,11 @@
 
 <div class="head">
   <h1>Natural-Fiber Blackout Sleep Masks</h1>
-  <p class="subline">Priority order: 1) natural fibers · 2) complete darkness · 3) affordability · 4) black. Ranking: whole-garment 100% natural first, then natural-shell/blackout designs, then the synthetic reference. Expand <em>Sources</em> on any card for the evidence.</p>
+  <p class="subline">Every mask found that involves natural fiber, ranked: whole-garment 100% natural first, then natural-shell designs. Priorities: 1) natural fibers · 2) complete darkness · 3) affordability · 4) black. Expand <em>Sources</em> on any card.</p>
 </div>
 
 <div class="controls">
-  <button class="chip active" data-f="all">All (11)</button>
+  <button class="chip active" data-f="all">All (18)</button>
   <button class="chip" data-f="nat">100% natural fiber</button>
   <button class="chip" data-f="black">Black available</button>
   <button class="chip" data-f="u25">Under $25</button>
@@ -75,14 +74,14 @@
     <div class="c-name"><a href="https://www.amazon.com/ZIMASILK-Adjustable-Mulberry-Blackout-Breathable/dp/B0CZPYKHQW" target="_blank" rel="noopener">ZIMASILK 22-Momme Mulberry Silk Sleep Mask</a></div>
     <div class="c-store">Amazon</div>
     <div class="c-price">$24.99</div>
-    <div class="c-mat">Shell: 100% 22-momme mulberry silk. Fill: 100% silk. Silk-wrapped elastic band (elastic core material undisclosed), adjustable buckle.</div>
+    <div class="c-mat">Shell: 100% 22-momme mulberry silk. Fill: 100% silk. Silk-wrapped elastic band (elastic core undisclosed), adjustable buckle.</div>
     <div class="c-deal">5% coupon → $23.74 · Free delivery Dec 11</div>
     <div class="badges"><span class="badge nat">100% natural shell + fill</span><span class="badge">Black ✓</span><span class="badge">Blackout (maker claim)</span></div>
     <details><summary>Sources</summary>
       <ul>
         <li>Amazon listing B0CZPYKHQW, verified live 2026-12-05: materials table "100% 22 Momme Mulberry Silk, 100% Silk filling"; features "Hypoallergenic, Natural, Soft, Smooth, Organic"; In Stock, sold by ZIMASILK, Amazon-fulfilled.</li>
         <li>"Blackout" is the maker's claim, not a measured light test. Flat silk-fill design — expect a nose-gap seal from loft, not a contoured cup.</li>
-        <li>Amazon page was bot-walled in the agent browser; composition verified via reader proxy of the live listing.</li>
+        <li>The only mask in the lane that documents a 100% silk fill — most competitors (Slip, Viva Rays, likely Alaska Bear) use polyurethane foam fill under a silk/cotton surface.</li>
       </ul>
     </details>
   </div>
@@ -152,7 +151,22 @@
     </details>
   </div>
 
-  <div class="card" data-tags="black" data-price="57" data-order="6">
+  <div class="card" data-tags="nat" data-price="28" data-order="6">
+    <a class="imgwrap" href="https://www.coyuchi.com/products/cloud-soft-organic-sateen-eye-mask-undyed" target="_blank" rel="noopener"><img src="images/coyuchi_cloud.jpg" alt="Coyuchi Cloud Soft organic sateen eye mask, undyed"></a>
+    <div class="c-name"><a href="https://www.coyuchi.com/products/cloud-soft-organic-sateen-eye-mask-undyed" target="_blank" rel="noopener">Coyuchi Cloud Soft Organic Sateen Eye Mask</a></div>
+    <div class="c-store">Coyuchi</div>
+    <div class="c-price">$28</div>
+    <div class="c-mat">100% organic cotton sateen. Currently offered undyed only (Gulf and Sage colorways listed separately). Flat pillow style.</div>
+    <div class="badges"><span class="badge nat">100% organic cotton</span><span class="badge">Undyed only</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Coyuchi listing verified 2026-12-05 via product JSON: "Cloud Soft Organic Sateen Eye Mask," $28, color option "Undyed," One Size.</li>
+        <li>Undyed fabric = zero dye load; no blackout claim published. Gulf ($28) and Sage ($28) variants exist as separate listings.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black" data-price="57" data-order="7">
     <a class="imgwrap" href="https://vivarays.com/products/sleep-mask" target="_blank" rel="noopener"><img src="images/vivarays.jpg" alt="Viva Rays blackout sleep mask, black, GOTS certified"></a>
     <div class="c-name"><a href="https://vivarays.com/products/sleep-mask" target="_blank" rel="noopener">Viva Rays Blackout Sleep Mask</a></div>
     <div class="c-store">VivaRays</div>
@@ -168,7 +182,23 @@
     </details>
   </div>
 
-  <div class="card" data-tags="" data-price="75" data-order="7">
+  <div class="card" data-tags="black" data-price="60" data-order="8">
+    <a class="imgwrap" href="https://drowsysleepco.com/products/black-jade-eyelash-protecting-mask" target="_blank" rel="noopener"><img src="images/drowsy.jpg" alt="Drowsy Black Jade eyelash protecting silk mask"></a>
+    <div class="c-name"><a href="https://drowsysleepco.com/products/black-jade-eyelash-protecting-mask" target="_blank" rel="noopener">Drowsy Black Jade Silk Sleep Mask</a></div>
+    <div class="c-store">Drowsy Sleep Co</div>
+    <div class="c-price">$60</div>
+    <div class="c-mat">22-momme mulberry silk; "total black-out design," wrap-around cut, cloud-like padding (fill fiber undisclosed), fully adjustable head strap.</div>
+    <div class="badges"><span class="badge">Black ✓</span><span class="badge">Blackout (maker claim)</span><span class="badge">Padding fill undisclosed</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Drowsy product page verified 2026-12-05: "✔︎ Total black-out design ✔︎ 22 Momme, mulberry silk ✔︎ Fully adjustable head strap… Big, squishy, cloud-like padding." $60, Black Jade colorway.</li>
+        <li>r/BuyItForLife: "Drowsy, absolutely game changing" and stomach-sleeper praise — but also "too stuffy" and reports of Velcro/strap failures.</li>
+        <li>Silk shell documented; the padding's fiber is not disclosed, so not counted as 100% natural.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="" data-price="75" data-order="9">
     <a class="imgwrap" href="https://mantasleep.com/products/manta-silk-mask" target="_blank" rel="noopener"><img src="images/manta_silk.jpg" alt="Manta SILK sleep mask in Classic blue-violet"></a>
     <div class="c-name"><a href="https://mantasleep.com/products/manta-silk-mask" target="_blank" rel="noopener">Manta SILK Sleep Mask</a></div>
     <div class="c-store">MantaSleep</div>
@@ -184,7 +214,7 @@
     </details>
   </div>
 
-  <div class="card" data-tags="black" data-price="79" data-order="8">
+  <div class="card" data-tags="black" data-price="79" data-order="10">
     <a class="imgwrap" href="https://slip.com/products/sleep-mask-contour" target="_blank" rel="noopener"><img src="images/slip.jpg" alt="Slip black contour silk sleep mask with packaging"></a>
     <div class="c-name"><a href="https://slip.com/products/sleep-mask-contour" target="_blank" rel="noopener">Slip Black Contour Sleep Mask</a></div>
     <div class="c-store">slip.com</div>
@@ -200,7 +230,102 @@
     </details>
   </div>
 
-  <div class="card" data-tags="black u25" data-price="15.99" data-order="9">
+  <div class="card" data-tags="black" data-price="72" data-order="11">
+    <a class="imgwrap" href="https://nodpod.com/products/lashes-silk-mask" target="_blank" rel="noopener"><img src="images/nodpod_lashes.jpg" alt="Nodpod Silk Lashes contoured mask, Noir"></a>
+    <div class="c-name"><a href="https://nodpod.com/products/lashes-silk-mask" target="_blank" rel="noopener">Nodpod Silk Lashes Contoured Mask (Noir)</a></div>
+    <div class="c-store">Nodpod</div>
+    <div class="c-price">$72</div>
+    <div class="c-mat">Silk cover; four microbead pods with hollow lash centers; strap-free weighted design. Microbead material undisclosed. Colors: Petal / Noir.</div>
+    <div class="badges"><span class="badge">Black ✓ (Noir)</span><span class="badge">Weighted seal</span><span class="badge">Rated 2.3/5 (4 reviews)</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Nodpod product data verified 2026-12-05: "Four soothing microbead pods with hollow centers create space for lashes while delivering our signature gentle pressure around the eyes and temples." $72, Noir in stock (3,166 units).</li>
+        <li>On-site review aggregate reads 2.3/5 from 4 reviews — small sample, but the only negative rating signal in this lane; treat as a real caveat.</li>
+        <li>Silk shell documented; microbead fill material undisclosed — not 100% natural.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black" data-price="68" data-order="12">
+    <a class="imgwrap" href="https://nodpod.com/products/nodpod-silk" target="_blank" rel="noopener"><img src="images/nodpod_mineral.jpg" alt="Nodpod Mineralized Silk weighted sleep mask, Noir"></a>
+    <div class="c-name"><a href="https://nodpod.com/products/nodpod-silk" target="_blank" rel="noopener">Nodpod Mineralized Silk™ Weighted Mask (Noir)</a></div>
+    <div class="c-store">Nodpod</div>
+    <div class="c-price">$68</div>
+    <div class="c-mat">"Mineralized™" (silver-ion treated) silk cover; weighted microbead fill (type undisclosed); strap-free wrap design. Colors include Noir.</div>
+    <div class="badges"><span class="badge">Black ✓ (Noir)</span><span class="badge">Weighted seal</span><span class="badge">Fill undisclosed</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Nodpod listing verified 2026-12-05: "Mineralized Silk™ Weighted Sleep Mask," $68, Noir variant available.</li>
+        <li>Silver-ion treatment is an antimicrobial finish — a chemical treatment on a natural fiber, disclosed as such.</li>
+        <li>r/BuyItForLife mentions Nodpod positively for weight comfort ("nothing beats the feeling of a weighted blanket on your eyes").</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black u25" data-price="19.99" data-order="13">
+    <a class="imgwrap" href="https://www.amazon.com/iCooBreeze-Pressureless-Blackout-Sleeping-Adjustable/dp/B0BBN627MK" target="_blank" rel="noopener"><img src="images/icoobreeze.jpg" alt="iCooBreeze 100% natural silk eye mask, black"></a>
+    <div class="c-name"><a href="https://www.amazon.com/iCooBreeze-Pressureless-Blackout-Sleeping-Adjustable/dp/B0BBN627MK" target="_blank" rel="noopener">iCooBreeze 100% Natural Silk Eye Mask (Black)</a></div>
+    <div class="c-store">Amazon</div>
+    <div class="c-price">$19.99</div>
+    <div class="c-mat">"100% natural silk" per listing title; pressureless design with silent velcro closure (no elastic band). Fill and strap fibers not itemized.</div>
+    <div class="badges"><span class="badge">Black ✓</span><span class="badge">Blackout (maker claim)</span><span class="badge">Details thin</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Amazon B0BBN627MK verified 2026-12-05: $19.99, Black, In Stock, sold by iCooBreeze US, Amazon-fulfilled. Title: "100% Natural Silk Eye Mask… Pressureless Cooling Blackout."</li>
+        <li>r/BuyItForLife: "Completely covers my eyes, doesn't slip and is very comfortable. I love not having an elastic band around my head."</li>
+        <li>Listing gives no composition table beyond the title — cheaper documentation than ZIMASILK/Silkism, same claimed fiber.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black" data-price="43" data-order="14">
+    <a class="imgwrap" href="https://dormele.com/products/silk-sleep-mask-black" target="_blank" rel="noopener"><img src="images/dormele.jpg" alt="Dormele black silk sleep mask"></a>
+    <div class="c-name"><a href="https://dormele.com/products/silk-sleep-mask-black" target="_blank" rel="noopener">Dormele Silk Sleep Mask (Black)</a></div>
+    <div class="c-store">Dormele</div>
+    <div class="c-price">$43</div>
+    <div class="c-mat">23-momme mulberry silk (grade 6A) exterior, "cloud-soft" padding — fill fiber undisclosed. Black plus three other colorways.</div>
+    <div class="badges"><span class="badge">Black ✓</span><span class="badge">Fill undisclosed</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Dormele product page verified 2026-12-05: "23-Momme Mulberry Silk (6A) Premium mulberry silk on the exterior… Cloud-Soft" padding. $43, Black available.</li>
+        <li>r/BuyItForLife (2024): "super soft mulberry silk, blocks out all light without pressing on my eyes, and actually stays put." Single-source mention — weight accordingly.</li>
+        <li>Silk exterior documented; padding fiber undisclosed — same shell/fill split as the bigger brands.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="" data-price="49.99" data-order="15">
+    <a class="imgwrap" href="https://dreamrecovery.io/products/top-rated-silk-sleep-mask-for-men-women" target="_blank" rel="noopener"><img src="images/dreamrec.jpg" alt="Dream Recovery performance silk sleep mask"></a>
+    <div class="c-name"><a href="https://dreamrecovery.io/products/top-rated-silk-sleep-mask-for-men-women" target="_blank" rel="noopener">Dream Recovery Performance Silk Sleep Mask</a></div>
+    <div class="c-store">dreamrecovery.io</div>
+    <div class="c-price">$49.99</div>
+    <div class="c-mat">Silk per brand; fill and momme not disclosed. Marketing leads with REM/deep-sleep outcome claims.</div>
+    <div class="badges"><span class="badge">Thin composition disclosure</span><span class="badge">Health-claim marketing</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Dream Recovery listing verified live 2026-12-05: $49.99, subscription upsell funnel.</li>
+        <li>r/BuyItForLife, two independent mentions: "really thin and light… recommend from personal experience"; also recommended alongside Alaska Bear as the "structured/adjustable" alternative.</li>
+        <li>Held at mid-table: real user praise, but the page documents neither momme nor fill, and its sleep-outcome claims are marketing, not evidence.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black" data-price="49.95" data-order="16">
+    <a class="imgwrap" href="https://blissy.com/products/sleep-mask-black" target="_blank" rel="noopener"><img src="images/blissy.jpg" alt="Blissy silk sleep mask, black"></a>
+    <div class="c-name"><a href="https://blissy.com/products/sleep-mask-black" target="_blank" rel="noopener">Blissy Silk Sleep Mask (Black)</a></div>
+    <div class="c-store">Blissy</div>
+    <div class="c-price">$49.95</div>
+    <div class="c-mat">100% mulberry silk, 22-momme grade 6A, OEKO-TEX; contoured shape with elastic band; filling not disclosed.</div>
+    <div class="badges"><span class="badge">Black ✓</span><span class="badge">Fill unverified</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Blissy product page verified 2026-12-05: "Material: 100% pure mulberry silk (22-momme, grade 6A). Certification: OEKO-TEX… Fit: Contoured design &amp; elastic band."</li>
+        <li>WIRED (2026) names Blissy their best silk sleep mask. Filling fiber undisclosed, so not counted as 100% natural.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black u25" data-price="15.99" data-order="17">
     <a class="imgwrap" href="https://www.amazon.com/Natural-Softness-Mulberry-Lightweight-Original/dp/B07L91H64N" target="_blank" rel="noopener"><img src="images/alaskabear.jpg" alt="Alaska Bear mulberry silk sleep mask, original black"></a>
     <div class="c-name"><a href="https://www.amazon.com/Natural-Softness-Mulberry-Lightweight-Original/dp/B07L91H64N" target="_blank" rel="noopener">Alaska Bear Mulberry Silk Sleep Mask (Original Black)</a></div>
     <div class="c-store">Amazon</div>
@@ -218,34 +343,18 @@
     </details>
   </div>
 
-  <div class="card" data-tags="black" data-price="49.95" data-order="10">
-    <a class="imgwrap" href="https://blissy.com/products/sleep-mask-black" target="_blank" rel="noopener"><img src="images/blissy.jpg" alt="Blissy silk sleep mask, black"></a>
-    <div class="c-name"><a href="https://blissy.com/products/sleep-mask-black" target="_blank" rel="noopener">Blissy Silk Sleep Mask (Black)</a></div>
-    <div class="c-store">Blissy</div>
-    <div class="c-price">$49.95</div>
-    <div class="c-mat">100% mulberry silk, 22-momme grade 6A, OEKO-TEX; contoured shape with elastic band; filling not disclosed.</div>
-    <div class="badges"><span class="badge">Black ✓</span><span class="badge">Fill unverified</span></div>
-    <details><summary>Sources</summary>
-      <ul>
-        <li>Blissy product page verified 2026-12-05: "Material: 100% pure mulberry silk (22-momme, grade 6A). Certification: OEKO-TEX… Fit: Contoured design &amp; elastic band."</li>
-        <li>WIRED (2026) names Blissy their best silk sleep mask. Filling fiber undisclosed, so not counted as 100% natural.</li>
-      </ul>
-    </details>
-  </div>
-
-  <div class="card" data-tags="black u25 ref" data-price="6.99" data-order="11">
-    <a class="imgwrap" href="https://www.amazon.com/Gritin-Blackout-Sleep-Pressure-Sleeping/dp/B0CRYX3FCZ" target="_blank" rel="noopener"><img src="images/gritin.jpg" alt="Gritin 100% blackout sleep mask"></a>
-    <div class="c-name"><a href="https://www.amazon.com/Gritin-Blackout-Sleep-Pressure-Sleeping/dp/B0CRYX3FCZ" target="_blank" rel="noopener">Gritin 100% Blackout Sleep Mask — reference (the X-viral pick)</a></div>
+  <div class="card" data-tags="u25" data-price="13.99" data-order="18">
+    <a class="imgwrap" href="https://www.amazon.com/MyHalos%C2%AE-Cotton-Sleep-Mask-Blackout/dp/B0F7HJ428M" target="_blank" rel="noopener"><img src="images/myhalos_cotton.jpg" alt="MyHalos cotton blackout sleep mask, grey"></a>
+    <div class="c-name"><a href="https://www.amazon.com/MyHalos%C2%AE-Cotton-Sleep-Mask-Blackout/dp/B0F7HJ428M" target="_blank" rel="noopener">MyHalos Cotton Blackout Sleep Mask (Grey)</a></div>
     <div class="c-store">Amazon</div>
-    <div class="c-price">$6.99 <span class="was">$8.99</span></div>
-    <div class="c-mat">Memory foam = viscoelastic polyurethane, a petroleum-derived plastic. Shell synthetic (fiber not disclosed). Zero natural fiber.</div>
-    <div class="c-deal">Limited-time deal · Free delivery Dec 11</div>
-    <div class="badges"><span class="badge ref">Reference only — not natural</span><span class="badge">Black ✓</span><span class="badge">True zero-light (viral-tested)</span></div>
+    <div class="c-price">$13.99</div>
+    <div class="c-mat">Cotton shell per listing ("Cotton Sleep Mask Blackout"); 3D contoured construction; fill not itemized (brand's 3D line is memory-foam based). Grey only — no black in this cotton version.</div>
+    <div class="badges"><span class="badge">Cotton shell</span><span class="badge">Grey only, no black</span><span class="badge">Fill unverified</span></div>
     <details><summary>Sources</summary>
       <ul>
-        <li>The X thread you referenced: @gabriel1, Nov 24 2025 — "i ordered 50 sleep masks from amazon and this is objectively the best… zero light coming through" (~2.6K likes, ~1.29M views). Reply chain read in full (156 replies): Gritin confirmed via @pitdesi and @mattswider's links; @nearcyan ("can confirm ~zero light") added it to near.blog/things. Reply-lane alternatives were Manta Pro and Tempur-Pedic — all synthetic, zero natural-fiber mentions.</li>
-        <li>Amazon listing verified 2026-12-05: $6.99, In Stock, "premium grade memory foam." Memory foam is polyurethane (Wikipedia/industry standard).</li>
-        <li>He optimized for blackout only and never mentioned natural fibers — this is the card your other ten options are trying to beat on materials.</li>
+        <li>Amazon B0F7HJ428M verified 2026-12-05: $13.99, In Stock, Grey colorway.</li>
+        <li>The original MyHalos 3D blackout (B09CZ68WV3, black) is the one praised in r/BuyItForLife ("cheap $10 mask… I buy them for everyone") — but that version is memory-foam synthetic; this cotton edition is newer with no community track record yet.</li>
+        <li>Cotton shell + blackout design at $13.99 is the cheapest natural-contact option found; composition disclosure is thin.</li>
       </ul>
     </details>
   </div>
@@ -253,7 +362,9 @@
 </div>
 
 <footer>
-  Coverage: X lane = full-list Grok/xAI search run 2026-12-05 (run by Harrison after the agent-side xAI credits returned HTTP 403 spending-limit) plus archived mirrors; load-bearing tweets (@patio11, @CoachDanGo, @Casebradford, @gabriel1) spot-verified via mirrors. Reply chains of the viral @gabriel1 thread and the @BrandonLuuMD eye-mask thread read in full; r/BuyItForLife threads read in full via API (230+ comments) — the Reddit reply lane shows astroturf patterns (duplicated praise texts, referral links), so multi-year generic mentions were weighted over fresh single-source praise. Tier‑1 accounts with zero sleep-mask signal per the Grok run: AlpacaAurelius, SeloSlav, Babygravy9, rafdelafuente, RegenaisanceMan, therawsol, Tallowtwins, theNOBSdentist, returntoquality, celestialbe1ng, NaturallyFTW, sungodreborn, _welf, DrJackKruse, rominaramon, thewoolshire, KJP, BuffaloRon. No wool sleep masks surfaced anywhere; cotton surfaced once (Viva Rays — affiliated rec). Eye-mask sleep-benefit evidence itself carries published statistical criticism (Greco et al., <em>Sleep</em>, via @BrandonLuuMD's reply chain) — this ranking compares fiber integrity, light-blocking evidence and price only, not health outcomes. r/PlasticFreeLiving surfaced no dedicated sleep-mask thread; directories (Unslop sleepy-time, PFL spreadsheet) list none. Unverified reply-lane leads (Dream Recovery silk $49.99, Dormele, Lunya, Etsy double-sided silk ~$35) held out pending composition proof. All prices verified live 2026-12-05 and exclude tax.
+  Ranking: whole-garment 100% natural masks first (ZIMASILK → Coyuchi), then natural-shell designs (Viva Rays → MyHalos). Within tiers: fiber documentation, then blackout evidence, then price — a materials/fit ranking, not a health-outcome ranking (eye-mask sleep-benefit evidence itself carries published statistical criticism, Greco et al., <em>Sleep</em>).<br><br>
+  Coverage: X lane = full-list Grok/xAI search run 2026-12-05 (run by Harrison after agent-side xAI credits returned HTTP 403 spending-limit) plus archived mirrors; load-bearing tweets (@patio11, @CoachDanGo, @Casebradford, @gabriel1) spot-verified. Reply chains of the viral @gabriel1 thread (156 replies — all-synthetic recommendations) and the @BrandonLuuMD thread read in full; r/BuyItForLife threads read via API (230+ comments; the reply lane shows astroturf patterns — duplicated praise texts, referral links — so multi-year generic mentions were weighted over fresh single-source praise). Tier‑1 accounts with zero sleep-mask signal: AlpacaAurelius, SeloSlav, Babygravy9, rafdelafuente, RegenaisanceMan, therawsol, Tallowtwins, theNOBSdentist, returntoquality, celestialbe1ng, NaturallyFTW, sungodreborn, _welf, DrJackKruse, rominaramon, thewoolshire, KJP, BuffaloRon. No wool mask exists in any source found; cotton surfaced twice (Viva Rays — affiliated; MyHalos).<br><br>
+  Non-qualifying context: the X-viral benchmark is the Gritin 100% Blackout ($6.99, Amazon B0CRYX3FCZ) — memory foam (polyurethane) + synthetic shell, zero natural fiber, recommended by @gabriel1 (2.6K likes, 1.29M views). Other community-picked synthetics (Tempur-Pedic $30, Manta Original $49, MZOO, Nodpod jersey $38, Bucky 40 Blinks, LKY DIGITAL) fail the natural-fiber criterion and are omitted from the grid. Excluded: Lunya washable silk (site unreachable — SSL error, could not verify), Decathlon cotton (EU-only listing), and single-source astroturf-pattern brands (dozzi, BEKHLY, SleepSwag, Bagby, SideSleeperZ). Dormele was single-source but its product page verified, so it is included with a weight note. All prices verified live 2026-12-05, exclude tax.
 </footer>
 
 <script>
