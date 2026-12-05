@@ -3,23 +3,23 @@
     {
       "name": "A.P.C.",
       "status": "monitored",
-      "checkpoint": "2026-12-04",
+      "checkpoint": "2026-12-05",
       "unit": "variants",
-      "total": 7279,
+      "total": 7278,
       "cached": 1232,
       "discovered": 1237,
       "scope": "Sitemap 2026-11-23: exact product URLs matched to saved feed records. Field coverage uses variants.",
       "fields": {
-        "color": 7269,
-        "category": 6534,
+        "color": 7268,
+        "category": 6533,
         "named": 6270,
         "composition": 6232,
-        "size": 7269,
-        "price": 7279,
+        "size": 7268,
+        "price": 7278,
         "currency": 11,
-        "sale": 7279,
-        "available": 7279,
-        "image": 6927
+        "sale": 7278,
+        "available": 7278,
+        "image": 6926
       }
     },
     {
@@ -298,7 +298,7 @@
     {
       "name": "Rains",
       "status": "monitored",
-      "checkpoint": "2026-12-04",
+      "checkpoint": "2026-12-05",
       "unit": "variants",
       "total": 2556,
       "cached": 286,
@@ -369,23 +369,23 @@
     {
       "name": "SCRT",
       "status": "monitored",
-      "checkpoint": "2026-12-04",
+      "checkpoint": "2026-12-05",
       "unit": "variants",
-      "total": 1372,
-      "cached": 339,
+      "total": 1360,
+      "cached": 337,
       "discovered": 350,
       "scope": "Sitemap 2026-11-23: exact product URLs matched to saved feed records. Field coverage uses variants.",
       "fields": {
         "color": 691,
-        "category": 1022,
-        "named": 1049,
+        "category": 1010,
+        "named": 1037,
         "composition": 330,
-        "size": 1237,
-        "price": 1370,
+        "size": 1225,
+        "price": 1358,
         "currency": 6,
-        "sale": 1370,
-        "available": 1372,
-        "image": 1372
+        "sale": 1358,
+        "available": 1360,
+        "image": 1360
       }
     },
     {
@@ -418,23 +418,23 @@
     {
       "name": "The Frankie Shop",
       "status": "monitored",
-      "checkpoint": "2026-12-04",
+      "checkpoint": "2026-12-05",
       "unit": "variants",
-      "total": 12308,
+      "total": 12324,
       "cached": 3007,
       "discovered": 3037,
       "scope": "Sitemap 2026-11-23: exact product URLs matched to saved feed records. Field coverage uses variants.",
       "fields": {
-        "color": 6290,
-        "category": 9500,
-        "named": 11993,
-        "composition": 11981,
-        "size": 11360,
-        "price": 12308,
+        "color": 6298,
+        "category": 9516,
+        "named": 12009,
+        "composition": 11997,
+        "size": 11376,
+        "price": 12324,
         "currency": 0,
-        "sale": 12308,
-        "available": 12308,
-        "image": 12308
+        "sale": 12324,
+        "available": 12324,
+        "image": 12324
       }
     },
     {
@@ -449,8 +449,8 @@
       "fields": {
         "color": 378,
         "category": 696,
-        "named": 679,
-        "composition": 660,
+        "named": null,
+        "composition": null,
         "size": 703,
         "price": 703,
         "currency": 703,
@@ -462,29 +462,29 @@
     {
       "name": "Yohji Yamamoto",
       "status": "monitored",
-      "checkpoint": "2026-12-04",
+      "checkpoint": "2026-12-05",
       "unit": "variants",
-      "total": 14645,
+      "total": 14671,
       "cached": 8919,
       "discovered": 9341,
       "scope": "Sitemap 2026-11-23: exact product URLs matched to saved feed records. Field coverage uses variants.",
       "fields": {
         "color": 4167,
-        "category": 7911,
-        "named": 13488,
+        "category": 7921,
+        "named": 13498,
         "composition": 2424,
-        "size": 14602,
-        "price": 14602,
+        "size": 14628,
+        "price": 14628,
         "currency": 2,
-        "sale": 14600,
-        "available": 14645,
-        "image": 14645
+        "sale": 14626,
+        "available": 14671,
+        "image": 14671
       }
     },
     {
       "name": "Études",
       "status": "monitored",
-      "checkpoint": "2026-12-04",
+      "checkpoint": "2026-12-05",
       "unit": "variants",
       "total": 2920,
       "cached": 523,
