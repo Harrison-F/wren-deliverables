@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Natural-Fiber Blackout Sleep Masks</title>
+<style>
+  :root { --navy:#14294d; --ink:#1d2433; --sub:#5a6472; --line:#e6e9ee; --bg:#ffffff; --accent:#2e4a7d; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  .topbar { display:flex; align-items:center; justify-content:space-between; padding:14px 28px; border-bottom:1px solid var(--line); }
+  .brand { font-size:14px; color:var(--sub); letter-spacing:.02em; }
+  .brand strong { color:var(--navy); font-weight:600; }
+  .head { padding:36px 28px 8px; max-width:1240px; margin:0 auto; }
+  h1 { font-family:Georgia,"Times New Roman",serif; font-weight:500; font-size:48px; line-height:1.1; color:var(--navy); letter-spacing:-.01em; }
+  .subline { color:var(--sub); font-size:14px; margin-top:10px; }
+  .controls { display:flex; flex-wrap:wrap; gap:8px; align-items:center; max-width:1240px; margin:18px auto 0; padding:0 28px; }
+  .chip { border:1px solid var(--line); background:#fff; color:var(--ink); font-size:13px; padding:7px 13px; border-radius:16px; cursor:pointer; }
+  .chip.active { background:var(--navy); color:#fff; border-color:var(--navy); }
+  .sortwrap { margin-left:auto; font-size:13px; color:var(--sub); }
+  .sortwrap select { font-size:13px; padding:6px 8px; border:1px solid var(--line); border-radius:6px; color:var(--ink); background:#fff; }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:30px 26px; max-width:1240px; margin:26px auto 40px; padding:0 28px; }
+  .card { display:flex; flex-direction:column; }
+  .card a.imgwrap { display:block; background:#fff; }
+  .card img { width:100%; height:190px; object-fit:contain; display:block; }
+  .c-name { font-family:Georgia,serif; font-size:18px; line-height:1.3; margin-top:12px; color:var(--ink); }
+  .c-name a { color:inherit; }
+  .c-store { font-size:14px; color:var(--sub); margin-top:3px; }
+  .c-price { font-family:Georgia,serif; font-size:22px; color:var(--navy); margin-top:6px; }
+  .c-price .was { font-size:14px; color:var(--sub); text-decoration:line-through; font-family:-apple-system,sans-serif; margin-left:6px; }
+  .c-mat { font-size:14px; color:var(--ink); margin-top:6px; line-height:1.45; }
+  .c-deal { font-size:14px; color:#1d6b3f; margin-top:5px; }
+  .badges { margin-top:7px; display:flex; flex-wrap:wrap; gap:5px; }
+  .badge { font-size:11.5px; padding:2.5px 8px; border-radius:10px; background:#eef1f6; color:var(--navy); }
+  .badge.ref { background:#f7ece9; color:#8a3b2e; }
+  .badge.nat { background:#eaf3ec; color:#1d6b3f; }
+  details { margin-top:9px; font-size:13px; color:var(--sub); }
+  summary { cursor:pointer; color:var(--accent); font-size:13px; }
+  details p, details li { line-height:1.5; margin-top:6px; }
+  details ul { padding-left:16px; }
+  .note { font-size:12px; color:var(--sub); }
+  footer { border-top:1px solid var(--line); padding:20px 28px 40px; max-width:1240px; margin:0 auto; font-size:12.5px; color:var(--sub); line-height:1.6; }
+  .hidden { display:none !important; }
+  @media (max-width:1000px){ .grid{grid-template-columns:repeat(2,1fr);} h1{font-size:38px;} }
+  @media (max-width:640px){ .grid{grid-template-columns:1fr; gap:26px;} h1{font-size:34px;} .head,.controls,.grid{padding-left:18px;padding-right:18px;} .sortwrap{margin-left:0;width:100%;} }
+</style>
+</head>
+<body>
+<nav class="topbar"><span class="brand"><strong>Research library</strong> · <a href="../">All topics</a></span><span class="note">Verified 2026-12-05</span></nav>
+
+<div class="head">
+  <h1>Natural-Fiber Blackout Sleep Masks</h1>
+  <p class="subline">Priority order: 1) natural fibers · 2) complete darkness · 3) affordability · 4) black. Expand <em>Sources</em> on any card for the evidence.</p>
+</div>
+
+<div class="controls">
+  <button class="chip active" data-f="all">All (9)</button>
+  <button class="chip" data-f="nat">100% natural fiber</button>
+  <button class="chip" data-f="black">Black available</button>
+  <button class="chip" data-f="u25">Under $25</button>
+  <span class="sortwrap">Sort:
+    <select id="sortsel">
+      <option value="top">Top recommendation</option>
+      <option value="price">Price ascending</option>
+    </select>
+  </span>
+</div>
+
+<div class="grid" id="grid">
+
+  <div class="card" data-tags="nat black u25" data-price="24.99" data-order="1">
+    <a class="imgwrap" href="https://www.amazon.com/ZIMASILK-Adjustable-Mulberry-Blackout-Breathable/dp/B0CZPYKHQW" target="_blank" rel="noopener"><img src="images/zimasilk.jpg" alt="ZIMASILK 22-momme mulberry silk sleep mask, black"></a>
+    <div class="c-name"><a href="https://www.amazon.com/ZIMASILK-Adjustable-Mulberry-Blackout-Breathable/dp/B0CZPYKHQW" target="_blank" rel="noopener">ZIMASILK 22-Momme Mulberry Silk Sleep Mask</a></div>
+    <div class="c-store">Amazon</div>
+    <div class="c-price">$24.99</div>
+    <div class="c-mat">Shell: 100% 22-momme mulberry silk. Fill: 100% silk. Silk-wrapped elastic band (elastic core material undisclosed), adjustable buckle.</div>
+    <div class="c-deal">5% coupon → $23.74 · Free delivery Dec 11</div>
+    <div class="badges"><span class="badge nat">100% natural shell + fill</span><span class="badge">Black ✓</span><span class="badge">Blackout (maker claim)</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Amazon listing B0CZPYKHQW, verified live 2026-12-05: materials table "100% 22 Momme Mulberry Silk, 100% Silk filling"; features "Hypoallergenic, Natural, Soft, Smooth, Organic"; In Stock, sold by ZIMASILK, Amazon-fulfilled.</li>
+        <li>"Blackout" is the maker's claim, not a measured light test. Flat silk-fill design — expect a nose-gap seal from loft, not a contoured cup.</li>
+        <li>Amazon page was bot-walled in the agent browser; composition verified via reader proxy of the live listing.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="nat" data-price="49" data-order="2">
+    <a class="imgwrap" href="https://www.silkism.com/products/twilight-silk-eyemask" target="_blank" rel="noopener"><img src="images/silkism.jpg" alt="Silkism Twilight silk eyemask"></a>
+    <div class="c-name"><a href="https://www.silkism.com/products/twilight-silk-eyemask" target="_blank" rel="noopener">Silkism Twilight Silk Eyemask</a></div>
+    <div class="c-store">Silkism.com</div>
+    <div class="c-price">HK$384 <span class="was">HK$480</span></div>
+    <div class="c-mat">Fabric: 100% mulberry silk (19-momme, OEKO-TEX certified, grade 6A). Filling: 100% cotton. Thick velcro strap (synthetic fastener — the one non-natural trim).</div>
+    <div class="c-deal">Sale — HK$384 ≈ US$49</div>
+    <div class="badges"><span class="badge nat">100% natural fiber</span><span class="badge">Twilight blue, not black</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Product page, verified 2026-12-05: "Composition — Fabric: 100% Mulberry Silk; Filling: 100% Cotton"; OEKO-TEX Standard 100; grade 6A.</li>
+        <li>r/BuyItForLife user (Sep 2026): "real silk… more breathable because it doesn't use polyester padding," silent velcro.</li>
+        <li>Customer reviews claim full light block; maker does not publish a blackout measurement. Color is a deep dusk blue.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="nat black u25" data-price="24.99" data-order="3">
+    <a class="imgwrap" href="https://asutra.com/products/silk-eye-pillow" target="_blank" rel="noopener"><img src="images/asutra.jpg" alt="Asutra weighted silk sleep mask"></a>
+    <div class="c-name"><a href="https://asutra.com/products/silk-eye-pillow" target="_blank" rel="noopener">Asutra Weighted Silk Sleep Mask</a></div>
+    <div class="c-store">Asutra (also Amazon/Target)</div>
+    <div class="c-price">$24.99</div>
+    <div class="c-mat">100% silk cover; muslin; fill = organic lavender + flaxseed (weight conforms to face for darkness). Removable gel insert is plastic — leave it out for an all-natural setup.</div>
+    <div class="badges"><span class="badge nat">Natural (silk + plant fill)</span><span class="badge">Black ✓</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Asutra listing verified 2026-12-05: $24.99, colors Purple/Black/Navy/Pink/Champagne, Black available.</li>
+        <li>The Good Trade (Aug 2026): "100% silk, muslin, gel eye mask insert, organic lavender &amp; flaxseeds," women-owned.</li>
+        <li>Weighted pressure against the eye sockets is what seals light; no maker blackout measurement published. Oprah Daily "favorite" is a commercial signal, disclosed.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black" data-price="75" data-order="4">
+    <a class="imgwrap" href="https://mantasleep.com/products/manta-silk-mask" target="_blank" rel="noopener"><img src="images/manta_silk.jpg" alt="Manta SILK sleep mask"></a>
+    <div class="c-name"><a href="https://mantasleep.com/products/manta-silk-mask" target="_blank" rel="noopener">Manta SILK Sleep Mask</a></div>
+    <div class="c-store">MantaSleep</div>
+    <div class="c-price">$75</div>
+    <div class="c-mat">Eye cups: 100% silk, 30-momme 6A mulberry. Head strap: 90% silk / 10% spandex. Cup interiors and any inner structure not disclosed. Maker claims "True 100% blackout."</div>
+    <div class="badges"><span class="badge">Best blackout in the lane</span><span class="badge">Classic (black) ✓</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Manta product page, verified 2026-12-05: materials &amp; care "Eye cups: 100% pure silk… 30 momme, 6A-grade mulberry silk. Head strap: 90% silk, 10% spandex."</li>
+        <li>The Strategist lists Manta Silk as "best silk blackout sleep mask." r/BuyItForLife repeatedly recommends the Manta line (their standard masks are foam/polyester).</li>
+        <li>Not 100% natural fiber (spandex strap; undisclosed cup internals) — included as the blackout-first comparator.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black u25" data-price="15.99" data-order="5">
+    <a class="imgwrap" href="https://www.amazon.com/Natural-Softness-Mulberry-Lightweight-Original/dp/B07L91H64N" target="_blank" rel="noopener"><img src="images/alaskabear.jpg" alt="Alaska Bear mulberry silk sleep mask, original black"></a>
+    <div class="c-name"><a href="https://www.amazon.com/Natural-Softness-Mulberry-Lightweight-Original/dp/B07L91H64N" target="_blank" rel="noopener">Alaska Bear Mulberry Silk Sleep Mask (Original Black)</a></div>
+    <div class="c-store">Amazon</div>
+    <div class="c-price">$15.99</div>
+    <div class="c-mat">Mulberry silk shell ("genuine organic silk" per listing); "soft filling" — filling fiber type not disclosed. Flat, lightweight design.</div>
+    <div class="c-deal">5% off → $15.19 · Free delivery Dec 11</div>
+    <div class="badges"><span class="badge">Black ✓</span><span class="badge">Fill type unverified</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Amazon B07L91H64N verified 2026-12-05: $15.99, sold by Alaska Bear, Amazon-fulfilled, ~3.3K ratings, color "Black_original Flat."</li>
+        <li>r/BuyItForLife: "alaska bear silk mask hands down"; Byrdie lists it among expert picks.</li>
+        <li>Cheap, but 100% natural status can't be confirmed because the filling fiber is undisclosed.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="nat" data-price="61.60" data-order="6">
+    <a class="imgwrap" href="https://www.coyuchi.com/products/selene-organic-silk-eye-mask-espresso" target="_blank" rel="noopener"><img src="images/coyuchi_selene.jpg" alt="Coyuchi Selene organic silk eye mask, espresso"></a>
+    <div class="c-name"><a href="https://www.coyuchi.com/products/selene-organic-silk-eye-mask-espresso" target="_blank" rel="noopener">Coyuchi Selene Organic Silk Eye Mask</a></div>
+    <div class="c-store">Coyuchi</div>
+    <div class="c-price">$61.60 <span class="was">$88</span></div>
+    <div class="c-mat">Crafted and filled with 100% organic silk; GOTS certified; Fair Trade; washable silk. Colors: Espresso (dark brown), Gulf blue, Pearl — no black.</div>
+    <div class="c-deal">30% off through holiday promo</div>
+    <div class="badges"><span class="badge nat">100% organic silk, GOTS</span><span class="badge">No black — Espresso is darkest</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Coyuchi product page verified 2026-12-05: "Crafted and filled with 100% organic silk, sourced and woven in China. GOTS Certified… Fair Trade." $61.60 sale from $88.</li>
+        <li>GOTS certification is independent third-party certification — the strongest fiber-integrity paper trail in this lane.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black" data-price="49.95" data-order="7">
+    <a class="imgwrap" href="https://blissy.com/products/sleep-mask-black" target="_blank" rel="noopener"><img src="images/blissy.jpg" alt="Blissy silk sleep mask, black"></a>
+    <div class="c-name"><a href="https://blissy.com/products/sleep-mask-black" target="_blank" rel="noopener">Blissy Silk Sleep Mask (Black)</a></div>
+    <div class="c-store">Blissy</div>
+    <div class="c-price">$49.95</div>
+    <div class="c-mat">100% mulberry silk, 22-momme grade 6A, OEKO-TEX; contoured shape with elastic band; filling not disclosed.</div>
+    <div class="badges"><span class="badge">Black ✓</span><span class="badge">Fill unverified</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Blissy product page verified 2026-12-05: "Material: 100% pure mulberry silk (22-momme, grade 6A). Certification: OEKO-TEX… Fit: Contoured design &amp; elastic band."</li>
+        <li>WIRED (2026) names Blissy their best silk sleep mask. Filling fiber undisclosed, so not counted as 100% natural.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="nat u25" data-price="19.60" data-order="8">
+    <a class="imgwrap" href="https://www.coyuchi.com/products/isla-organic-eye-mask-plum-blossom-primrose" target="_blank" rel="noopener"><img src="images/coyuchi_isla.jpg" alt="Coyuchi Isla organic cotton eye mask"></a>
+    <div class="c-name"><a href="https://www.coyuchi.com/products/isla-organic-eye-mask-plum-blossom-primrose" target="_blank" rel="noopener">Coyuchi Isla Organic Cotton Eye Mask</a></div>
+    <div class="c-store">Coyuchi</div>
+    <div class="c-price">$19.60 <span class="was">$28</span></div>
+    <div class="c-mat">100% organic cotton poplin, garment-washed, machine washable. "Designed to block out light" — flat poplin, so expect moderate sealing. Pastel/floral colors only.</div>
+    <div class="c-deal">Sale — $19.60 from $28</div>
+    <div class="badges"><span class="badge nat">100% organic cotton</span><span class="badge">No black</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>Coyuchi product page verified 2026-12-05: "crafted from pure organic cotton… garment-washed poplin… designed to block out light." SKU 1030209.</li>
+        <li>Honest weakest link: light-blocking is the maker's design intent, not a blackout claim.</li>
+      </ul>
+    </details>
+  </div>
+
+  <div class="card" data-tags="black u25 ref" data-price="6.99" data-order="9">
+    <a class="imgwrap" href="https://www.amazon.com/Gritin-Blackout-Sleep-Pressure-Sleeping/dp/B0CRYX3FCZ" target="_blank" rel="noopener"><img src="images/gritin.jpg" alt="Gritin 100% blackout sleep mask"></a>
+    <div class="c-name"><a href="https://www.amazon.com/Gritin-Blackout-Sleep-Pressure-Sleeping/dp/B0CRYX3FCZ" target="_blank" rel="noopener">Gritin 100% Blackout Sleep Mask — reference (the X-viral pick)</a></div>
+    <div class="c-store">Amazon</div>
+    <div class="c-price">$6.99 <span class="was">$8.99</span></div>
+    <div class="c-mat">Memory foam = viscoelastic polyurethane, a petroleum-derived plastic. Shell synthetic (fiber not disclosed). Zero natural fiber.</div>
+    <div class="c-deal">Limited-time deal · Free delivery Dec 11</div>
+    <div class="badges"><span class="badge ref">Reference only — not natural</span><span class="badge">Black ✓</span><span class="badge">True zero-light (viral-tested)</span></div>
+    <details><summary>Sources</summary>
+      <ul>
+        <li>The X thread you referenced: @gabriel1, Nov 24 2025 — "i ordered 50 sleep masks from amazon and this is objectively the best… zero light coming through" (~2.6K likes, ~1.29M views). Reply chain confirms the Gritin link; @nearcyan ("can confirm ~zero light") added it to near.blog/things.</li>
+        <li>Amazon listing verified 2026-12-05: $6.99, In Stock, "premium grade memory foam." Memory foam is polyurethane (Wikipedia/industry standard).</li>
+        <li>He optimized for blackout only and never mentioned natural fibers — this is the card your other eight options are trying to beat on materials.</li>
+      </ul>
+    </details>
+  </div>
+
+</div>
+
+<footer>
+  Coverage: X lane searched via archived mirrors (Grok/xAI search was unavailable — credits exhausted 2026-12-05); r/BuyItForLife threads read in full via API; r/PlasticFreeLiving surfaced no dedicated sleep-mask thread; directories (Unslop sleepy-time, PFL spreadsheet) list no sleep mask. All prices verified live 2026-12-05 and exclude tax. Ranking is "Top recommendation" by fiber integrity first, then blackout evidence, then price — it is not a health-outcome or safety ranking.
+</footer>
+
+<script>
+  const chips = document.querySelectorAll('.chip');
+  const sel = document.getElementById('sortsel');
+  const cards = [...document.querySelectorAll('.card')];
+  let filter = 'all';
+  function apply(){
+    cards.forEach(c => {
+      const ok = filter==='all' || c.dataset.tags.split(' ').includes(filter);
+      c.classList.toggle('hidden', !ok);
+    });
+    const sorted = [...cards].sort((a,b) => sel.value==='price' ? (parseFloat(a.dataset.price)||1e9)-(parseFloat(b.dataset.price)||1e9) : a.dataset.order-b.dataset.order);
+    sorted.forEach(c => document.getElementById('grid').appendChild(c));
+  }
+  chips.forEach(ch => ch.addEventListener('click', () => {
+    chips.forEach(x=>x.classList.remove('active')); ch.classList.add('active'); filter = ch.dataset.f; apply();
+  }));
+  sel.addEventListener('change', apply);
+</script>
+</body>
+</html>
