@@ -223,23 +223,23 @@
     {
       "name": "Industry of All Nations",
       "status": "monitored",
-      "checkpoint": "2026-12-03",
+      "checkpoint": "2026-12-05",
       "unit": "variants",
-      "total": 2204,
+      "total": 2206,
       "cached": 152,
       "discovered": 153,
       "scope": "Sitemap 2026-11-23: exact product URLs matched to saved feed records. Field coverage uses variants.",
       "fields": {
-        "color": 2119,
-        "category": 1959,
-        "named": null,
-        "composition": null,
+        "color": 2121,
+        "category": 1961,
+        "named": 1932,
+        "composition": 1803,
         "size": 2067,
-        "price": 2204,
-        "currency": 2204,
-        "sale": 2204,
-        "available": 2204,
-        "image": 2204
+        "price": 2206,
+        "currency": 2206,
+        "sale": 2206,
+        "available": 2206,
+        "image": 2206
       }
     },
     {
