@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-06T16:36:27Z",
+  "checked_at": "2026-12-06T22:36:25Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-06T16:36:06.853810+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-06T22:36:04.360967+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
       "source": "https://www.abercrombie.com/shop/us/black-friday",
-      "status": "ambiguous",
-      "note": "Campaign or discount wording found; no verified general terms."
+      "status": "stale_evidence",
+      "note": "Access challenge. Last public offer observation: 2026-11-29. Current terms unverified. Prior advertisement: Observed 2026-11-29T22:36:06.747695+00:00 · US/Canada, November 23, 2026 to November 30, 2026, in stores and online: 25–50% off A&F merchandise, excluding third-party brands, clearance and gift cards. Online prices already reflect the discount."
     },
     {
       "name": "Arc’teryx",
@@ -35,7 +35,7 @@
       "name": "Carhartt",
       "source": "https://www.carhartt.com/c/black-friday",
       "status": "verified_offer",
-      "note": "Observed 2026-12-06T16:36:14.452842+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
+      "note": "Observed 2026-12-06T22:36:12.165546+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
     },
     {
       "name": "Carhartt WIP",
