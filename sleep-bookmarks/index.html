@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sleep Advice — Bookmarked Tweets</title>
+<style>
+:root {
+  --bg: #0a0e1a; --bg2: #0e1424; --card: #131a2c; --card-edge: #1f2940;
+  --text: #e8ebf4; --muted: #8d96ad; --amber: #f2c66d; --amber-dim: #b99b5e;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  background: radial-gradient(1200px 600px at 80% -10%, #16203a 0%, var(--bg) 55%);
+  color: var(--text); min-height: 100vh;
+  font-family: ui-sans-serif, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif;
+  padding: 40px 24px 80px;
+}
+.wrap { max-width: 1280px; margin: 0 auto; }
+h1 { font-size: clamp(26px, 4vw, 38px); letter-spacing: -0.02em; }
+h1 .moon { color: var(--amber); }
+.sub { color: var(--muted); margin-top: 8px; font-size: 15px; line-height: 1.5; }
+.sub b { color: var(--text); font-weight: 600; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.chip { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+.chip-supplements { background: rgba(242,198,109,.14); color: #f2c66d; }
+.chip-food { background: rgba(127,212,168,.14); color: #7fd4a8; }
+.chip-environment { background: rgba(125,184,245,.14); color: #7db8f5; }
+.chip-light { background: rgba(201,162,245,.16); color: #c9a2f5; }
+.chip-routine { background: rgba(245,154,162,.15); color: #f59aa2; }
+.chip-gear { background: rgba(154,165,184,.16); color: #a9b3c6; }
+
+.hero { margin: 34px 0 12px; background: linear-gradient(135deg, rgba(242,198,109,.09), rgba(242,198,109,.03)); border: 1px solid rgba(242,198,109,.28); border-radius: 16px; padding: 24px 26px; }
+.hero h2 { font-size: 19px; color: var(--amber); margin-bottom: 6px; }
+.hero p { color: var(--muted); font-size: 14.5px; line-height: 1.55; }
+.hero p b { color: var(--text); }
+.trail { list-style: none; margin-top: 14px; border-left: 2px solid rgba(242,198,109,.35); padding-left: 16px; display: grid; gap: 7px; }
+.trail li { font-size: 14px; color: var(--muted); position: relative; }
+.trail li::before { content: ""; position: absolute; left: -21px; top: 6px; width: 8px; height: 8px; border-radius: 50%; background: var(--amber-dim); }
+.trail a { color: var(--text); text-decoration: none; }
+.trail a:hover { color: var(--amber); }
+.t-date { display: inline-block; width: 110px; color: var(--amber-dim); font-variant-numeric: tabular-nums; }
+.correction { margin-top: 16px; padding-top: 14px; border-top: 1px dashed rgba(242,198,109,.25); font-size: 14px; color: var(--muted); line-height: 1.55; }
+.correction a { color: #7db8f5; text-decoration: none; }
+
+.grid { margin-top: 28px; display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 16px; }
+.card { background: var(--card); border: 1px solid var(--card-edge); border-radius: 14px; padding: 18px 18px 14px; display: flex; flex-direction: column; gap: 10px; transition: border-color .15s; }
+.card:hover { border-color: #33415e; }
+.hero-card { border-color: rgba(242,198,109,.45); }
+.star-badge { font-size: 12px; font-weight: 700; color: #0a0e1a; background: var(--amber); border-radius: 6px; padding: 3px 8px; align-self: flex-start; }
+.card-head { display: flex; align-items: center; gap: 10px; }
+.avatar { width: 38px; height: 38px; border-radius: 50%; object-fit: cover; flex-shrink: 0; }
+.avatar-fb { width: 38px; height: 38px; border-radius: 50%; background: #233052; color: var(--amber); display: flex; align-items: center; justify-content: center; font-weight: 700; flex-shrink: 0; }
+.who { min-width: 0; }
+.name { font-weight: 700; font-size: 14.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.handle { color: var(--muted); font-size: 13px; }
+.x-link { margin-left: auto; color: var(--muted); font-size: 12.5px; text-decoration: none; white-space: nowrap; }
+.x-link:hover { color: var(--amber); }
+.card-meta { display: flex; align-items: center; gap: 10px; }
+.date { color: var(--muted); font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.tweet-text { font-size: 14.5px; line-height: 1.55; white-space: pre-wrap; color: var(--text); flex-grow: 1; }
+.card-foot { display: flex; gap: 16px; color: var(--muted); font-size: 12.5px; border-top: 1px solid var(--card-edge); padding-top: 10px; }
+footer.note { margin-top: 44px; color: var(--muted); font-size: 13px; line-height: 1.6; border-top: 1px solid var(--card-edge); padding-top: 18px; }
+@media (max-width: 760px) { .grid { grid-template-columns: 1fr; } body { padding: 24px 14px 60px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Sleep Advice <span class="moon">☾</span> <span style="color:var(--muted);font-weight:400">from the bookmarks</span></h1>
+  <p class="sub"><b>26 bookmarked tweets</b>, newest → oldest (Oct 27, 2026 → Jan 10, 2024). Source: Field Theory archive of @x bookmarks, last synced <b>Nov 1, 2026</b>.</p>
+  <div class="legend">
+    <span class="chip chip-supplements">Supplements</span>
+    <span class="chip chip-food">Food &amp; Drink</span>
+    <span class="chip chip-environment">Sleep Environment</span>
+    <span class="chip chip-light">Light &amp; Circadian</span>
+    <span class="chip chip-routine">Routine</span>
+    <span class="chip chip-gear">Gear</span>
+  </div>
+
+  <section class="hero">
+    <h2>☾ The Carnivore Aurelius collagen one</h2>
+    <p>You remembered <b>tea</b>, then <b>orange juice</b>, and wondered about <b>cranberry juice</b>. His posts actually trail like this — chamomile tea is the sleep one:</p>
+    <ul class="trail">
+<li><span class="t-date">Oct 21, 2025</span><a href="https://x.com/AlpacaAurelius/status/1980476739840274862" target="_blank" rel="noopener">collagen before bed &gt;&gt;&gt;&gt;&gt;</a></li>
+<li><span class="t-date">Mar 5, 2025</span><a href="https://x.com/AlpacaAurelius/status/1897099145258942475" target="_blank" rel="noopener">15g of collagen in a smoothie before bed</a></li>
+<li><span class="t-date">Apr 9, 2025</span><a href="https://x.com/AlpacaAurelius/status/1909792316774133874" target="_blank" rel="noopener">10g of collagen 30 mins before bed</a></li>
+<li><span class="t-date">Apr 22, 2026</span><a href="https://x.com/AlpacaAurelius/status/2046791882764869754" target="_blank" rel="noopener">10g of collagen in chamomile tea before bed ⭐</a></li>
+<li><span class="t-date">Sep 21, 2026</span><a href="https://x.com/AlpacaAurelius/status/2102072083194982589" target="_blank" rel="noopener">OJ + collagen is a life changing combo</a></li>
+    </ul>
+    <p class="correction">The fruit-juice-for-sleep bookmark is <b>not</b> his — it's <a href="https://x.com/1Immortals1/status/2111147409782800490" target="_blank" rel="noopener">@1Immortals1 on <b>tart cherry</b> juice</a> (+84 min sleep time, more melatonin), Oct 16, 2026. Easy to file under cranberry at 2am.</p>
+  </section>
+
+  <div class="grid">
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/2023060970323808256/tHtc7PSY_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>l</div>">
+    <div class="who">
+      <div class="name">limitlesstack</div>
+      <div class="handle">@limitlesstack</div>
+    </div>
+    <a class="x-link" href="https://x.com/limitlesstack/status/2115145487695364467" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-supplements">Supplements</span><span class="date">Oct 27, 2026</span></div>
+  <p class="tweet-text">according to huberman, pinealon before bed + 6h sleep = waking up like a kid on christmas morning, every time.</p>
+  <footer class="card-foot"><span>♥ 8,998</span><span>⟲ 288</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1761233957524541440/s5EXk28X_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>N</div>">
+    <div class="who">
+      <div class="name">Noah Ryan</div>
+      <div class="handle">@NoahRyanCo</div>
+    </div>
+    <a class="x-link" href="https://x.com/NoahRyanCo/status/2115091963154149610" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-environment">Sleep Environment</span><span class="date">Oct 27, 2026</span></div>
+  <p class="tweet-text">If you’re above 110 IQ, silicone ear plugs are a certified performance enhancer. You have no idea how much constant background noise is frying the finer faculties of your brain. 
+
+Life for most of history was eerily quiet. I’m talking 1/1000th the amount of sensory inputs. 
+
+Your hunter gatherer brain is attuned pick up on the most minute disturbances. Footsteps, snapping twig, burrowing rabbit etc. 
+
+Now it inundated with constant road noise, humming appliances, and 3-5 different languages being spoken at your local coffee shop. 
+
+Tune it all out. It’s like a big hug for your nervous system</p>
+  <footer class="card-foot"><span>♥ 3,964</span><span>⟲ 135</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1993056939392032768/eJCPS_Kj_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>L</div>">
+    <div class="who">
+      <div class="name">Little Way Health Coach</div>
+      <div class="handle">@biohackingdad</div>
+    </div>
+    <a class="x-link" href="https://x.com/biohackingdad/status/2113705574152163615" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-light">Light & Circadian</span><span class="date">Oct 23, 2026</span></div>
+  <p class="tweet-text">I have yet to coach someone who has not drastically fixed their sleep within the first couple weeks.
+
+Simple strategies:
+- Blue blockers
+- AM NIR light for melatonin production
+- 2200k incandescent Bulbs
+- 5-10 minute breaks outside on the hour
+- Lunch and Dinner walks
+
+No Excuses</p>
+  <footer class="card-foot"><span>♥ 32</span><span>⟲ 2</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/2063962284527874049/-be61fr0_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>T</div>">
+    <div class="who">
+      <div class="name">The Biohacking Immortal</div>
+      <div class="handle">@1Immortals1</div>
+    </div>
+    <a class="x-link" href="https://x.com/1Immortals1/status/2111147409782800490" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-food">Food & Drink</span><span class="date">Oct 16, 2026</span></div>
+  <p class="tweet-text">drinking cherry juice before bed to improve sleep sounds like advice from a well meaning aunt who thinks fruit cures everything until you read the study showing tart cherry juice increased sleep time by 84 minutes per night and significantly increased melatonin levels in the blood. then it sounds like a $0.75 glass of juice outperforming most over the counter sleep supplements without the grogginess, dependency, or tolerance issues that synthetic melatonin creates
+
+the research was published in the European Journal of Nutrition. older adults with insomnia who drank tart cherry juice twice daily (morning and evening) for 2 weeks showed an average increase of 84 minutes of sleep per night compared to placebo. 84 minutes. not from a pill. from cherry juice
+
+the mechanism: tart cherries (specifically Montmorency cherries) contain natural melatonin at levels significantly higher than most foods. but the melatonin isn&#x27;t the whole story. tart cherries also contain tryptophan (the amino acid precursor to serotonin and melatonin) AND proanthocyanidins that inhibit indoleamine 2,3 dioxygenase (IDO), the enzyme that degrades tryptophan before it can convert to melatonin. the cherry delivers melatonin directly, provides the raw material to make more, AND blocks the enzyme that wastes the raw material. triple mechanism. one juice
+
+- increased sleep time by 84 minutes per night in a controlled study. the magnitude exceeds most pharmaceutical sleep aids without the side effects
+- contains natural melatonin at 13.5 nanograms per gram (one of the highest concentrations in any food). the melatonin is delivered in a food matrix that the body absorbs gradually, avoiding the spike and crash of synthetic melatonin pills
+- inhibits IDO (the enzyme that degrades tryptophan), preserving more tryptophan for conversion to serotonin and melatonin. the cherry protects the sleep pathway at the enzymatic level
+- reduces inflammation by 20 to 25% (measured by CRP and IL6 reduction in clinical studies). inflammation disrupts sleep architecture. reducing it improves sleep depth independently of the melatonin effect
+- accelerates exercise recovery: reduces muscle soreness and strength loss after intense training. the anti inflammatory and antioxidant effects operate on muscle tissue simultaneously
+- unlike synthetic melatonin supplements (which cause tolerance, dependency, and morning grogginess at high doses), tart cherry juice provides physiological melatonin levels that don&#x27;t suppress natural production
+
+synthetic melatonin supplements (3 to 10mg) cost $5 to $15 per month but deliver supra physiological doses that suppress natural production over time. tart cherry juice concentrate costs $15 to $20 per month and provides natural melatonin at physiological levels plus the tryptophan protection and anti inflammatory benefits. the juice supports the sleep system. the pill overrides it
+
+drink 1 ounce (30ml) of tart cherry juice concentrate mixed in water 30 to 60 minutes before bed. or drink 8 ounces of tart cherry juice (not concentrate) in the evening. the concentrate is more economical: one bottle lasts 3 to 4 weeks. Montmorency tart cherry specifically (not sweet cherry, not Bing cherry). dynamic health and lakewood organic both make pure Montmorency tart cherry concentrate. $15 to $20 per bottle
+
+a glass of cherry juice added 84 minutes of sleep per night in a clinical study by delivering natural melatonin, protecting the tryptophan pathway, and reducing the inflammation that fragments sleep. $0.75 per serving. no prescription. no grogginess. no tolerance buildup. and the sleep supplement industry selling you synthetic melatonin at doses 100x higher than your body produces hopes you never discover that a cherry does the same job through a system the body already recognizes.</p>
+  <footer class="card-foot"><span>♥ 2,701</span><span>⟲ 155</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1818222197967646720/rGHUAo87_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>C</div>">
+    <div class="who">
+      <div class="name">Carnivore Aurelius ©🥩 ☀️🦙</div>
+      <div class="handle">@AlpacaAurelius</div>
+    </div>
+    <a class="x-link" href="https://x.com/AlpacaAurelius/status/2110713691255525552" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-routine">Routine</span><span class="date">Oct 15, 2026</span></div>
+  <p class="tweet-text">putting your legs up the wall for 10 to 15 mins at night is one of the highest leverage hacks you can do:
+
+- lymphatic drainage
+- calms nervous system
+- activates rest &amp;amp; digest nervous system
+- increases blood flow to the brain and cognition
+- improves skin
+- boosts gut health</p>
+  <footer class="card-foot"><span>♥ 2,808</span><span>⟲ 208</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1818222197967646720/rGHUAo87_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>C</div>">
+    <div class="who">
+      <div class="name">Carnivore Aurelius ©🥩 ☀️🦙</div>
+      <div class="handle">@AlpacaAurelius</div>
+    </div>
+    <a class="x-link" href="https://x.com/AlpacaAurelius/status/2102072083194982589" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-food">Food & Drink</span><span class="date">Sep 21, 2026</span></div>
+  <p class="tweet-text">OJ + collagen is a life changing combo</p>
+  <footer class="card-foot"><span>♥ 269</span><span>⟲ 7</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/2010363853184389120/6OgKM73F_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>M</div>">
+    <div class="who">
+      <div class="name">Metabolic Blueprint ⚡</div>
+      <div class="handle">@metabolic_print</div>
+    </div>
+    <a class="x-link" href="https://x.com/metabolic_print/status/2099074758407020941" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-food">Food & Drink</span><span class="date">Sep 13, 2026</span></div>
+  <p class="tweet-text">Panna cotta is the key to health.
+
+With tons of gelatin, antioxidants and milk…
+
+- better sleep
+- better blood sugar
+- anti-stress
+- anti-catabolic
+- improves metabolism
+- pro-longevity (gelatin drains excess methionine)</p>
+  <footer class="card-foot"><span>♥ 626</span><span>⟲ 24</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/2051959880760877056/EAdz9YKO_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>⚡</div>">
+    <div class="who">
+      <div class="name">⚡️🌞 Sol Brah 🌞🐬</div>
+      <div class="handle">@SolBrah</div>
+    </div>
+    <a class="x-link" href="https://x.com/SolBrah/status/2091801776685212023" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-environment">Sleep Environment</span><span class="date">Aug 24, 2026</span></div>
+  <p class="tweet-text">Sleep on and in wool, linen only. 
+
+Complete gamechanger for sleep - you won’t really understand it until you try.</p>
+  <footer class="card-foot"><span>♥ 795</span><span>⟲ 27</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/2089939774215716864/Y5a6Ue78_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>m</div>">
+    <div class="who">
+      <div class="name">maddie rune🪰</div>
+      <div class="handle">@themaddierune</div>
+    </div>
+    <a class="x-link" href="https://x.com/themaddierune/status/2091728554052452491" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-environment">Sleep Environment</span><span class="date">Aug 24, 2026</span></div>
+  <p class="tweet-text">I switched to 100% wool bedding and have genuinely been sleeping better than I ever have in my life. I’m starting to think that modern civilization is just a series of decisions where we took something that worked perfectly and replaced it with plastic. Every time I discover another old fashioned thing that is inexplicably better, I feel like I’m uncovering forbidden knowledge from the archives of human civilization.</p>
+  <footer class="card-foot"><span>♥ 4,502</span><span>⟲ 233</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1845969306116362240/9W0KtCI5_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>Z</div>">
+    <div class="who">
+      <div class="name">Zaid K. Dahhaj</div>
+      <div class="handle">@zaidkdahhaj</div>
+    </div>
+    <a class="x-link" href="https://x.com/zaidkdahhaj/status/2090622769503572173" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-light">Light & Circadian</span><span class="date">Aug 21, 2026</span></div>
+  <p class="tweet-text">Plenty of reading in the evening because it’s my preferred method of relaxation before bed. I use a standard setup from @strainlesslight (code ZAID) because it’s simple and effective. The dimming feature is especially nice</p>
+  <footer class="card-foot"><span>♥ 21</span><span>⟲ 1</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/2063962284527874049/-be61fr0_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>T</div>">
+    <div class="who">
+      <div class="name">The Biohacking Immortal</div>
+      <div class="handle">@1Immortals1</div>
+    </div>
+    <a class="x-link" href="https://x.com/1Immortals1/status/2087592450160463897" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-food">Food & Drink</span><span class="date">Aug 12, 2026</span></div>
+  <p class="tweet-text">eating a tablespoon of raw honey before bed to improve sleep and burn more fat sounds like the opposite of everything the fitness industry teaches
+
+until you read the research on liver glycogen, nocturnal growth hormone release, and why an empty liver at midnight sabotages both your sleep architecture and your fat burning simultaneously. then it sounds like the one thing your nighttime routine is missing
+
+your brain consumes 10g of liver glycogen per night during sleep. your liver stores approximately 75-100g when full. if you haven&#x27;t eaten for 4-5 hours before bed your liver glycogen is partially depleted. when liver glycogen runs out during sleep your brain triggers a cortisol release to convert muscle protein into glucose through gluconeogenesis. this cortisol spike at 2-3am is why millions of people wake up in the middle of the night and can&#x27;t fall back asleep
+
+one tablespoon of raw honey contains approximately 17g of glucose and fructose in a ratio that preferentially restocks liver glycogen. the fructose is directed to the liver specifically while the glucose enters the bloodstream to maintain stable blood sugar. the liver stays fueled. the cortisol spike doesn&#x27;t fire. you sleep through the night
+
+- growth hormone release during deep sleep is suppressed by cortisol. if the 2-3am cortisol spike fires because your liver ran out of glycogen, the GH pulse that was scheduled for that window gets cancelled. one tablespoon of honey prevents the cortisol spike which preserves the growth hormone pulse that burns fat, repairs muscle, and maintains youth
+- raw honey specifically, not processed. raw honey contains enzymes, antioxidants, and prebiotics that processed honey has been heated out of. the pasteurization process destroys the bioactive compounds that provide benefits beyond the glycogen restocking
+- the insulin response to one tablespoon of honey is minimal and actually beneficial at night because a small insulin elevation facilitates tryptophan uptake into the brain. tryptophan converts to serotonin which converts to melatonin. the honey indirectly supports melatonin production through this pathway
+- the glycemic index of raw honey (58) is lower than white bread (75) and comparable to oatmeal (55). one tablespoon is 64 calories. the metabolic cost of the 2-3am cortisol spike that it prevents is far greater than 64 calories in terms of muscle preservation and fat metabolism
+- athletes and bodybuilders who adopted the pre-bed honey protocol report deeper sleep, fewer nighttime wake-ups, and better morning recovery. the anecdotal reports align perfectly with the liver glycogen mechanism
+- the fitness industry says &quot;no carbs before bed.&quot; the biology says your liver needs glycogen to prevent a catabolic cortisol spike at 3am. one of these is a marketing slogan. the other is hepatic biochemistry. 64 calories of raw honey is the cheapest sleep and recovery upgrade available
+
+the fitness industry&#x27;s most repeated rule, no eating before bed, is costing you the growth hormone pulse that burns fat and builds muscle while you sleep. one tablespoon. 64 calories. the liver stays full. the cortisol stays down. the growth hormone flows. the sleep goes deeper. the results come faster</p>
+  <footer class="card-foot"><span>♥ 3,904</span><span>⟲ 368</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1339713932085346306/jDTi4HKH_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>A</div>">
+    <div class="who">
+      <div class="name">Andrew D. Huberman, Ph.D.</div>
+      <div class="handle">@hubermanlab</div>
+    </div>
+    <a class="x-link" href="https://x.com/hubermanlab/status/2076497413423210603" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-gear">Gear</span><span class="date">Jul 13, 2026</span></div>
+  <p class="tweet-text">Recently I got to try a sleep mask that induces sleep (via stim of a long known but seldom discussed visual-brainstem-vestibular pathway) &amp;amp; boosts REM &amp;amp; SWS in closed loop w/AI. I eagerly await day tech that can increase arousal &amp;amp; focus via ocular-brainstem pathways too. So cool!</p>
+  <footer class="card-foot"><span>♥ 1,560</span><span>⟲ 34</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/2052079464444571651/6d0BYzhF_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>M</div>">
+    <div class="who">
+      <div class="name">Michael Morelli</div>
+      <div class="handle">@morellifit</div>
+    </div>
+    <a class="x-link" href="https://x.com/morellifit/status/2075357772506333215" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-supplements">Supplements</span><span class="date">Jul 9, 2026</span></div>
+  <p class="tweet-text">I&#x27;ve tried everything for sleep. Mouth tape, magnesium, hot shower, red light, $6k mattress.
+
+Nothing touched what these 3 peptides did.
+
+This is the exact sleep stack I run now and why the order matters: 
+
+🧵</p>
+  <footer class="card-foot"><span>♥ 228</span><span>⟲ 13</span></footer>
+</article>
+<article class="card hero-card">
+  <div class="star-badge">★ The one you were looking for</div>
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1818222197967646720/rGHUAo87_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>C</div>">
+    <div class="who">
+      <div class="name">Carnivore Aurelius ©🥩 ☀️🦙</div>
+      <div class="handle">@AlpacaAurelius</div>
+    </div>
+    <a class="x-link" href="https://x.com/AlpacaAurelius/status/2046791882764869754" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-supplements">Supplements</span><span class="date">Apr 22, 2026</span></div>
+  <p class="tweet-text">10g of collagen in chamomile tea before bed = the best sleep of your life</p>
+  <footer class="card-foot"><span>♥ 676</span><span>⟲ 34</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/2036395557783216130/ZuYkUaXV_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>J</div>">
+    <div class="who">
+      <div class="name">Jamal Dinkoui</div>
+      <div class="handle">@BerbarianWizard</div>
+    </div>
+    <a class="x-link" href="https://x.com/BerbarianWizard/status/2041848139158536312" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-supplements">Supplements</span><span class="date">Apr 8, 2026</span></div>
+  <p class="tweet-text">Ok, I already have 3 cases that went from insomnia and poor sleep quality (waking up during the night, light/half-awake sleep, etc.) to sleep quality similar to their teenage years (the same when IGF-1 and GH are naturally much higher), after taking both Epithalon + Pinealon in the morning. This is different from the usual approach (Pinealon AM, Epithalon PM).
+
+Once sleep improves, a lot of things follow: energy, focus, morning wood, mood, etc.</p>
+  <footer class="card-foot"><span>♥ 646</span><span>⟲ 21</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/2045076552715747328/y3ZvxMd2_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>V</div>">
+    <div class="who">
+      <div class="name">Veronica, Collagen Scientist 🇵🇱</div>
+      <div class="handle">@celestialbe1ng</div>
+    </div>
+    <a class="x-link" href="https://x.com/celestialbe1ng/status/2040951238796218497" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-supplements">Supplements</span><span class="date">Apr 6, 2026</span></div>
+  <p class="tweet-text">STOP sleeping on L-theanine…its benefits are INSANE… (especially when paired with coffee)
+
+• lowers stress: helps you chill out by unspiking cortisol, keeping stress hormones in check
+
+• can restore impaired brain function caused by things like weed smoking
+
+• balances brain chemicals: ups GABA and dopamine while keeping serotonin and glutamate in check
+
+• promotes an energetically relaxed state and better sleep: boosts relaxation and helps you sleep deeper and wake up less during the night
+
+• boosts focus and attention: sharpness your mind and keeps you in the zone, especially when paired with caffeine
+
+• works great with caffeine: keeps you alert and focused without the jitters or crash you could get from caffeine alone
+
+• supports hormonal balance: by lowering stress hormones, it helps keep other hormones balanced, which is great for overall metabolic health and anti-ageing
+
+• protects your brain: it shields your brain from stress and even helps with memory and learning
+
+• anti-inflammatory and antioxidant: indirectly fights inflammation by reducing stress, helping your body recover and function better in general
+
+• improves mood and fights anxiety
+
+• cognitive enhancement and neuroprotection: enhances mental performance, improves reaction time, and protects your brain from ageing and damage
+
+Are you L-Theanine with coffee-pilled yet?</p>
+  <footer class="card-foot"><span>♥ 2,291</span><span>⟲ 150</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1833646533402644482/W1kyrhqC_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>J</div>">
+    <div class="who">
+      <div class="name">Jake Gilman</div>
+      <div class="handle">@jakeglmn</div>
+    </div>
+    <a class="x-link" href="https://x.com/jakeglmn/status/2035361704171983231" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-routine">Routine</span><span class="date">Mar 21, 2026</span></div>
+  <p class="tweet-text">Steven Bartlett just had the world&#x27;s top sleep doctor on his podcast.
+
+Dr. Michael Breus.
+
+He revealed shocking truths about sleep, chronotypes &amp;amp; insomnia that 99% of people wouldn&#x27;t know...
+
+Here are my top 6 takeaways:
+
+1. Don&#x27;t go pee at 3am</p>
+  <footer class="card-foot"><span>♥ 2,920</span><span>⟲ 175</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/2042122959314415618/V9PiUvlL_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>M</div>">
+    <div class="who">
+      <div class="name">Mohsin Khan</div>
+      <div class="handle">@tabaahi_</div>
+    </div>
+    <a class="x-link" href="https://x.com/tabaahi_/status/1995788881019502807" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-supplements">Supplements</span><span class="date">Dec 2, 2025</span></div>
+  <p class="tweet-text">I recently tried magnesium glycinate and zinc, and bro… I slept for 8 hours but woke up feeling like I’d been on sleeping for 8 days. I even remembered my dreams in 4K for the first time ever. What is this magnesium some kind of premium sleep subscription?</p>
+  <footer class="card-foot"><span>♥ 126,693</span><span>⟲ 5,289</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1818222197967646720/rGHUAo87_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>C</div>">
+    <div class="who">
+      <div class="name">Carnivore Aurelius ©🥩 ☀️🦙</div>
+      <div class="handle">@AlpacaAurelius</div>
+    </div>
+    <a class="x-link" href="https://x.com/AlpacaAurelius/status/1980476739840274862" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-supplements">Supplements</span><span class="date">Oct 21, 2025</span></div>
+  <p class="tweet-text">collagen before bed &amp;gt;&amp;gt;&amp;gt;&amp;gt;&amp;gt;</p>
+  <footer class="card-foot"><span>♥ 438</span><span>⟲ 24</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1818222197967646720/rGHUAo87_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>C</div>">
+    <div class="who">
+      <div class="name">Carnivore Aurelius ©🥩 ☀️🦙</div>
+      <div class="handle">@AlpacaAurelius</div>
+    </div>
+    <a class="x-link" href="https://x.com/AlpacaAurelius/status/1937548902648922450" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-food">Food & Drink</span><span class="date">Jun 24, 2025</span></div>
+  <p class="tweet-text">golden kiwis are my new favorite fruit
+
+incredibly tasty, amazing for constipation, reduce bodyweight and obesity, antioxidant and neuroprotective, amazing for sleep, and they have polyphenols which completely restore the microbiome after antibiotics
+
+you gotta get involved</p>
+  <footer class="card-foot"><span>♥ 603</span><span>⟲ 31</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1818222197967646720/rGHUAo87_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>C</div>">
+    <div class="who">
+      <div class="name">Carnivore Aurelius ©🥩 ☀️🦙</div>
+      <div class="handle">@AlpacaAurelius</div>
+    </div>
+    <a class="x-link" href="https://x.com/AlpacaAurelius/status/1909792316774133874" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-supplements">Supplements</span><span class="date">Apr 9, 2025</span></div>
+  <p class="tweet-text">You&#x27;ll be shocked at how much you better sleep with 10g of collagen 30 mins before bed</p>
+  <footer class="card-foot"><span>♥ 1,145</span><span>⟲ 46</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1944828637208793088/GL5BD1tG_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>r</div>">
+    <div class="who">
+      <div class="name">raf ❁</div>
+      <div class="handle">@rafdelafuente</div>
+    </div>
+    <a class="x-link" href="https://x.com/rafdelafuente/status/1909660173716639782" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-supplements">Supplements</span><span class="date">Apr 8, 2025</span></div>
+  <p class="tweet-text">@scmedicinals Castor oil on my belly, basil tea with half a lime, Magnesium &amp;amp; I’m out faster than a light</p>
+  <footer class="card-foot"><span>♥ 6</span><span>⟲ 0</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1818222197967646720/rGHUAo87_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>C</div>">
+    <div class="who">
+      <div class="name">Carnivore Aurelius ©🥩 ☀️🦙</div>
+      <div class="handle">@AlpacaAurelius</div>
+    </div>
+    <a class="x-link" href="https://x.com/AlpacaAurelius/status/1897099145258942475" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-supplements">Supplements</span><span class="date">Mar 5, 2025</span></div>
+  <p class="tweet-text">You’ll be amazed at how well you sleep with 15g of collagen in a smoothie before bed</p>
+  <footer class="card-foot"><span>♥ 584</span><span>⟲ 27</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1885855240743772160/AEzIc2I8_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>L</div>">
+    <div class="who">
+      <div class="name">LEO</div>
+      <div class="handle">@t0lstoiy</div>
+    </div>
+    <a class="x-link" href="https://x.com/t0lstoiy/status/1891921824520319410" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-environment">Sleep Environment</span><span class="date">Feb 18, 2025</span></div>
+  <p class="tweet-text">This guy compiled two years of DIY-mattress research into a two hour non-monetized video, the whole time shitting on the corrupt sell-out admin of a big mattress forum. Saved me a lot of time researching. Look at the comments. Divine Internet.</p>
+  <footer class="card-foot"><span>♥ 30,439</span><span>⟲ 1,982</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1878303082439733248/GUIaffAh_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>r</div>">
+    <div class="who">
+      <div class="name">raw milky</div>
+      <div class="handle">@milky_raw</div>
+    </div>
+    <a class="x-link" href="https://x.com/milky_raw/status/1874561849968242736" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-supplements">Supplements</span><span class="date">Jan 1, 2025</span></div>
+  <p class="tweet-text">gelatin. the unsung hero of glow-ups. 
+skin smoother. hair thicker. joints pain-free. gut fixed. 
+
+glycine is the star here. 
+
+calms your brain, fixes your skin, and puts you to sleep like a baby. 
+
+sleep equals repair, which equals glow. 
+
+proline and hydroxyproline? they’re out here building collagen from scratch while you’re busy debating skincare brands. meanwhile, gelatin is quietly doing all the work.
+
+the hacks? make gummies. orange juice, gelatin, a drizzle of honey. throw it in the fridge and boom, daily glow chews for pennies. or drop it in your coffee. no taste, no texture, just results. instant skin support while you caffeinate. multitasking for the win.
+
+but go ahead. keep spending $30 on trendy powders while you age in high definition. 
+
+seed oils and stress keeping you in the wrinkle club? gelatin says no. it’s fixing your gut, your skin, your life, one scoop at a time.
+
+this isn’t a trend. it’s a power move. gelatin has been around forever because it works. while the rest are busy paying for pretty packaging, you’re quietly leveling up. 
+
+strong. glowing. unbothered. let them wonder how you’re doing it.</p>
+  <footer class="card-foot"><span>♥ 5,523</span><span>⟲ 348</span></footer>
+</article>
+<article class="card">
+  
+  <header class="card-head">
+    <img class="avatar" src="https://pbs.twimg.com/profile_images/1663230470887292941/ic0Id7fZ_200x200.jpg" alt="" onerror="this.outerHTML='<div class=&quot;avatar avatar-fb&quot;>H</div>">
+    <div class="who">
+      <div class="name">Huberman Protocols (not Andrew Huberman)</div>
+      <div class="handle">@hubermanrules</div>
+    </div>
+    <a class="x-link" href="https://x.com/hubermanrules/status/1745162574205694179" target="_blank" rel="noopener">View on X ↗</a>
+  </header>
+  <div class="card-meta"><span class="chip chip-light">Light & Circadian</span><span class="date">Jan 10, 2024</span></div>
+  <p class="tweet-text">RED LIGHT PROTOCOL
+
+Consider using red light bulbs in rooms where you spend time before bed
+
+Red light doesn&#x27;t impact melatonin nearly as much as blue light
+
+Huberman uses Bon Charge red light bulbs (no affiliation)</p>
+  <footer class="card-foot"><span>♥ 375</span><span>⟲ 47</span></footer>
+</article>
+  </div>
+
+  <footer class="note">
+    Collected from Harrison's X bookmark archive (Field Theory, ~/.fieldtheory) on Dec 7, 2026. Archive covers bookmarks synced through Nov 1, 2026 — anything saved after that isn't included. Dates are post dates (bookmark-save dates aren't reliably recorded). Engagement counts are as of the last archive sync.
+  </footer>
+</div>
+</body>
+</html>
