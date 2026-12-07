@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-07T10:36:28Z",
+  "checked_at": "2026-12-07T16:36:27Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-07T10:36:07.492252+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-07T16:36:08.041652+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -23,7 +23,7 @@
       "name": "ARKET",
       "source": "https://www.arket.com/en/",
       "status": "blocked",
-      "note": "Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-07T10:36+00:00: Page HTTP 403."
     },
     {
       "name": "ASKET",
@@ -89,7 +89,7 @@
       "name": "Saks Fifth Avenue",
       "source": "https://www.saksfifthavenue.com/c/content/black-friday",
       "status": "blocked",
-      "note": "Robots HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-07T10:36+00:00: Robots HTTP 403."
     },
     {
       "name": "Sandro",
