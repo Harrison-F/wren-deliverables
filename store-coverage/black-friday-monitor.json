@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-09T04:36:26Z",
+  "checked_at": "2026-12-09T10:36:25Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-09T04:36:07.410911+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-09T10:36:04.859881+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -47,7 +47,7 @@
       "name": "COS",
       "source": "https://www.cos.com/en-us/black-friday",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-07T04:36+00:00: Page HTTP 403."
+      "note": "Page HTTP 403."
     },
     {
       "name": "Hawes & Curtis",
@@ -59,7 +59,7 @@
       "name": "Helmut Lang",
       "source": "https://www.helmutlang.com/sale/",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-07T04:36+00:00: Page HTTP 403."
+      "note": "Page HTTP 403."
     },
     {
       "name": "Industry of All Nations",
@@ -71,7 +71,7 @@
       "name": "Massimo Dutti",
       "source": "https://www.massimodutti.com/us/",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-07T04:36+00:00: Page HTTP 403."
+      "note": "Page HTTP 403."
     },
     {
       "name": "PRM",
@@ -89,7 +89,7 @@
       "name": "Saks Fifth Avenue",
       "source": "https://www.saksfifthavenue.com/c/content/black-friday",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-07T10:36+00:00: Robots HTTP 403."
+      "note": "Robots HTTP 403."
     },
     {
       "name": "Sandro",
@@ -107,13 +107,13 @@
       "name": "SSENSE",
       "source": "https://www.ssense.com/en-us/men/sale",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-07T04:36+00:00: Robots HTTP 403."
+      "note": "Robots HTTP 403."
     },
     {
       "name": "The Frankie Shop",
       "source": "https://thefrankieshop.com/",
-      "status": "ambiguous",
-      "note": "Campaign or discount wording found; no verified general terms."
+      "status": "no_verified_offer",
+      "note": "No general promotion verified on the checked public page."
     },
     {
       "name": "Yitai",
