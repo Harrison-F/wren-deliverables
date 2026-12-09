@@ -1,0 +1,469 @@
+{
+  "id": "instant-cameras",
+  "title": "Instant cameras for events",
+  "summary": "Seven instant cameras, camera price ascending · film cost per shot on every card · estimates last.",
+  "updated": "2026-12-08",
+  "layout": "natural-basics",
+  "catalog": true,
+  "cameraCatalog": true,
+  "defaultSort": "price",
+  "showCollectionNotes": false,
+  "recommendation": {
+    "title": "Instax Mini 12 + Walmart 60-shot film pack",
+    "text": "≈$132 to start with 60 shots, then ≈$0.77 a shot. The camera is a one-off; film is the bill that keeps arriving. Film expires in about two years — buy as needed.",
+    "test": "Film prices are the cheapest legitimate retail packs found in Dec 2026 (seller named on each card), not checked-out orders. Camera prices exclude shipping and tax. No third-party film exists for either brand."
+  },
+  "products": [
+    {
+      "id": "instax-mini-11-used",
+      "name": "Instax Mini 11 (used)",
+      "category": "Instax",
+      "store": "Used marketplace · thrift",
+      "url": "https://www.walmart.com/ip/Fujifilm-instax-mini-11-instant-Film-Camera/507364367",
+      "unitPriceUSD": null,
+      "priceLabel": "Used $30–50 · estimate (range)",
+      "film": "Instax Mini · $0.77/shot (Walmart 60-pack $46.18; ~$0.81 Amazon 120-pack)",
+      "print": "62×46 mm image · develops ~90 sec",
+      "shooting": "Auto exposure + flash · point and shoot",
+      "verdict": "Cheapest entry if a used unit checks out · price varies",
+      "summary": "",
+      "deal": "No verified discount",
+      "image": "assets/images/camera-instant-mini-11.webp",
+      "imageAlt": "Instax Mini 11 — Lilac Purple product photograph (Fujifilm instax US)",
+      "images": [
+        {
+          "src": "assets/images/camera-instant-mini-11.webp",
+          "alt": "Instax Mini 11 — Lilac Purple product photograph (Fujifilm instax US)",
+          "source": "(see evidence/instant-cameras/images.json)"
+        }
+      ],
+      "imageNote": "Fujifilm instax US product photograph of the exact model (Lilac Purple), retrieved from the archived 2023-01-16 page copy. Used units vary in condition; no used-unit photograph is quoted.",
+      "facts": {
+        "Film cost": "$0.77/shot on the same Instax Mini film as new cameras (Walmart 60-pack $46.18, Dec 2026).",
+        "First year": "≈$110–130 with 100 shots (estimate: used camera $30–50 + film).",
+        "Buying used": "Marketplace/thrift $30–50 is an ESTIMATE RANGE, not a verified listing; r/Instax reports $10–15 untested thrift units (Oct 2026). Test before buying — no returns.",
+        "Reference link": "The card link shows the same model sold new at Walmart for reference; no single used listing is quoted.",
+        "Print": "62×46 mm image · ~90 sec development."
+      },
+      "attribution": "Manufacturer specifications and retailer/third-party price quotes; no hands-on camera testing.",
+      "sources": [
+        "walmart-mini11",
+        "page-mini-11",
+        "film-guide",
+        "reddit-instax"
+      ]
+    },
+    {
+      "id": "instax-mini-7-plus",
+      "name": "Instax Mini 7+",
+      "category": "Instax",
+      "store": "Walmart",
+      "url": "https://www.walmart.com/ip/Fujifilm-INSTAX-Mini-7-Exclusive-Blister-Bundle-with-Bonus-Pack-of-Film-10-pack-Mini-Film-Light-Blue/823026465",
+      "unitPriceUSD": 49.98,
+      "priceLabel": "$49.98 · bundle with 10-shot film",
+      "film": "Instax Mini · $0.77/shot (Walmart 60-pack $46.18; ~$0.81 Amazon 120-pack)",
+      "print": "62×46 mm image · develops ~90 sec",
+      "shooting": "Manual exposure dial → more wasted shots",
+      "verdict": "Cheapest new camera · fixed dial can waste film",
+      "summary": "",
+      "deal": "No verified discount",
+      "image": "assets/images/camera-instant-mini-7-plus.webp",
+      "imageAlt": "Instax Mini 7+ — Light Blue product photograph (Fujifilm instax US)",
+      "images": [
+        {
+          "src": "assets/images/camera-instant-mini-7-plus.webp",
+          "alt": "Instax Mini 7+ — Light Blue product photograph (Fujifilm instax US)",
+          "source": "(see evidence/instant-cameras/images.json)"
+        }
+      ],
+      "imageNote": "Fujifilm instax US product photograph of the exact model (Light Blue), retrieved from the archived instax mini 7+ page copy.",
+      "facts": {
+        "Film cost": "$0.77/shot (Walmart 60-pack $46.18, Dec 2026).",
+        "First year": "≈$120 (estimate).",
+        "Watch out": "Fixed exposure dial means more mis-exposed (wasted) shots than auto-exposure cameras.",
+        "Availability": "Bundle was out of stock online Nov 23, 2026; ~$69 regular price; renewed unit $68.99 on Amazon.",
+        "Print": "62×46 mm image · ~90 sec development."
+      },
+      "attribution": "Manufacturer specifications and retailer/third-party price quotes; no hands-on camera testing.",
+      "sources": [
+        "walmart-mini7",
+        "page-mini-7plus",
+        "film-guide"
+      ]
+    },
+    {
+      "id": "instax-mini-12",
+      "name": "Instax Mini 12",
+      "category": "Instax",
+      "store": "Amazon ($85.98, Dec 2026)",
+      "url": "https://www.instaxus.com/cameras/instax-mini-12/",
+      "unitPriceUSD": 85.98,
+      "priceLabel": "$85.98 Amazon · $93.95 list",
+      "film": "Instax Mini · $0.77/shot (Walmart 60-pack $46.18; ~$0.81 Amazon 120-pack)",
+      "print": "62×46 mm image · develops ~90 sec",
+      "shooting": "Auto exposure + flash · close-up mode · selfie mirror · AA batteries",
+      "verdict": "PICK · auto exposure, near-zero waste",
+      "summary": "",
+      "deal": "No verified discount",
+      "image": "assets/images/camera-instant-mini-12.webp",
+      "imageAlt": "Instax Mini 12 — Lilac Purple product photograph (Fujifilm instax US)",
+      "images": [
+        {
+          "src": "assets/images/camera-instant-mini-12.webp",
+          "alt": "Instax Mini 12 — Lilac Purple product photograph (Fujifilm instax US)",
+          "source": "(see evidence/instant-cameras/images.json)"
+        }
+      ],
+      "imageNote": "Fujifilm instax US product photograph of the exact model (Lilac Purple) from the live product page. Sold in five colors.",
+      "facts": {
+        "Film cost": "$0.77/shot (Walmart 60-pack $46.18, Dec 2026).",
+        "First year": "≈$166 (estimate).",
+        "Startup": "≈$132 with the Walmart 60-shot film pack → 60 shots in the box.",
+        "Why it wins": "Automatic exposure + flash, close-up mode with parallax correction, selfie mirror, runs on AA batteries, near-zero wasted shots.",
+        "Print": "62×46 mm image · ~90 sec development."
+      },
+      "attribution": "Manufacturer specifications and retailer/third-party price quotes; no hands-on camera testing.",
+      "sources": [
+        "page-mini-12",
+        "film-guide"
+      ]
+    },
+    {
+      "id": "polaroid-go-gen3",
+      "name": "Polaroid Go Gen 3",
+      "category": "Polaroid",
+      "store": "Polaroid US",
+      "url": "https://www.polaroid.com/en_us/products/go-polaroid-camera",
+      "unitPriceUSD": 89.99,
+      "priceLabel": "$89.99",
+      "film": "Polaroid Go · $1.25/shot (Amazon 48-pack $59.99)",
+      "print": "~50×45 mm image — smallest · 10–15 min",
+      "shooting": "Point and shoot · selfie mirror · pocket size",
+      "verdict": "Tiny business-card prints, closed mini format",
+      "summary": "",
+      "deal": "No verified discount",
+      "image": "assets/images/camera-instant-go-gen3.webp",
+      "imageAlt": "Polaroid Go Gen 3 — Purple product photograph (Polaroid US)",
+      "images": [
+        {
+          "src": "assets/images/camera-instant-go-gen3.webp",
+          "alt": "Polaroid Go Gen 3 — Purple product photograph (Polaroid US)",
+          "source": "(see evidence/instant-cameras/images.json)"
+        }
+      ],
+      "imageNote": "Polaroid US product photograph of the exact model (Purple) from the live product page. Sold in five colors.",
+      "facts": {
+        "Film cost": "$1.25/shot (Amazon 48-pack $59.99, Dec 2026).",
+        "First year": "≈$215 (estimate).",
+        "Watch out": "Tiny ~business-card prints in Polaroid’s closed mini format; film fits only Go cameras.",
+        "Print": "~50×45 mm image · 10–15 min development."
+      },
+      "attribution": "Manufacturer specifications and retailer/third-party price quotes; no hands-on camera testing.",
+      "sources": [
+        "page-go-gen3",
+        "film-guide"
+      ]
+    },
+    {
+      "id": "polaroid-now-gen3",
+      "name": "Polaroid Now Gen 3",
+      "category": "Polaroid",
+      "store": "Polaroid US",
+      "url": "https://www.polaroid.com/en_us/products/polaroid-now",
+      "unitPriceUSD": 99.99,
+      "priceLabel": "$99.99 deal · $129.99 list",
+      "film": "Polaroid i-Type · $2.04/shot ($2.37 with 600 film)",
+      "print": "79×77 mm image · 10–15 min",
+      "shooting": "Autofocus · auto exposure · biggest prints here",
+      "verdict": "Flag: fails the cheap-film priority",
+      "summary": "",
+      "deal": "No verified discount",
+      "image": "assets/images/camera-instant-now-gen3.webp",
+      "imageAlt": "Polaroid Now Gen 3 — Teal product photograph (Polaroid US)",
+      "images": [
+        {
+          "src": "assets/images/camera-instant-now-gen3.webp",
+          "alt": "Polaroid Now Gen 3 — Teal product photograph (Polaroid US)",
+          "source": "(see evidence/instant-cameras/images.json)"
+        }
+      ],
+      "imageNote": "Polaroid US product photograph of the exact model (Teal) from the live product page. Sold in eight colors.",
+      "facts": {
+        "Film cost": "$2.04/shot i-Type (Amazon 40-pack $81.77, Dec 2026); $2.37/shot with 600 film (Amazon 40-pack $84.82). 100 shots ≈ $204.",
+        "First year": "≈$304 (estimate).",
+        "Flag": "Fails the cheap-film priority: every shot costs about 2.6× Instax Mini film.",
+        "Print": "79×77 mm image · 10–15 min development."
+      },
+      "attribution": "Manufacturer specifications and retailer/third-party price quotes; no hands-on camera testing.",
+      "sources": [
+        "page-now-gen3",
+        "film-guide"
+      ]
+    },
+    {
+      "id": "instax-square-sq40",
+      "name": "Instax Square SQ40",
+      "category": "Instax",
+      "store": "Retail (street price)",
+      "url": "https://www.instaxus.com/cameras/instax-square-sq40/",
+      "unitPriceUSD": null,
+      "priceLabel": "~$150 street · estimate",
+      "film": "Instax Square · $1.22/shot (Amazon 40-pack $48.95)",
+      "print": "62×62 mm image · develops ~90 sec",
+      "shooting": "Auto exposure · classic square print",
+      "verdict": "Closest to the classic Polaroid look on Instax film",
+      "summary": "",
+      "deal": "No verified discount",
+      "image": "assets/images/camera-instant-square-sq40.webp",
+      "imageAlt": "Instax Square SQ40 — Black product photograph (Fujifilm instax US)",
+      "images": [
+        {
+          "src": "assets/images/camera-instant-square-sq40.webp",
+          "alt": "Instax Square SQ40 — Black product photograph (Fujifilm instax US)",
+          "source": "(see evidence/instant-cameras/images.json)"
+        }
+      ],
+      "imageNote": "Fujifilm instax US product photograph of the exact model (Black) from the live product page.",
+      "facts": {
+        "Film cost": "$1.22/shot (Amazon 40-pack $48.95, Dec 2026).",
+        "First year": "≈$240–270 (estimate).",
+        "Price basis": "~$150 street price is an ESTIMATE; sorted with unknown prices. Instax Square 2 was announced Oct 2026 at $119.95 list.",
+        "Print": "62×62 mm square image · ~90 sec development."
+      },
+      "attribution": "Manufacturer specifications and retailer/third-party price quotes; no hands-on camera testing.",
+      "sources": [
+        "page-sq40",
+        "film-guide"
+      ]
+    },
+    {
+      "id": "instax-mini-evo",
+      "name": "Instax Mini Evo",
+      "category": "Instax",
+      "store": "Fujifilm (list)",
+      "url": "https://www.instaxus.com/cameras/instax-mini-evo/",
+      "unitPriceUSD": 199.0,
+      "priceLabel": "$199 list",
+      "film": "Instax Mini · $0.77/shot (Walmart 60-pack $46.18; ~$0.81 Amazon 120-pack)",
+      "print": "62×46 mm image · develops ~90 sec",
+      "shooting": "Digital hybrid: shoot digitally, print only keepers",
+      "verdict": "Effectively zero wasted sheets — pay per printed shot",
+      "summary": "",
+      "deal": "No verified discount",
+      "image": "assets/images/camera-instant-mini-evo.webp",
+      "imageAlt": "Instax Mini Evo — Black hybrid camera product photograph (Fujifilm instax US)",
+      "images": [
+        {
+          "src": "assets/images/camera-instant-mini-evo.webp",
+          "alt": "Instax Mini Evo — Black hybrid camera product photograph (Fujifilm instax US)",
+          "source": "(see evidence/instant-cameras/images.json)"
+        }
+      ],
+      "imageNote": "Fujifilm instax US product photograph of the exact model (Black) from the live product page.",
+      "facts": {
+        "Film cost": "$0.77/shot on the same Instax Mini film (Walmart 60-pack $46.18, Dec 2026) — charged only for shots you choose to print.",
+        "First year": "≈$279 (estimate).",
+        "How it saves film": "Digital preview on the rear screen; only keepers consume a $0.77 sheet, so wasted sheets drop to effectively zero.",
+        "Print": "62×46 mm image · ~90 sec development."
+      },
+      "attribution": "Manufacturer specifications and retailer/third-party price quotes; no hands-on camera testing.",
+      "sources": [
+        "page-mini-evo",
+        "film-guide"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "film-guide",
+      "title": "The Printer Review: instant film cost per photo",
+      "url": "https://theprinterreview.com/guides/instant-film-cost-per-photo",
+      "type": "Third-party price research",
+      "note": "Cheapest legitimate retail packs found Dec 4, 2026: Instax Mini $0.77 (Walmart 60-pack $46.18), ~$0.81 (Amazon 120-pack), ~$0.91 twin, $1.30 list; Square $1.22 (Amazon 40-pack $48.95); Go $1.25 (Amazon 48-pack $59.99); Wide $1.50 (Amazon 60-pack $89.95); i-Type $2.04 (Amazon 40-pack $81.77); 600 $2.12 (Amazon 40-pack $84.82); SX-70 $2.75 ($21.99/8). Per-photo figures are pack price ÷ shots, not checked-out orders."
+    },
+    {
+      "id": "cameradojo",
+      "title": "Camera Dojo: instant camera guide",
+      "url": "https://cameradojo.com/instant/",
+      "type": "Third-party price research",
+      "note": "Formats, print sizes and cost per photo checked Oct 28, 2026. Camera Dojo has not tested these cameras."
+    },
+    {
+      "id": "shakeandprint",
+      "title": "Shake & Print: instax film cost per shot",
+      "url": "https://shakeandprint.com/film-and-costs/instax-film-cost-per-shot",
+      "type": "Third-party price research",
+      "note": "Instax cost per shot checked Oct 13, 2026; notes film expiry and that buy-links carry their read date."
+    },
+    {
+      "id": "instantphotopro",
+      "title": "Instant Photo Pro: cheap instant film",
+      "url": "https://instantphotopro.com/cheap-instant-film/",
+      "type": "Third-party price research",
+      "note": "Cost per shot by format, updated Nov 12, 2026. 100 shots: Instax Mini ≈ $80–95 vs i-Type ≈ $204–240 depending on pack."
+    },
+    {
+      "id": "page-mini-11",
+      "title": "Fujifilm instax US: instax mini 11 product page",
+      "url": "https://www.instaxus.com/cameras/instax-mini-11/",
+      "type": "First-party source",
+      "note": "First-party model page (discontinued model; live page now redirects). Photograph retrieved from the archived 2023-01-16 copy via the Wayback Machine."
+    },
+    {
+      "id": "page-mini-7plus",
+      "title": "Fujifilm instax US: instax mini 7+ product page",
+      "url": "https://www.instaxus.com/cameras/instax-mini-7plus/",
+      "type": "First-party source",
+      "note": "First-party model page (now redirects to the renamed Mini SE). Photograph retrieved from the archived copy via the Wayback Machine."
+    },
+    {
+      "id": "page-mini-12",
+      "title": "Fujifilm instax US: instax mini 12 product page",
+      "url": "https://www.instaxus.com/cameras/instax-mini-12/",
+      "type": "First-party source",
+      "note": "First-party model page: auto exposure and flash, close-up mode, selfie mirror, two AA batteries, 62×46 mm image, ~90 s development."
+    },
+    {
+      "id": "page-mini-evo",
+      "title": "Fujifilm instax US: instax mini Evo product page",
+      "url": "https://www.instaxus.com/cameras/instax-mini-evo/",
+      "type": "First-party source",
+      "note": "First-party model page for the digital/instax hybrid."
+    },
+    {
+      "id": "page-sq40",
+      "title": "Fujifilm instax US: instax SQUARE SQ40 product page",
+      "url": "https://www.instaxus.com/cameras/instax-square-sq40/",
+      "type": "First-party source",
+      "note": "First-party model page: 62×62 mm square image on Instax Square film."
+    },
+    {
+      "id": "page-go-gen3",
+      "title": "Polaroid US: Polaroid Go Gen 3 product page",
+      "url": "https://www.polaroid.com/en_us/products/go-polaroid-camera",
+      "type": "First-party source",
+      "note": "First-party model page: world’s smallest instant analog camera; Polaroid Go film only."
+    },
+    {
+      "id": "page-now-gen3",
+      "title": "Polaroid US: Polaroid Now Gen 3 product page",
+      "url": "https://www.polaroid.com/en_us/products/polaroid-now",
+      "type": "First-party source",
+      "note": "First-party model page: shoots i-Type and 600 film; two-lens autofocus."
+    },
+    {
+      "id": "walmart-mini7",
+      "title": "Walmart: Instax Mini 7+ blister bundle with 10-shot film",
+      "url": "https://www.walmart.com/ip/Fujifilm-INSTAX-Mini-7-Exclusive-Blister-Bundle-with-Bonus-Pack-of-Film-10-pack-Mini-Film-Light-Blue/823026465",
+      "type": "Retailer listing",
+      "note": "$49.98 Light Blue bundle (model 600021778). Was out of stock online Nov 23, 2026; ~$69 regular; renewed unit $68.99 on Amazon."
+    },
+    {
+      "id": "walmart-mini11",
+      "title": "Walmart: Fujifilm Instax Mini 11 (Sky Blue, new)",
+      "url": "https://www.walmart.com/ip/Fujifilm-instax-mini-11-instant-Film-Camera/507364367",
+      "type": "Retailer listing",
+      "note": "Exact-model listing used as the card’s reference link: the card prices the USED market, this link shows the same model sold new."
+    },
+    {
+      "id": "reddit-instax",
+      "title": "r/Instax used-price reports",
+      "url": "https://www.reddit.com/r/Instax/",
+      "type": "Community reports",
+      "note": "Community thrift/marketplace reports of untested Mini 11 units around $10–15 (Oct 2026). Anecdotal; verify any used unit before buying."
+    },
+    {
+      "id": "polapi",
+      "title": "PolaPi-Zero (GitHub, MIT)",
+      "url": "https://github.com/pierre-muth/polapi-zero",
+      "type": "Open-hardware reference",
+      "note": "Thermal receipt paper, not instant film."
+    },
+    {
+      "id": "ezcam",
+      "title": "EZCam (GitHub, MIT)",
+      "url": "https://github.com/eddyzow/ezcam",
+      "type": "Open-hardware reference",
+      "note": "~$108 DIY 3D-printed Instax Mini build; soldering required."
+    },
+    {
+      "id": "opensx70",
+      "title": "openSX70 (GitHub, CC BY-NC)",
+      "url": "https://github.com/openSX70/openSX70-PCB",
+      "type": "Open-hardware reference",
+      "note": "PCB transplant into a vintage SX-70 body."
+    },
+    {
+      "id": "mrf2",
+      "title": "IDENTIDEM MRF2 (GitHub, GPL-3.0)",
+      "url": "https://github.com/acornelissen/IDENTIDEM.design-MRF2",
+      "type": "Open-hardware reference",
+      "note": "Buyable at ~£700 but NOT instant film."
+    },
+    {
+      "id": "wall-x",
+      "title": "Manufact SF demo night — “polaroid wall of fame” (X post mirror)",
+      "url": "https://xitter.cf/khandrewone",
+      "type": "Community example",
+      "note": "X post Dec 7, 2026: polaroid wall as an RSVP hook."
+    },
+    {
+      "id": "wall-denog",
+      "title": "DENOG18 Essen — exhibitor polaroid wall",
+      "url": "https://www.linkedin.com/posts/denog_activity-7528132015053922304-0d6Q",
+      "type": "Community example",
+      "note": "LinkedIn, Nov 16, 2026."
+    },
+    {
+      "id": "wall-ipa",
+      "title": "IPA Chicago 1982–2000 — 2,620-photo kitchen wall",
+      "url": "https://mediaburn.org/polaroid-wall-look-back-ipa-editing-house/",
+      "type": "Community example",
+      "note": "Digitized editing-house polaroid wall."
+    }
+  ],
+  "designNotes": [
+    {
+      "title": "No ready-to-buy open-source instant camera",
+      "intro": "Verified September 2026 and re-checked December 8, 2026. Published designs exist, but none is a buyable instant-film camera:",
+      "links": [
+        [
+          "PolaPi-Zero — thermal receipt paper, not film",
+          "https://github.com/pierre-muth/polapi-zero"
+        ],
+        [
+          "EZCam — ~$108 DIY 3D-printed Instax Mini build, soldering required",
+          "https://github.com/eddyzow/ezcam"
+        ],
+        [
+          "openSX70 — PCB transplant into a vintage SX-70",
+          "https://github.com/openSX70/openSX70-PCB"
+        ],
+        [
+          "IDENTIDEM MRF2 — buyable at ~£700 but NOT instant film",
+          "https://github.com/acornelissen/IDENTIDEM.design-MRF2"
+        ]
+      ]
+    },
+    {
+      "title": "Polaroid walls at meetups",
+      "intro": "Community precedent for pinning instant photos on a wall at events (no camera models identified in any of them):",
+      "links": [
+        [
+          "Manufact SF demo night — “polaroid wall of fame” RSVP hook (X post mirror, Dec 7, 2026)",
+          "https://xitter.cf/khandrewone"
+        ],
+        [
+          "DENOG18 Essen — exhibitor polaroid wall (LinkedIn, Nov 16, 2026)",
+          "https://www.linkedin.com/posts/denog_activity-7528132015053922304-0d6Q"
+        ],
+        [
+          "IPA Chicago 1982–2000 — 2,620-photo kitchen wall, digitized",
+          "https://mediaburn.org/polaroid-wall-look-back-ipa-editing-house/"
+        ]
+      ]
+    }
+  ],
+  "evidenceNote": "Prices from the Dec 8, 2026 brief, backed by four third-party film-cost guides (Dec 2026 back to Oct 2026) and first-party manufacturer pages. Per-photo figures are pack price ÷ shots. First-year figures are estimates. Used-camera and street prices are labeled ranges, never exact listings.",
+  "caveat": "No open-source instant camera is buyable today. Polaroid Now Gen 3 fails the cheap-film priority and is listed for comparison only."
+}
