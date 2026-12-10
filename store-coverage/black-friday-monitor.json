@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-10T10:36:27Z",
+  "checked_at": "2026-12-10T22:36:26Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-10T10:36:07.757927+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-10T22:36:06.716138+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -77,7 +77,7 @@
       "name": "PRM",
       "source": "https://prm.com/us/s/black-friday",
       "status": "blocked",
-      "note": "Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-10T10:36+00:00: Page HTTP 403."
     },
     {
       "name": "Rains",
@@ -130,8 +130,8 @@
     {
       "name": "Études",
       "source": "https://www.etudes-studio.com/",
-      "status": "ambiguous",
-      "note": "Campaign or discount wording found; no verified general terms."
+      "status": "no_verified_offer",
+      "note": "No general promotion verified on the checked public page."
     }
   ]
 }
