@@ -1,17 +1,17 @@
 {
-  "checked_at": "2026-12-11T04:36:26Z",
+  "checked_at": "2026-12-11T22:36:26Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-11T04:36:05.258423+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-11T22:36:07.143965+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
       "source": "https://www.abercrombie.com/shop/us/black-friday",
       "status": "stale_evidence",
-      "note": "Access challenge. Last public offer observation: 2026-11-29. Current terms unverified. Prior advertisement: Observed 2026-11-29T22:36:06.747695+00:00 · US/Canada, November 23, 2026 to November 30, 2026, in stores and online: 25–50% off A&F merchandise, excluding third-party brands, clearance and gift cards. Online prices already reflect the discount."
+      "note": "Not rechecked during retry delay. Last check 2026-12-11T04:36+00:00: Access challenge. Last public offer observation: 2026-11-29. Current terms unverified. Prior advertisement: Observed 2026-11-29T22:36:06.747695+00:00 · US/Canada, November 23, 2026 to November 30, 2026, in stores and online: 25–50% off A&F merchandise, excluding third-party brands, clearance and gift cards. Online prices already reflect the discount."
     },
     {
       "name": "Arc’teryx",
@@ -23,7 +23,7 @@
       "name": "ARKET",
       "source": "https://www.arket.com/en/",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-09T16:36+00:00: Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-11T16:36+00:00: Page HTTP 403."
     },
     {
       "name": "ASKET",
@@ -47,7 +47,7 @@
       "name": "COS",
       "source": "https://www.cos.com/en-us/black-friday",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-09T10:36+00:00: Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-11T10:36+00:00: Page HTTP 403."
     },
     {
       "name": "Hawes & Curtis",
@@ -59,7 +59,7 @@
       "name": "Helmut Lang",
       "source": "https://www.helmutlang.com/sale/",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-09T10:36+00:00: Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-11T10:36+00:00: Page HTTP 403."
     },
     {
       "name": "Industry of All Nations",
@@ -71,7 +71,7 @@
       "name": "Massimo Dutti",
       "source": "https://www.massimodutti.com/us/",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-09T10:36+00:00: Page HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-11T10:36+00:00: Page HTTP 403."
     },
     {
       "name": "PRM",
@@ -89,7 +89,7 @@
       "name": "Saks Fifth Avenue",
       "source": "https://www.saksfifthavenue.com/c/content/black-friday",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-09T10:36+00:00: Robots HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-11T10:36+00:00: Robots HTTP 403."
     },
     {
       "name": "Sandro",
@@ -107,7 +107,7 @@
       "name": "SSENSE",
       "source": "https://www.ssense.com/en-us/men/sale",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-09T10:36+00:00: Robots HTTP 403."
+      "note": "Not rechecked during retry delay. Last check 2026-12-11T10:36+00:00: Robots HTTP 403."
     },
     {
       "name": "The Frankie Shop",
