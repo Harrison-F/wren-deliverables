@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T23:43:04Z",
+  "generated_at": "2026-12-11T23:44:06Z",
   "refresh_interval_hours": 24,
   "order_count": 14,
   "items": [
@@ -105,8 +105,7 @@
       "ordered_at": "2026-11-26",
       "date_basis": "Confirmation email date",
       "category": "Clothing",
-      "listing_status": "available",
-      "listing_url": "https://scrt.onl/products/super-heavy-waffle-sweat-black",
+      "listing_status": "unverified",
       "image_url": "assets/purchased/40f811646e5337b6111b.webp"
     },
     {
@@ -197,7 +196,7 @@
       "ordered_at": "2026-10-21",
       "date_basis": "Confirmation email date",
       "category": "Clothing",
-      "listing_status": "unavailable",
+      "listing_status": "unverified",
       "image_url": "assets/purchased/0f6f05627cb58fa48806.webp"
     },
     {
@@ -288,8 +287,7 @@
       "ordered_at": "2026-03-24",
       "date_basis": "Confirmation email date",
       "category": "Clothing",
-      "listing_status": "available",
-      "listing_url": "https://cottonique.com/products/mens-drawstring-lounge-pants-colored?variant=48029516300530",
+      "listing_status": "unverified",
       "image_url": "assets/purchased/b81c54d3a57286a7ad6f.webp"
     },
     {
