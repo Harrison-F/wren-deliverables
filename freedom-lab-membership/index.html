@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+
+<title>Freedom Lab · Membership design review</title>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<style>:root{--primary:#006608;--secondary:#32D011;--bg-dark:#0a0b0a;--bg-card:#131413;--bg-elevated:#191a19;--bg-input:#1d1e1d;--border:#292b29;--border-light:#323432;--text-primary:#eff0ee;--text-secondary:#9da89a;--text-muted:#636b60;--footer-social-icon-color:#bbbcba;--required:#e05555;--radius:8px;--radius-lg:12px;--shadow:0 4px 20px rgba(0, 0, 0, 0.3);--fl-phi:1.618;--fl-half:1.272;--fl-quarter:1.128;--fl-eighth:1.062;--space-3xs:calc(1rem / var(--fl-phi) / var(--fl-phi) / var(--fl-phi));--space-2xs:calc(1rem / var(--fl-phi) / var(--fl-phi));--space-xs:calc(1rem / var(--fl-phi));--space-sm:calc(1rem / var(--fl-half));--space-md:1rem;--space-lg:calc(1rem * var(--fl-phi));--space-xl:calc(1rem * var(--fl-phi) * var(--fl-phi));--space-2xl:calc(1rem * var(--fl-phi) * var(--fl-phi) * var(--fl-phi));--space-3xl:calc(1rem * var(--fl-phi) * var(--fl-phi) * var(--fl-phi) * var(--fl-phi));--text-caption:calc(1rem / var(--fl-half));--text-label:calc(1rem / var(--fl-quarter));--text-body:1rem;--text-heading:calc(1rem * var(--fl-quarter));--text-title3:calc(1rem * var(--fl-half));--text-title2:calc(1rem * var(--fl-phi));--text-title1:calc(1rem * var(--fl-phi) * var(--fl-half));--text-display2:calc(1rem * var(--fl-phi) * var(--fl-phi));--text-display1:calc(1rem * var(--fl-phi) * var(--fl-phi) * var(--fl-phi));--lh-tight:var(--fl-quarter);--lh-heading:var(--fl-half);--lh-body:var(--fl-phi);--ls-tight:-0.022em;--shadow-subtle:0 0 1px 0 rgba(0,0,0,0.4);--shadow-card:0 4px 6px rgba(0,0,0,0.08),0 2px 4px rgba(0,0,0,0.11),0 0 1px rgba(0,0,0,0.4);--shadow-elevated:0 11px 15px -3px rgba(0,0,0,0.11),0 2px 6px rgba(0,0,0,0.07),0 0 1px rgba(0,0,0,0.4);--shadow-float:0 20px 25px rgba(0,0,0,0.09),0 5px 11px rgba(0,0,0,0.12),0 0 1px rgba(0,0,0,0.4);--shadow-dramatic:0 25px 50px rgba(0,0,0,0.23),0 9px 18px rgba(0,0,0,0.1),0 0 1px rgba(0,0,0,0.4)}*{margin:0;padding:0;box-sizing:border-box}html{overflow-x:hidden}body{font-family:'Space Grotesk',-apple-system,BlinkMacSystemFont,sans-serif;background:var(--bg-dark);color:var(--text-primary);line-height:var(--lh-body);font-size:var(--text-body);min-height:100vh;overflow-x:hidden;position:relative}a{color:var(--secondary);text-decoration:none;transition:color .2s}a:hover{color:#4ae025}.site-nav-header{display:flex;align-items:center;justify-content:flex-start;gap:2rem;padding:1rem 2rem;background:linear-gradient(180deg,#1c1b19 0,#201f1d 100%)!important;backdrop-filter:none;-webkit-backdrop-filter:none;border-bottom:1px solid var(--border);position:sticky;z-index:100;top:0;z-index:100}.nav-menu{margin-left:auto}.logo{display:flex;align-items:center}.logo img{height:50px;width:50px;border-radius:50%;object-fit:cover}.logo img.logo-wide{width:auto;height:45px;border-radius:0}.nav-menu{display:flex;align-items:center;gap:2rem}.nav-link{color:var(--text-secondary);font-weight:500;padding:.5rem 0;position:relative}.nav-link.active,.nav-link:hover{color:var(--text-primary)}.nav-btn{background:var(--secondary);color:var(--bg-dark);padding:.6rem 1.5rem;border-radius:var(--radius);font-weight:600;border:none;cursor:pointer;transition:all .2s ease;transform:translateY(0)}.nav-btn:hover{background:#4ae025;color:var(--bg-dark);transform:translateY(-2px)}.nav-btn-outline{background:0 0;color:var(--secondary);border:1px solid var(--secondary)}.nav-btn-outline:hover{background:var(--secondary);color:var(--bg-dark)}.nav-link-onion{color:#7d4698;border:1px solid #7d4698;padding:.3rem .6rem;border-radius:var(--radius)}.nav-link-onion:hover{color:#9b59b6;border-color:#9b59b6}.auth-section{display:flex;align-items:center;gap:1rem}.user-badge{background:var(--primary);color:var(--text-primary);padding:.3rem .8rem;border-radius:20px;font-size:.85rem;font-weight:500}.page-hero{background:linear-gradient(180deg,rgba(13,17,23,.92) 0,rgba(8,11,15,.92) 100%);padding:var(--space-3xl) var(--space-xl);text-align:center;border-bottom:1px solid var(--border);display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:200px}.page-hero h1{font-family:'Press Start 2P',monospace;font-size:var(--text-display2);font-weight:400;color:var(--text-primary);margin:0;line-height:var(--lh-body);letter-spacing:var(--ls-tight)}.page-hero p{font-size:var(--text-heading);color:var(--text-secondary);max-width:600px;margin:0 auto;line-height:var(--lh-body)}.coming-soon{color:#32d011;font-size:.85em;font-family:'Space Grotesk',sans-serif;font-weight:600;vertical-align:middle;margin-left:.5rem}.page-title{text-align:center;padding:2rem;border-bottom:1px solid var(--border)}.page-title h1{font-size:2.5rem;font-weight:600;color:var(--text-primary)}.main-layout{display:grid;grid-template-columns:200px 1fr 220px;gap:0;min-height:calc(100vh - 150px)}.sidebar-left{padding:2rem 1.5rem;border-right:1px solid var(--border)}.section-nav{display:flex;flex-direction:column;gap:.5rem}.section-link{color:var(--text-secondary);padding:.75rem 1rem;border-radius:var(--radius);font-weight:500;transition:all .2s}.section-link:hover{background:var(--bg-elevated);color:var(--text-primary)}.section-link.active{background:rgba(50,208,17,.15);color:#32d011;border:1px solid #32d011}.content{padding:2rem}.content-box{background:0 0;border:none;border-radius:0;padding:0;min-height:auto}.content-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:2rem}.content-header h2{font-size:var(--text-title2);font-weight:600;letter-spacing:var(--ls-tight);line-height:var(--lh-heading);margin-bottom:var(--space-xs)}.content-header p{color:var(--text-muted);font-size:.9rem;max-width:500px;margin-top:.25rem}.add-btn{background:var(--secondary);color:var(--bg-dark);padding:.6rem 1.2rem;border-radius:var(--radius);font-weight:600;border:none;cursor:pointer;transition:all .2s;white-space:nowrap}.add-btn:hover{background:#4ae025}.materials-grid{display:flex;flex-direction:column;gap:1.5rem}.material-card{background:#0d1117;border:1px solid #30363d;border-radius:8px;overflow:hidden;font-family:'JetBrains Mono',Consolas,monospace;transition:all .2s}.material-card:hover{border-color:#32d011;box-shadow:0 4px 20px rgba(50,208,17,.1)}.material-card-header{background:#161b22;padding:.5rem 1rem;display:flex;align-items:center;border-bottom:1px solid #30363d}.window-controls{display:flex;align-items:center;gap:.6rem;margin-right:.75rem}.window-btn{color:#484f58;font-size:.7rem;font-weight:300;line-height:1}.window-btn-minimize{font-size:.9rem;margin-top:-2px}.window-btn-maximize{font-size:.6rem}.window-btn-close{font-size:.75rem}.terminal-dots{display:flex;gap:.4rem;margin-right:.75rem}.terminal-dot{width:10px;height:10px;border-radius:50%}.terminal-dot.red{background:#ff5f56}.terminal-dot.yellow{background:#ffbd2e}.terminal-dot.green{background:#27ca40}.material-card-category{color:#8b949e;font-size:.75rem;margin-left:.5rem}.material-card-body{padding:1.25rem;display:flex;gap:1.5rem}.material-info{flex:1}.material-info h3{color:#32d011;font-size:1rem;margin-bottom:.75rem;font-weight:500}.material-info h3::before{content:'> ';color:#32d011;opacity:.6}.material-info p{color:#8b949e;font-size:.85rem;line-height:1.6;margin-bottom:1rem;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}.material-actions{display:flex;align-items:center;gap:1rem;margin-top:auto}.read-more{color:#32d011;font-size:.85rem;display:inline-flex;align-items:center;gap:.5rem;transition:all .2s}.read-more .arrow{transition:transform .2s}.read-more:hover{color:#4ae025}.read-more:hover .arrow{transform:translateX(3px)}.delete-btn,.edit-btn{background:0 0;border:1px solid #30363d;color:#8b949e;padding:.4rem .8rem;border-radius:4px;font-size:.75rem;font-family:'JetBrains Mono',monospace;cursor:pointer;transition:all .2s}.edit-btn:hover{border-color:#32d011;color:#32d011}.delete-btn:hover{border-color:#ff5f56;color:#ff5f56}.material-image{width:120px;height:90px;background:#21262d;border:1px dashed #30363d;border-radius:4px;overflow:hidden;display:flex;align-items:center;justify-content:center}.material-image img{width:100%;height:100%;object-fit:cover}.material-image-placeholder{color:#484f58;font-size:.7rem}.sidebar-right{padding:2rem 1.5rem;border-left:1px solid var(--border)}.filter-group{margin-bottom:2rem}.filter-title{font-size:.9rem;font-weight:600;color:var(--text-primary);margin-bottom:1rem}.search-box{position:relative}.search-box input{width:100%;padding:.7rem 1rem;padding-right:2.5rem;background:var(--bg-input);border:1px solid var(--border);border-radius:var(--radius);color:var(--text-primary);font-size:.9rem}.search-box input:focus{outline:0;border-color:var(--secondary)}.search-icon{position:absolute;right:.75rem;top:50%;transform:translateY(-50%);width:18px;height:18px;color:#32d011}.dropdown{position:relative}.dropdown-btn{width:100%;display:flex;justify-content:flex-start;align-items:center;gap:.5rem;padding:0;background:0 0;border:none;color:var(--text-primary);font-size:.9rem;font-style:normal;cursor:pointer;transition:all .2s}.dropdown-btn:hover{opacity:.8}.dropdown-arrow{width:12px;height:12px;transition:transform .2s;opacity:.7}.dropdown.open .dropdown-arrow{transform:rotate(180deg)}.dropdown-triangle{font-size:.6rem;color:#32d011;transition:transform .2s}.dropdown.open .dropdown-triangle{transform:rotate(180deg)}.dropdown-menu{position:relative;background:0 0;border:none;margin-top:.5rem;display:none;z-index:10;padding-left:.5rem}.dropdown.open .dropdown-menu{display:block}.dropdown-item{display:block;padding:.3rem 0;color:var(--text-muted);transition:all .2s;font-size:.85rem}.dropdown-item:hover{color:#32d011}.dropdown-item.active{color:#32d011;font-weight:500}.category-list{display:flex;flex-direction:column;gap:.5rem;align-items:flex-start}.category-pill{display:inline-block;padding:.4rem .75rem;background:0 0;border:1px solid var(--border);border-radius:6px;color:var(--text-secondary);font-size:.85rem;cursor:pointer;transition:all .2s;text-align:left}.category-pill:hover{border-color:#32d011;color:#32d011}.category-pill.active{background:#32d011;border-color:#32d011;color:var(--bg-dark);font-weight:500}.manage-btn{margin-top:1rem;width:100%;padding:.5rem;background:0 0;border:1px dashed var(--border);border-radius:var(--radius);color:var(--text-muted);font-size:.85rem;cursor:pointer;transition:all .2s}.manage-btn:hover{border-color:var(--secondary);color:var(--secondary)}.modal{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.8);display:none;align-items:center;justify-content:center;z-index:1000}.modal.open{display:flex}.modal-content{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius-lg);padding:2rem;width:100%;max-width:400px;position:relative;max-height:90vh;overflow-y:auto}.modal-large{max-width:600px}.modal-close{position:absolute;top:1rem;right:1rem;background:0 0;border:none;color:var(--text-muted);font-size:1.5rem;cursor:pointer;line-height:1}.modal-close:hover{color:var(--text-primary)}.modal-content h3{font-size:1.25rem;margin-bottom:1.5rem}.form-group{margin-bottom:1.25rem}.form-group label{display:block;font-size:.9rem;font-weight:500;margin-bottom:.5rem;color:var(--text-secondary)}.form-group input,.form-group select{width:100%;padding:.75rem 1rem;background:var(--bg-input);border:1px solid var(--border);border-radius:var(--radius);color:var(--text-primary);font-size:.95rem}.form-group input:focus,.form-group select:focus{outline:0;border-color:var(--secondary)}.form-group select{cursor:pointer}.login-hint{font-size:.8rem;color:var(--text-muted);margin-bottom:1rem;padding:.75rem;background:var(--bg-elevated);border-radius:var(--radius)}.submit-btn{width:100%;padding:.75rem;background:var(--secondary);color:var(--bg-dark);border:none;border-radius:var(--radius);font-weight:600;font-size:1rem;cursor:pointer;transition:all .2s}.submit-btn:hover{background:#4ae025}.form-actions{display:flex;gap:1rem;margin-top:1.5rem}.form-actions .cancel-btn,.form-actions .submit-btn{flex:1}.cancel-btn{padding:.75rem;background:0 0;color:var(--text-secondary);border:1px solid var(--border);border-radius:var(--radius);font-weight:500;cursor:pointer;transition:all .2s}.cancel-btn:hover{border-color:var(--text-secondary);color:var(--text-primary)}.input-with-btn{display:flex;gap:.5rem}.input-with-btn input{flex:1}.input-with-btn .submit-btn{width:auto;padding:.75rem 1.25rem}.editor-toolbar{display:flex;gap:.25rem;padding:.5rem;background:var(--bg-elevated);border:1px solid var(--border);border-bottom:none;border-radius:var(--radius) var(--radius) 0 0}.editor-toolbar button{padding:.4rem .6rem;background:var(--bg-input);border:1px solid var(--border);border-radius:4px;color:var(--text-secondary);cursor:pointer;transition:all .2s}.editor-toolbar button:hover{background:var(--primary);color:var(--text-primary)}.editor{min-height:150px;padding:1rem;background:var(--bg-input);border:1px solid var(--border);border-radius:0 0 var(--radius) var(--radius);color:var(--text-primary);font-size:.95rem;line-height:1.6}.editor:focus{outline:0;border-color:var(--secondary)}.category-manage-list{display:flex;flex-direction:column;gap:.5rem;margin-top:1rem}.category-manage-item{display:flex;justify-content:space-between;align-items:center;padding:.75rem 1rem;background:var(--bg-elevated);border-radius:var(--radius)}.category-manage-item span{color:var(--text-primary)}.category-manage-item button{background:0 0;border:none;color:#e53935;cursor:pointer;padding:.25rem;font-size:.9rem}.category-manage-item button:hover{color:#ff5252}.empty-state{text-align:center;padding:3rem;color:var(--text-muted)}.empty-state p{margin-bottom:1rem}.hamburger{display:none;flex-direction:column;justify-content:space-between;width:44px;height:44px;min-height:44px;padding:12px 0 12px 16px;margin:-12px 0 -12px auto;border:0;background:transparent;appearance:none;cursor:pointer;z-index:1001}.hamburger:focus{outline:0}.hamburger:focus-visible{outline:2px solid var(--secondary);outline-offset:2px}.hamburger span{display:block;width:100%;height:2px;background:var(--text-primary);border-radius:2px;transition:all .3s ease}.hamburger.active span:first-child{transform:rotate(45deg) translate(6px,6px)}.hamburger.active span:nth-child(2){opacity:0}.hamburger.active span:nth-child(3){transform:rotate(-45deg) translate(6px,-6px)}.mobile-overlay{display:none;position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(0,0,0,.8);z-index:99;opacity:0;transition:opacity .3s ease}.mobile-overlay.active{opacity:1}@media (max-width:1024px){.main-layout{grid-template-columns:180px 1fr 200px}.page-hero{padding:3rem 1.5rem}.page-hero h1{font-size:2.52rem}}@media (max-width:768px){.hamburger{display:flex;margin-left:auto}.mobile-overlay{display:block;pointer-events:none}.mobile-overlay.active{pointer-events:auto}.nav-menu{position:fixed;top:0;right:0;width:280px;height:100vh;background:linear-gradient(180deg,#0d1117 0,#080b0f 100%);flex-direction:column;align-items:flex-start;justify-content:flex-start;padding:5rem 2rem 2rem;gap:0;z-index:100;transition:transform .3s ease;border-left:1px solid var(--border);transform:translateX(100%);visibility:hidden}.nav-menu.active{transform:translateX(0);visibility:visible}.nav-menu .nav-btn,.nav-menu .nav-link{width:100%;padding:1rem 0;min-height:48px;display:flex;align-items:center;font-size:1.1rem;border-bottom:1px solid var(--border)}.nav-menu .nav-btn{margin-top:1rem;justify-content:center;border-bottom:none}.nav-menu .nav-link-onion{border:none;padding:1rem 0}.site-nav-header{padding:1rem 1.5rem}.logo img.logo-wide{height:35px}.page-hero{padding:2.5rem 1.5rem}.page-hero h1{font-size:1.8rem;line-height:1.4}.coming-soon{display:block;margin-left:0;margin-top:.5rem}.main-layout{grid-template-columns:1fr}.sidebar-left,.sidebar-right{border:none;border-bottom:1px solid var(--border);padding:1rem 1.5rem}.section-nav{flex-direction:row;flex-wrap:wrap;gap:.5rem}.section-link{min-height:44px;padding:.75rem 1rem}.btn,.category-pill,.material-card,.nav-btn,.nav-link,.read-more,.section-link,a.btn,button{min-height:44px}.material-card{grid-template-columns:1fr}.material-image{width:100%;height:150px}.content{padding:1rem 1.5rem}.site-footer{padding:1.5rem}.footer-social{gap:1.5rem}.footer-social-link{width:48px;height:48px}}.site-footer{padding:2rem;margin-top:2rem;border-top:1px solid var(--border)}.footer-social{display:flex;justify-content:center;align-items:center;gap:2rem}.footer-social-link{display:flex;align-items:center;justify-content:center;width:40px;height:40px;color:var(--footer-social-icon-color);transition:all .3s ease}.footer-social-link:hover{color:#32d011}.footer-social-svg{width:24px;height:24px}.footer-social-icon{width:24px;height:24px;background-color:currentColor;-webkit-mask:var(--footer-social-icon-mask) center/contain no-repeat;mask:var(--footer-social-icon-mask) center/contain no-repeat;transition:all .3s ease}.footer-social-icon-nostr{--footer-social-icon-mask:url("nostr_logo.png")}.footer-social-icon-onion{--footer-social-icon-mask:url("tor_logo.png")}.footer{margin-top:var(--space-2xl,3rem);padding:var(--space-xl,2rem) var(--space-lg,1.5rem);border-top:1px solid var(--border);background:var(--bg-dark)}.footer-content{max-width:800px;margin:0 auto;display:flex;justify-content:space-between;align-items:flex-start;gap:var(--space-lg,1.5rem)}.footer-col{display:flex;flex-direction:column;gap:var(--space-xs,.5rem)}.footer-col a{color:var(--text-secondary);font-size:.85rem;transition:color .2s}.footer-col a:hover{color:var(--secondary)}.footer-brand{font-family:'Press Start 2P',monospace;font-size:.75rem;color:var(--text-primary)}.footer-tagline{color:var(--text-muted);font-size:.75rem}@media(max-width:768px){.footer-content{flex-direction:column;gap:1rem;text-align:center;align-items:center}}
+.logo img,.links-logo svg,.tech-card img,.past-events-link img,.social-btn img,.footer-social-link img,.footer-social-link picture{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;pointer-events:none}
+:root{--page-hero-bg:linear-gradient(180deg,rgba(13,17,23,.92) 0,rgba(8,11,15,.92) 100%);--page-hero-title-glow:0 0 12px rgba(50,208,17,.45),0 0 32px rgba(50,208,17,.28),0 0 56px rgba(50,208,17,.16);--page-hero-title-size:clamp(1.35rem,1rem + 2.2vw,2.16rem);--page-hero-min-height:clamp(156px,18vw,220px);--page-hero-padding-block:clamp(2.5rem,6vw,4.25rem);--page-hero-padding-inline:clamp(1.25rem,5vw,2.5rem);--page-hero-title-measure:18ch;--page-hero-helper-measure:66ch}.page-hero,.classes-hero,.tutorials-hero{width:100%;box-sizing:border-box;background:var(--page-hero-bg);padding:var(--page-hero-padding-block) var(--page-hero-padding-inline);text-align:center;border-bottom:1px solid var(--border);display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:var(--page-hero-min-height)}.page-hero h1,.classes-hero h1,.tutorials-hero h1{font-family:'Press Start 2P',monospace;font-size:var(--page-hero-title-size);font-weight:400;color:var(--text-primary);max-width:min(100%,var(--page-hero-title-measure));margin:0 auto;line-height:1.45;letter-spacing:-.01em;text-align:center;text-wrap:balance;text-shadow:var(--page-hero-title-glow)}.page-hero p,.classes-hero p,.tutorials-hero p{font-size:clamp(1rem,.94rem + .25vw,1.12rem);line-height:1.55;color:var(--text-secondary);max-width:min(100%,var(--page-hero-helper-measure));margin:clamp(.875rem,1.6vw,1.25rem) auto 0;text-wrap:pretty}.classes-content,.tutorials-content{gap:0}.classes-hero-content,.tutorials-hero-content{width:100%;max-width:none;display:flex;flex-direction:column;align-items:center}.standard-page{min-height:calc(100vh - 150px)}.standard-content-section{padding:3rem 2rem}.standard-content-card{max-width:960px;margin:0 auto;padding:2rem;background:var(--surface);border:1px solid var(--border);border-radius:var(--radius-lg)}.standard-content-card>*:first-child{margin-top:0}.standard-content-card>*:last-child{margin-bottom:0}
+@font-face{font-family:'Press Start 2P';font-style:normal;font-weight:400;font-display:swap;src:url("press-start-2p-latin.woff2") format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'Space Grotesk';font-style:normal;font-weight:300 700;font-display:swap;src:url("space-grotesk-latin.woff2") format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400 500;font-display:swap;src:url("jetbrains-mono-latin.woff2") format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+/* Freedom Lab join-page layout studies */
+:root {
+  --fl-green: #32d011;
+  --fl-green-soft: #9df38b;
+  --fl-ink: #070a08;
+  --fl-surface: #0d120e;
+  --fl-surface-2: #121913;
+  --fl-text: #f5f7f4;
+  --fl-muted: #a9b3aa;
+  --fl-line: rgba(245, 247, 244, 0.16);
+  --fl-radius: 22px;
+  --fl-max: 1420px;
+}
+
+body.join-option-page {
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+  color: var(--fl-text);
+  background: var(--fl-ink);
+  font-family: "Space Grotesk", sans-serif;
+}
+
+.join-option-page *,
+
+.join-option-page *::before,
+.join-option-page *::after { box-sizing: border-box; }
+
+.join-option-page a { color: inherit; }
+.join-option-page main { overflow: clip; }
+
+.option-switcher {
+  width: min(var(--fl-max), calc(100% - 40px));
+  margin: 18px auto 0;
+  display: flex;
+  justify-content: flex-end;
+  gap: 7px;
+}
+
+.option-switcher a {
+  min-width: 44px;
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--fl-line);
+  border-radius: 999px;
+  color: var(--fl-muted);
+  text-decoration: none;
+  font-size: 0.84rem;
+  font-weight: 700;
+}
+
+.option-switcher a:hover,
+.option-switcher a:focus-visible,
+.option-switcher a[aria-current="page"] {
+  outline: none;
+  border-color: var(--fl-green);
+  color: var(--fl-green);
+  background: rgba(50, 208, 17, 0.08);
+}
+
+.hero-title {
+  margin: 0;
+  color: var(--fl-text);
+  font-family: "Press Start 2P", monospace;
+  font-size: clamp(2.2rem, 5.8vw, 5.75rem);
+  line-height: 1.14;
+  letter-spacing: -0.045em;
+  text-wrap: balance;
+}
+
+.hero-title em {
+  color: var(--fl-green);
+  font-style: normal;
+}
+
+.hero-copy {
+  max-width: 650px;
+  margin: 0;
+  color: var(--fl-muted);
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.6;
+}
+
+.photo-caption {
+  color: rgba(245, 247, 244, 0.72);
+  font-size: 0.76rem;
+  line-height: 1.4;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 5px;
+  color: var(--fl-text);
+}
+
+.price strong {
+  font-family: "Press Start 2P", monospace;
+  font-size: clamp(2rem, 3.8vw, 3.4rem);
+  font-weight: 400;
+  letter-spacing: -0.05em;
+}
+
+.price span { color: var(--fl-muted); font-size: 0.9rem; }
+
+.benefit-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.benefit-list li {
+  position: relative;
+  padding-left: 1.35rem;
+  color: #d7ddd7;
+  font-size: 0.94rem;
+  line-height: 1.48;
+}
+
+.benefit-list li + li { margin-top: 0.7rem; }
+.benefit-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.48rem;
+  width: 7px;
+  height: 7px;
+  border: 1px solid var(--fl-green);
+  transform: rotate(45deg);
+}
+
+.benefit-list li.benefit-shared {
+  color: #e3c37a;
+}
+
+.benefit-list li.benefit-shared::before {
+  background: #d9b45b;
+  border-color: #d9b45b;
+}
+
+.benefit-legend {
+  margin-top: 1.1rem;
+}
+
+.tier-name {
+  margin: 0;
+  color: var(--fl-green-soft);
+  font-size: 0.82rem;
+  font-weight: 750;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.tier-cta,
+.primary-cta {
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.85rem 1.1rem;
+  border: 1px solid var(--fl-green);
+  border-radius: 11px;
+  color: #051005;
+  background: var(--fl-green);
+  text-decoration: none;
+  font-weight: 750;
+  transition: transform 160ms ease, background-color 160ms ease, color 160ms ease;
+}
+
+.tier-cta:hover,
+.primary-cta:hover { transform: translateY(-2px); background: #48e328; }
+.tier-cta:focus-visible,
+.primary-cta:focus-visible { outline: 3px solid rgba(50, 208, 17, 0.38); outline-offset: 3px; }
+
+.soft-launch-note {
+  margin: 0;
+  color: var(--fl-muted);
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+/* Option 1: Editorial strip */
+.editorial-shell {
+  width: min(var(--fl-max), calc(100% - 40px));
+  margin: 22px auto 80px;
+}
+
+.editorial-hero {
+  min-height: 660px;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(370px, 0.75fr);
+  border: 1px solid var(--fl-line);
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--fl-surface);
+}
+
+.editorial-photo {
+  position: relative;
+  min-height: 660px;
+  margin: 0;
+}
+
+.editorial-photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.editorial-photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent 42%, rgba(7, 10, 8, 0.24) 100%);
+  pointer-events: none;
+}
+
+.editorial-photo figcaption {
+  position: absolute;
+  left: 18px;
+  bottom: 15px;
+  z-index: 1;
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 999px;
+  background: rgba(7, 10, 8, 0.65);
+  backdrop-filter: blur(8px);
+}
+
+.editorial-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 30px;
+  padding: clamp(2rem, 5vw, 5rem);
+}
+
+.editorial-copy .hero-title { font-size: clamp(2.25rem, 3.6vw, 3.6rem); }
+.editorial-copy .primary-cta { align-self: flex-start; }
+
+.editorial-pricing { margin-top: 22px; }
+.editorial-pricing-header {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 28px 0 18px;
+}
+
+.editorial-pricing-header h2 {
+  margin: 0;
+  color: var(--fl-text);
+  font-size: clamp(1.55rem, 3vw, 2.65rem);
+}
+
+.editorial-pricing-header p { max-width: 500px; text-align: right; }
+
+.editorial-tier-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border: 1px solid var(--fl-line);
+  border-radius: 24px;
+  overflow: hidden;
+}
+
+.editorial-tier {
+  min-height: 430px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  padding: clamp(1.5rem, 3vw, 2.4rem);
+  background: var(--fl-surface);
+}
+
+.editorial-tier + .editorial-tier { border-left: 1px solid var(--fl-line); }
+.editorial-tier:nth-child(2) { background: #101811; }
+.editorial-tier .tier-cta { margin-top: auto; }
+
+/* Option 2: Action center */
+.action-shell {
+  width: min(1240px, calc(100% - 40px));
+  margin: 22px auto 80px;
+}
+
+.action-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(380px, 0.78fr);
+  min-height: 520px;
+  border: 1px solid var(--fl-line);
+  border-radius: 28px;
+  overflow: hidden;
+  background: var(--fl-surface);
+}
+
+.action-photo { position: relative; min-height: 520px; margin: 0; }
+.action-photo img { width: 100%; height: 100%; display: block; object-fit: cover; object-position: 55% center; }
+.action-photo figcaption {
+  position: absolute;
+  left: 18px;
+  bottom: 15px;
+  padding: 7px 10px;
+  border-radius: 999px;
+  color: #fff;
+  background: rgba(7, 10, 8, 0.7);
+}
+
+.action-intro {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 25px;
+  padding: clamp(2rem, 4.8vw, 4.4rem);
+}
+
+.action-intro .hero-title { font-size: clamp(2.1rem, 4.4vw, 4rem); }
+.action-intro .primary-cta { align-self: flex-start; }
+
+.action-pricing {
+  margin-top: 22px;
+  padding: clamp(1.2rem, 3vw, 2rem);
+  border: 1px solid var(--fl-line);
+  border-radius: 24px;
+  background: #0a0e0b;
+}
+
+.action-pricing > h2 {
+  margin: 0 0 8px;
+  color: var(--fl-text);
+  font-size: clamp(1.5rem, 3vw, 2.35rem);
+}
+
+.action-pricing > .soft-launch-note { margin-bottom: 20px; }
+
+.action-tier {
+  display: grid;
+  grid-template-columns: minmax(120px, 0.6fr) minmax(150px, 0.55fr) minmax(0, 1.55fr) minmax(150px, 0.55fr);
+  gap: 24px;
+  align-items: center;
+  min-height: 160px;
+  padding: 24px;
+  border-top: 1px solid var(--fl-line);
+}
+
+.action-tier:first-of-type { border-top: 0; }
+.action-tier .price strong { font-size: clamp(1.8rem, 3vw, 2.7rem); }
+.action-tier .benefit-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 13px;
+}
+.action-tier .benefit-list li + li { margin-top: 0; }
+.action-tier .tier-cta { width: 100%; }
+
+/* Option 3: Image-led overlap */
+.stage-shell { margin: 0 0 80px; }
+.stage-hero {
+  position: relative;
+  min-height: 820px;
+  display: flex;
+  align-items: flex-start;
+  overflow: hidden;
+}
+
+.stage-hero > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  object-position: center 48%;
+}
+
+.stage-hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(4, 7, 5, 0.86) 0%, rgba(4, 7, 5, 0.54) 48%, rgba(4, 7, 5, 0.16) 78%),
+    linear-gradient(180deg, rgba(4, 7, 5, 0.06) 35%, #070a08 100%);
+}
+
+.stage-copy {
+  position: relative;
+  z-index: 1;
+  width: min(var(--fl-max), calc(100% - 40px));
+  margin: 0 auto;
+  padding: 88px 0 0;
+}
+
+.option-stage .hero-title {
+  max-width: 760px;
+  font-size: clamp(2rem, 3.6vw, 3.7rem);
+}
+
+.stage-copy .hero-copy { margin-top: 24px; color: rgba(255, 255, 255, 0.82); }
+.stage-copy .primary-cta { margin-top: 30px; }
+.stage-caption {
+  position: absolute;
+  right: max(20px, calc((100vw - var(--fl-max)) / 2));
+  top: 28px;
+  bottom: auto;
+  z-index: 2;
+}
+
+.stage-pricing {
+  position: relative;
+  z-index: 3;
+  width: min(var(--fl-max), calc(100% - 40px));
+  margin: -360px auto 0;
+}
+
+.stage-tier-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.stage-tier {
+  min-height: 430px;
+  display: flex;
+  flex-direction: column;
+  gap: 21px;
+  padding: clamp(1.45rem, 3vw, 2.3rem);
+  border: 1px solid var(--fl-line);
+  border-radius: 22px;
+  background: rgba(11, 16, 12, 0.94);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 22px 70px rgba(0, 0, 0, 0.35);
+}
+
+.stage-tier:nth-child(2) { transform: translateY(-24px); border-color: rgba(50, 208, 17, 0.62); }
+.stage-tier .tier-cta { margin-top: auto; }
+.stage-note { margin-top: 12px; text-align: center; }
+
+@media (max-width: 1020px) {
+  .editorial-hero,
+  .action-hero { grid-template-columns: 1fr; }
+  .editorial-photo,
+  .action-photo { min-height: 440px; }
+  .editorial-copy,
+  .action-intro { padding: 2.3rem; }
+  .editorial-tier-grid,
+  .stage-tier-grid { grid-template-columns: 1fr; }
+  .editorial-tier { min-height: 0; }
+  .editorial-tier + .editorial-tier { border-left: 0; border-top: 1px solid var(--fl-line); }
+  .stage-tier { min-height: 0; }
+  .stage-tier:nth-child(2) { transform: none; }
+  .stage-pricing { margin-top: -90px; }
+  .action-tier {
+    grid-template-columns: minmax(100px, 0.6fr) minmax(140px, 0.55fr) minmax(0, 1.25fr);
+  }
+  .action-tier .tier-cta { grid-column: 1 / -1; }
+}
+
+@media (max-width: 720px) {
+  .option-switcher,
+  .editorial-shell,
+  .action-shell,
+  .stage-copy,
+  .stage-pricing { width: min(calc(100% - 24px), var(--fl-max)); }
+  .option-switcher { margin-top: 12px; }
+  .editorial-shell,
+  .action-shell { margin-top: 12px; }
+  .editorial-hero,
+  .action-hero { border-radius: 20px; }
+  .editorial-photo,
+  .action-photo { min-height: 330px; }
+  .editorial-copy,
+  .action-intro { padding: 1.6rem; }
+  .hero-title,
+  .editorial-copy .hero-title,
+  .action-intro .hero-title { font-size: clamp(1.85rem, 10vw, 3rem); }
+  .editorial-pricing-header { align-items: start; flex-direction: column; }
+  .editorial-pricing-header p { text-align: left; }
+  .editorial-tier-grid { border-radius: 18px; }
+  .action-pricing { padding: 1rem; }
+  .action-tier {
+    grid-template-columns: 1fr 1fr;
+    gap: 17px;
+    padding: 22px 4px;
+  }
+  .action-tier .benefit-list {
+    grid-column: 1 / -1;
+    grid-template-columns: 1fr;
+  }
+  .action-tier .tier-cta { grid-column: 1 / -1; }
+  .stage-hero { min-height: 540px; }
+  .stage-copy { padding: 56px 0 96px; }
+  .option-stage .hero-title {
+    max-width: 100%;
+    font-size: clamp(1.8rem, 9.2vw, 2.35rem);
+    line-height: 1.16;
+  }
+  .stage-copy .hero-copy {
+    max-width: 100%;
+    margin-top: 18px;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .stage-caption { right: 12px; top: auto; bottom: 68px; }
+  .stage-pricing { margin-top: -58px; }
+  .stage-tier-grid { gap: 12px; }
+  .stage-tier {
+    gap: 16px;
+    padding: 1.35rem;
+    border-radius: 18px;
+  }
+  .stage-tier .benefit-list li { font-size: 0.9rem; }
+  .stage-tier .benefit-list li + li { margin-top: 0.55rem; }
+  .price strong { font-size: 2.25rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .join-option-page *,
+  .join-option-page *::before,
+  .join-option-page *::after { scroll-behavior: auto !important; transition: none !important; }
+}
+
+/* Three workspace tiers (Torch centred and raised by .stage-tier:nth-child(2)),
+   Pixel as a pass row underneath, founding banner above. */
+.stage-tier { position: relative; }
+.tier-sprite { image-rendering: pixelated; filter: drop-shadow(0 0 14px rgba(50, 208, 17, 0.35)); }
+.stage-tier .tier-sprite { position: absolute; top: clamp(1.2rem, 2.6vw, 2rem); right: clamp(1.2rem, 2.6vw, 2rem); width: 44px; height: 54px; }
+.stage-tier .tier-name, .stage-tier .price { padding-right: 60px; }
+
+.pixel-row { position: relative; margin-top: 40px; display: grid; grid-template-columns: auto minmax(130px, auto) minmax(0, 1fr) auto; align-items: center; gap: 28px; padding: 22px 30px; border: 1px dashed rgba(50, 208, 17, 0.55); border-radius: 22px; background: linear-gradient(90deg, rgba(50, 208, 17, 0.10), rgba(11, 16, 12, 0.94) 60%); backdrop-filter: blur(16px); box-shadow: 0 22px 70px rgba(0, 0, 0, 0.35); }
+.pixel-row .tier-sprite { width: 48px; height: 59px; }
+.pixel-row .price strong { font-size: clamp(1.6rem, 2.4vw, 2.2rem); }
+.pixel-row .benefit-list { display: flex; flex-wrap: wrap; gap: 8px 26px; }
+.pixel-row .benefit-list li + li { margin-top: 0; }
+.pixel-row .tier-cta { padding: 0 22px; white-space: nowrap; }
+
+.founding-banner { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 0 0 40px; padding: 18px 24px; border: 1px solid rgba(50, 208, 17, 0.55); border-radius: 18px; background: linear-gradient(90deg, rgba(50, 208, 17, 0.04), rgba(50, 208, 17, 0.16), rgba(50, 208, 17, 0.04)), rgba(11, 16, 12, 0.94); backdrop-filter: blur(16px); text-align: left; }
+.founding-banner .tier-sprite { width: 34px; height: 42px; flex: none; }
+.founding-banner strong { display: block; font: 400 clamp(11px, 1.3vw, 14px)/1.6 'Press Start 2P', monospace; color: var(--fl-green-soft); }
+.founding-banner p { margin: 4px 0 0; color: #d7ddd7; }
+
+@media (max-width: 1020px) {
+  .pixel-row { grid-template-columns: auto minmax(0, 1fr); }
+  .pixel-row .benefit-list, .pixel-row > .tier-cta { grid-column: 1 / -1; }
+}
+
+@media (max-width: 720px) {
+  .pixel-row { gap: 16px; padding: 1.35rem; border-radius: 18px; margin-top: 24px; }
+  .pixel-row .benefit-list { display: block; }
+  .pixel-row .benefit-list li + li { margin-top: 0.55rem; }
+}
+
+/* Five member-relevant amenity grid studies */
+.member-amenities {
+  width: min(var(--fl-max), calc(100% - 40px));
+  margin: 46px auto 0;
+  padding: clamp(30px, 4vw, 54px);
+  color: var(--fl-text);
+  background: #0b0f0c;
+  border-radius: 22px;
+}
+
+.member-amenities h2 {
+  margin: 0 0 30px;
+  color: var(--fl-text);
+  font-size: clamp(1.8rem, 3.3vw, 3rem);
+  line-height: 1.05;
+  letter-spacing: -0.035em;
+  text-align: center;
+}
+
+.amenity-symbols { display: none; }
+.amenity-modules { display: grid; gap: 12px; }
+
+.amenity-module {
+  position: relative;
+  min-width: 0;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 26px 22px;
+  overflow: hidden;
+  color: var(--fl-text);
+  background: transparent;
+  transition: border-color 180ms ease, background-color 180ms ease, transform 180ms ease;
+}
+
+.amenity-icon {
+  width: 44px;
+  height: 44px;
+  display: block;
+  flex: 0 0 auto;
+  color: var(--fl-green);
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.amenity-module h3 {
+  margin: 18px 0 9px;
+  color: var(--fl-text);
+  font-size: 1.05rem;
+  line-height: 1.2;
+}
+
+.amenity-module p {
+  margin: 0;
+  color: var(--fl-muted);
+  font-size: 0.82rem;
+  line-height: 1.52;
+}
+
+.amenity-qualifier {
+  display: inline-block;
+  margin-top: 13px;
+  color: var(--fl-green-soft);
+  font-size: 0.7rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+}
+
+.amenity-source {
+  margin: 22px 0 0;
+  color: #788179;
+  font-size: 0.72rem;
+  line-height: 1.5;
+  text-align: right;
+}
+.amenity-source a { color: #9da89e; }
+
+/* Option A — five equal modules with thin white hairlines */
+.amenity-variant-a .member-amenities {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background:
+    linear-gradient(180deg, rgba(4, 8, 5, 0.68), rgba(4, 8, 5, 0.78)),
+    url("amenities-background.webp") center 54% / cover no-repeat;
+}
+.amenity-variant-a .member-amenities h2 {
+  text-shadow: 0 2px 18px rgba(0,0,0,.8);
+}
+.amenity-variant-a .amenity-modules {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+}
+.amenity-variant-a .amenity-module {
+  align-items: center;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.46);
+  border-radius: 13px;
+  background: rgba(4, 8, 5, 0.56);
+  backdrop-filter: blur(2px);
+}
+.amenity-variant-a .amenity-source,
+.amenity-variant-a .amenity-source a { color: rgba(255,255,255,.72); }
+.amenity-variant-a .amenity-module:hover {
+  transform: translateY(-3px);
+  border-color: rgba(255,255,255,.78);
+  background: rgba(4, 8, 5, 0.66);
+}
+
+/* Full-screen photo treatment with top and bottom fades */
+.amenity-fullscreen .member-amenities {
+  width: 100%;
+  min-height: 100svh;
+  margin: 0;
+  padding: clamp(100px, 12vh, 150px) max(20px, calc((100vw - var(--fl-max)) / 2));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: 0;
+  border-radius: 0;
+  background:
+    linear-gradient(180deg,
+      #070a08 0%,
+      rgba(7, 10, 8, 0.92) 8%,
+      rgba(4, 8, 5, 0.64) 27%,
+      rgba(4, 8, 5, 0.6) 71%,
+      rgba(7, 10, 8, 0.9) 91%,
+      #070a08 100%),
+    url("amenities-background.webp") center 54% / cover no-repeat;
+}
+.amenity-fullscreen .member-amenities h2 {
+  margin-bottom: 12px;
+  text-shadow: 0 3px 24px rgba(0,0,0,.95);
+}
+.amenity-fullscreen .amenity-subtitle {
+  max-width: 680px;
+  margin: 0 auto 34px;
+  color: rgba(255,255,255,.84);
+  font-size: clamp(.95rem, 1.25vw, 1.08rem);
+  line-height: 1.55;
+  text-align: center;
+  text-shadow: 0 2px 16px rgba(0,0,0,.9);
+}
+.amenity-fullscreen .amenity-modules,
+.amenity-fullscreen .amenity-source {
+  width: min(var(--fl-max), calc(100vw - 40px));
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Option B — balanced 3 + 2 grid */
+.amenity-variant-b .member-amenities {
+  border: 1px solid rgba(50, 208, 17, 0.26);
+  background: #0a0e0b;
+}
+.amenity-variant-b .member-amenities h2 { text-align: left; }
+.amenity-variant-b .amenity-modules { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 14px; }
+.amenity-variant-b .amenity-module {
+  grid-column: span 2;
+  justify-content: flex-start;
+  min-height: 238px;
+  border: 1px solid rgba(245,247,244,.14);
+  border-left: 2px solid var(--fl-green);
+  border-radius: 4px 15px 15px 4px;
+  background: #101612;
+}
+.amenity-variant-b .amenity-module:nth-child(4),
+.amenity-variant-b .amenity-module:nth-child(5) { grid-column: span 3; }
+.amenity-variant-b .amenity-icon {
+  width: 48px;
+  height: 48px;
+  padding: 10px;
+  border: 1px solid rgba(50,208,17,.48);
+  border-radius: 999px;
+}
+.amenity-variant-b .amenity-module:hover {
+  transform: translateY(-3px);
+  border-color: rgba(50,208,17,.62);
+  background: #131b15;
+}
+
+/* Option C — emphasized 2 + 3 grid */
+.amenity-variant-c .member-amenities {
+  border: 1px solid rgba(245,247,244,.15);
+  background: #080c09;
+}
+.amenity-variant-c .member-amenities h2 { text-align: left; }
+.amenity-variant-c .amenity-modules { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1px; background: rgba(245,247,244,.2); border: 1px solid rgba(245,247,244,.2); }
+.amenity-variant-c .amenity-module {
+  grid-column: span 2;
+  min-height: 230px;
+  justify-content: flex-start;
+  background: #0d120e;
+}
+.amenity-variant-c .amenity-module:nth-child(-n+2) {
+  grid-column: span 3;
+  min-height: 290px;
+  padding: 34px;
+  background: #101812;
+}
+.amenity-variant-c .amenity-module:nth-child(-n+2) .amenity-icon { width: 54px; height: 54px; }
+.amenity-variant-c .amenity-module:nth-child(-n+2) h3 { font-size: 1.35rem; }
+.amenity-variant-c .amenity-module:hover { z-index: 1; background: #151e16; }
+
+@media (max-width: 1100px) {
+  .amenity-variant-a .amenity-modules { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  .amenity-variant-a .amenity-module { grid-column: span 2; }
+  .amenity-variant-a .amenity-module:nth-child(4),
+  .amenity-variant-a .amenity-module:nth-child(5) { grid-column: span 3; }
+  .amenity-variant-b .amenity-modules,
+  .amenity-variant-c .amenity-modules { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .amenity-variant-b .amenity-module,
+  .amenity-variant-b .amenity-module:nth-child(4),
+  .amenity-variant-b .amenity-module:nth-child(5),
+  .amenity-variant-c .amenity-module,
+  .amenity-variant-c .amenity-module:nth-child(-n+2) { grid-column: auto; }
+  .amenity-variant-b .amenity-module:last-child,
+  .amenity-variant-c .amenity-module:last-child { grid-column: 1 / -1; }
+}
+
+@media (max-width: 700px) {
+  .member-amenities { width: calc(100% - 24px); margin-top: 34px; padding: 26px 14px; border-radius: 18px; }
+  .amenity-variant-a .member-amenities { background-position: 62% center; }
+  .amenity-fullscreen .member-amenities {
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 64px 12px 72px;
+    border-radius: 0;
+    background-position: 0 0, 62% center;
+  }
+  .amenity-fullscreen .member-amenities h2 { text-align: center; }
+  .amenity-fullscreen .amenity-modules,
+  .amenity-fullscreen .amenity-source { width: 100%; }
+  .member-amenities h2 { margin-bottom: 22px; font-size: 2rem; text-align: left; }
+  .amenity-variant-a .amenity-modules,
+  .amenity-variant-b .amenity-modules,
+  .amenity-variant-c .amenity-modules { grid-template-columns: 1fr; gap: 10px; background: transparent; border: 0; }
+  .amenity-variant-a .amenity-module,
+  .amenity-variant-a .amenity-module:nth-child(4),
+  .amenity-variant-a .amenity-module:nth-child(5),
+  .amenity-variant-b .amenity-module,
+  .amenity-variant-b .amenity-module:nth-child(4),
+  .amenity-variant-b .amenity-module:nth-child(5),
+  .amenity-variant-b .amenity-module:last-child,
+  .amenity-variant-c .amenity-module,
+  .amenity-variant-c .amenity-module:nth-child(-n+2),
+  .amenity-variant-c .amenity-module:last-child { grid-column: auto; min-height: 0; }
+  .amenity-module { min-height: 0; padding: 20px 18px; align-items: flex-start; text-align: left; }
+  .amenity-module h3 { margin: 14px 0 7px; }
+  .amenity-variant-c .amenity-module:nth-child(-n+2) { padding: 26px 20px; }
+  .amenity-source { text-align: left; }
+}
+</style><meta content="noindex,nofollow,noarchive" name="robots"/><meta content="no-referrer" name="referrer"/><link href="favicon.ico" rel="icon"/><link href="review.css" rel="stylesheet"/></head>
+<body class="join-option-page option-stage amenity-variant-a amenity-fullscreen" data-v="1"><div class="review"><div class="bar"><div class="modes"><span>Preview</span><button aria-label="Switch page: Apply or Join" aria-pressed="false" id="mode" title="Switch between Apply and Join"><b>Apply</b><b>Join</b></button></div><div aria-label="Design options" role="tablist"><button aria-controls="study" aria-selected="true" class="study-tab" data-n="1" id="tab1" role="tab">1<span> Classic</span></button><button aria-controls="study" aria-selected="false" class="study-tab" data-n="2" id="tab2" role="tab">2<span> Studio</span></button><button aria-controls="study" aria-selected="false" class="study-tab" data-n="3" id="tab3" role="tab">3<span> Index</span></button><button aria-controls="study" aria-selected="false" class="study-tab" data-n="4" id="tab4" role="tab">4<span> Illustrated</span></button><button aria-controls="study" aria-selected="false" class="study-tab" data-n="5" id="tab5" role="tab">5<span> Field guide</span></button></div><div class="jumps"><button id="toPrice">Pricing</button><button id="toFaq">Q&amp;A</button></div></div></div>
+<div aria-hidden="true" class="mobile-overlay" id="mobileOverlay"></div>
+<header class="site-nav-header" data-shared-navigation="">
+<a aria-label="Freedom Lab NYC home" class="logo" href="https://freedomlab.nyc/">
+<picture>
+<source srcset="/static/img/FLNYC 2LINE+LOGO.webp" type="image/webp"/>
+<img alt="Freedom Lab NYC" class="logo-wide" height="494" src="FLNYC-2LINE+LOGO.png" width="869"/>
+</picture>
+</a>
+<nav aria-label="Primary" class="nav-menu" id="navMenu">
+<a class="nav-link" data-nav-key="classes-events" href="https://freedomlab.nyc/classes-events/">Classes &amp; Events</a>
+<a class="nav-link" data-nav-key="resources" href="https://freedomlab.nyc/resources/">Resources</a>
+<a class="nav-link" data-nav-key="contact" href="https://freedomlab.nyc/contact/">Contact</a>
+<a class="nav-link" data-nav-key="donate" href="https://freedomlab.nyc/donate/">Donate</a>
+<a aria-current="page" class="nav-btn active" data-nav-key="apply" href="https://freedomlab.nyc/apply/">Apply</a>
+</nav>
+<button aria-controls="navMenu" aria-expanded="false" aria-label="Open menu" class="hamburger" id="hamburger" type="button">
+<span></span><span></span><span></span>
+</button>
+</header>
+
+
+<main aria-labelledby="tab1" class="stage-shell" id="study" role="tabpanel">
+<section aria-labelledby="page-title" class="stage-hero">
+<img alt="Bright shared lounge at the Flatiron workspace" fetchpriority="high" height="949" src="lounge.webp" width="1424"/>
+<div class="stage-copy">
+<h1 class="hero-title" id="page-title">A home for <em>freedom tech.</em></h1>
+<p class="hero-copy">Work, meet, teach, and build alongside the Freedom Lab community in NYC.</p>
+</div>
+<p class="photo-caption stage-caption">Proposed location · Flatiron</p>
+</section>
+<section aria-label="Membership options" class="stage-pricing" id="membership-options">
+<div class="founding-banner" role="note">
+<svg aria-hidden="true" class="tier-sprite" focusable="false" shape-rendering="crispEdges" viewbox="0 0 9 11"><rect fill="#9df38b" height="1.02" width="1.02" x="3" y="0"></rect><rect fill="#9df38b" height="1.02" width="1.02" x="4" y="0"></rect><rect fill="#9df38b" height="1.02" width="1.02" x="5" y="0"></rect><rect fill="#9df38b" height="1.02" width="1.02" x="2" y="1"></rect><rect fill="#9df38b" height="1.02" width="1.02" x="6" y="1"></rect><rect fill="#9df38b" height="1.02" width="1.02" x="2" y="2"></rect><rect fill="#9df38b" height="1.02" width="1.02" x="6" y="2"></rect><rect fill="#9df38b" height="1.02" width="1.02" x="2" y="3"></rect><rect fill="#9df38b" height="1.02" width="1.02" x="2" y="4"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="1" y="5"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="2" y="5"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="3" y="5"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="4" y="5"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="5" y="5"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="6" y="5"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="7" y="5"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="1" y="6"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="6"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="6"></rect><rect fill="#32d011" height="1.02" width="1.02" x="4" y="6"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="6"></rect><rect fill="#32d011" height="1.02" width="1.02" x="6" y="6"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="7" y="6"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="1" y="7"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="7"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="7"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="4" y="7"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="7"></rect><rect fill="#32d011" height="1.02" width="1.02" x="6" y="7"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="7" y="7"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="1" y="8"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="8"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="8"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="4" y="8"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="8"></rect><rect fill="#32d011" height="1.02" width="1.02" x="6" y="8"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="7" y="8"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="1" y="9"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="9"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="9"></rect><rect fill="#32d011" height="1.02" width="1.02" x="4" y="9"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="9"></rect><rect fill="#32d011" height="1.02" width="1.02" x="6" y="9"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="7" y="9"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="1" y="10"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="2" y="10"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="3" y="10"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="4" y="10"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="5" y="10"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="6" y="10"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="7" y="10"></rect></svg>
+<div><strong>Founding membership is open</strong><p>Apply now and your founding price is grandfathered in. It won’t go up while you stay a member.</p></div>
+</div>
+<div class="stage-tier-grid">
+<article class="stage-tier">
+<svg aria-hidden="true" class="tier-sprite" focusable="false" shape-rendering="crispEdges" viewbox="0 0 9 11"><rect fill="#32d011" height="1.02" width="1.02" x="4" y="1"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="1" y="2"></rect><rect fill="#32d011" height="1.02" width="1.02" x="4" y="2"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="7" y="2"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="2" y="3"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="4" y="3"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="6" y="3"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="3" y="4"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="4" y="4"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="5" y="4"></rect><rect fill="#32d011" height="1.02" width="1.02" x="0" y="5"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="1" y="5"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="2" y="5"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="3" y="5"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="4" y="5"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="5" y="5"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="6" y="5"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="7" y="5"></rect><rect fill="#32d011" height="1.02" width="1.02" x="8" y="5"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="3" y="6"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="4" y="6"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="5" y="6"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="2" y="7"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="4" y="7"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="6" y="7"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="1" y="8"></rect><rect fill="#32d011" height="1.02" width="1.02" x="4" y="8"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="7" y="8"></rect><rect fill="#32d011" height="1.02" width="1.02" x="4" y="9"></rect></svg>
+<p class="tier-name">Spark</p><div class="price"><strong>$100</strong><span>/ month</span></div><div class="compare"><div class="offer v2"><del>$150</del> <b>Save $50/mo</b></div><div class="offer v3"><span>Full rate $150/mo</span><b>33% off</b></div><div class="offer v4"><div><span>Full rate</span><strong>$150</strong></div><div><span>Founding</span><strong>$100</strong></div></div><div class="offer v5"><div aria-hidden="true" class="track"><i style="width:66.6667%"></i></div><div><span>$150 full rate</span><b>$50 less / month</b></div></div></div>
+<ul class="benefit-list"><li>Two coworking days each week</li><li>50% off paid events</li><li class="benefit-shared">Early access to all events</li><li class="benefit-shared">Member-only events and workshops</li><li class="benefit-shared">Member group chat</li><li class="benefit-shared">Guest privileges</li></ul>
+<button aria-label="Apply for Spark" class="tier-cta" type="button">Apply</button>
+</article>
+<article class="stage-tier">
+<svg aria-hidden="true" class="tier-sprite" focusable="false" shape-rendering="crispEdges" viewbox="0 0 9 11"><rect fill="#6fe24a" height="1.02" width="1.02" x="4" y="0"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="3" y="1"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="4" y="1"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="5" y="1"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="2" y="2"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="2"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="4" y="2"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="2"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="6" y="2"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="3"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="3" y="3"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="4" y="3"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="5" y="3"></rect><rect fill="#32d011" height="1.02" width="1.02" x="6" y="3"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="2" y="4"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="4"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="4" y="4"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="4"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="6" y="4"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="3" y="5"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="4" y="5"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="5" y="5"></rect><rect fill="#2b3d2c" height="1.02" width="1.02" x="2" y="6"></rect><rect fill="#2b3d2c" height="1.02" width="1.02" x="3" y="6"></rect><rect fill="#2b3d2c" height="1.02" width="1.02" x="4" y="6"></rect><rect fill="#2b3d2c" height="1.02" width="1.02" x="5" y="6"></rect><rect fill="#2b3d2c" height="1.02" width="1.02" x="6" y="6"></rect><rect fill="#2b3d2c" height="1.02" width="1.02" x="3" y="7"></rect><rect fill="#1b271c" height="1.02" width="1.02" x="4" y="7"></rect><rect fill="#2b3d2c" height="1.02" width="1.02" x="5" y="7"></rect><rect fill="#2b3d2c" height="1.02" width="1.02" x="3" y="8"></rect><rect fill="#1b271c" height="1.02" width="1.02" x="4" y="8"></rect><rect fill="#2b3d2c" height="1.02" width="1.02" x="5" y="8"></rect><rect fill="#2b3d2c" height="1.02" width="1.02" x="3" y="9"></rect><rect fill="#1b271c" height="1.02" width="1.02" x="4" y="9"></rect><rect fill="#2b3d2c" height="1.02" width="1.02" x="5" y="9"></rect><rect fill="#1b271c" height="1.02" width="1.02" x="3" y="10"></rect><rect fill="#1b271c" height="1.02" width="1.02" x="4" y="10"></rect><rect fill="#1b271c" height="1.02" width="1.02" x="5" y="10"></rect></svg>
+<p class="tier-name">Torch</p><div class="price"><strong>$250</strong><span>/ month</span></div><div class="compare"><div class="offer v2"><del>$350</del> <b>Save $100/mo</b></div><div class="offer v3"><span>Full rate $350/mo</span><b>29% off</b></div><div class="offer v4"><div><span>Full rate</span><strong>$350</strong></div><div><span>Founding</span><strong>$250</strong></div></div><div class="offer v5"><div aria-hidden="true" class="track"><i style="width:71.4286%"></i></div><div><span>$350 full rate</span><b>$100 less / month</b></div></div></div>
+<ul class="benefit-list"><li>24/7 access</li><li>50% off paid events</li><li class="benefit-shared">Early access to all events</li><li class="benefit-shared">Member-only events and workshops</li><li class="benefit-shared">Member group chat</li><li class="benefit-shared">Guest privileges</li></ul>
+<button aria-label="Apply for Torch" class="tier-cta" type="button">Apply</button>
+</article>
+<article class="stage-tier">
+<svg aria-hidden="true" class="tier-sprite" focusable="false" shape-rendering="crispEdges" viewbox="0 0 9 11"><rect fill="#0f6b12" height="1.02" width="1.02" x="4" y="0"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="3" y="1"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="4" y="1"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="7" y="1"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="2" y="2"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="3" y="2"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="4" y="2"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="6" y="2"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="7" y="2"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="1" y="3"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="2" y="3"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="3" y="3"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="4" y="3"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="5" y="3"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="6" y="3"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="7" y="3"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="1" y="4"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="2" y="4"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="4"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="4" y="4"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="5" y="4"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="6" y="4"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="7" y="4"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="0" y="5"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="1" y="5"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="5"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="5"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="4" y="5"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="5"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="6" y="5"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="7" y="5"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="8" y="5"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="0" y="6"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="1" y="6"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="6"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="3" y="6"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="4" y="6"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="5" y="6"></rect><rect fill="#32d011" height="1.02" width="1.02" x="6" y="6"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="7" y="6"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="8" y="6"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="0" y="7"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="1" y="7"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="7"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="7"></rect><rect fill="#d9fbd0" height="1.02" width="1.02" x="4" y="7"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="7"></rect><rect fill="#32d011" height="1.02" width="1.02" x="6" y="7"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="7" y="7"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="8" y="7"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="1" y="8"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="2" y="8"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="8"></rect><rect fill="#6fe24a" height="1.02" width="1.02" x="4" y="8"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="8"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="6" y="8"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="7" y="8"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="2" y="9"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="3" y="9"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="4" y="9"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="5" y="9"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="6" y="9"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="3" y="10"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="4" y="10"></rect><rect fill="#0f6b12" height="1.02" width="1.02" x="5" y="10"></rect></svg>
+<p class="tier-name">Fire</p><div class="price"><strong>$400</strong><span>/ month</span></div><div class="compare"><div class="offer v2"><del>$500</del> <b>Save $100/mo</b></div><div class="offer v3"><span>Full rate $500/mo</span><b>20% off</b></div><div class="offer v4"><div><span>Full rate</span><strong>$500</strong></div><div><span>Founding</span><strong>$400</strong></div></div><div class="offer v5"><div aria-hidden="true" class="track"><i style="width:80.0000%"></i></div><div><span>$500 full rate</span><b>$100 less / month</b></div></div></div>
+<ul class="benefit-list"><li>24/7 access</li><li>Free access to all events</li><li>Mail handling</li><li class="benefit-shared">Early access to all events</li><li class="benefit-shared">Member-only events and workshops</li><li class="benefit-shared">Member group chat</li><li class="benefit-shared">Guest privileges</li></ul>
+<button aria-label="Apply for Fire" class="tier-cta" type="button">Apply</button>
+</article>
+</div>
+<aside aria-label="Pixel membership" class="pixel-row">
+<svg aria-hidden="true" class="tier-sprite" focusable="false" shape-rendering="crispEdges" viewbox="0 0 9 11"><rect fill="#32d011" height="1.02" width="1.02" x="2" y="3"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="3"></rect><rect fill="#32d011" height="1.02" width="1.02" x="4" y="3"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="3"></rect><rect fill="#32d011" height="1.02" width="1.02" x="6" y="3"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="4"></rect><rect fill="#9df38b" height="1.02" width="1.02" x="3" y="4"></rect><rect fill="#9df38b" height="1.02" width="1.02" x="4" y="4"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="4"></rect><rect fill="#32d011" height="1.02" width="1.02" x="6" y="4"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="5"></rect><rect fill="#9df38b" height="1.02" width="1.02" x="3" y="5"></rect><rect fill="#32d011" height="1.02" width="1.02" x="4" y="5"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="5"></rect><rect fill="#32d011" height="1.02" width="1.02" x="6" y="5"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="6"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="6"></rect><rect fill="#32d011" height="1.02" width="1.02" x="4" y="6"></rect><rect fill="#32d011" height="1.02" width="1.02" x="5" y="6"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="6" y="6"></rect><rect fill="#32d011" height="1.02" width="1.02" x="2" y="7"></rect><rect fill="#32d011" height="1.02" width="1.02" x="3" y="7"></rect><rect fill="#32d011" height="1.02" width="1.02" x="4" y="7"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="5" y="7"></rect><rect fill="#1f8f0a" height="1.02" width="1.02" x="6" y="7"></rect></svg>
+<div><p class="tier-name">Pixel</p><div class="price"><strong>$25</strong><span>/ month</span></div></div>
+<ul class="benefit-list"><li>Monthly day pass (stackable for up to 3 days)</li><li class="benefit-shared">Member-only events and workshops</li><li class="benefit-shared">Member group chat</li></ul>
+<button aria-label="Apply for Pixel" class="tier-cta" type="button">Apply</button>
+</aside>
+</section>
+<section aria-labelledby="faq-title" class="faq" id="questions"><div class="faq-lead"><h2 id="faq-title">Questions <em>&amp;</em> answers</h2><img alt="Concept rendering of the proposed Freedom Lab workspace" class="cover" src="freedom-lab-concept-render.jpg"/><span class="cover-caption">Concept rendering</span></div><div class="rows"><details class="" name="faq" open=""><summary><span aria-hidden="true" class="num">01</span><svg aria-hidden="true" class="symbol" viewbox="0 0 24 24"><path d="M3 10 12 3l9 7v11h-6v-7H9v7H3Z"></path></svg><span class="question">What is Freedom Lab?</span><span aria-hidden="true" class="cross"></span></summary><div class="answer"><p>We’re a community of freedom tech enthusiasts in New York City. For the past two years, we’ve hosted meetups and workshops around the city. Now we’re building a 24/7 coworking space and hackerspace of our own.</p></div></details><details class="" name="faq"><summary><span aria-hidden="true" class="num">02</span><svg aria-hidden="true" class="symbol" viewbox="0 0 24 24"><path d="M8 6 2 12l6 6m8-12 6 6-6 6M14 3l-4 18"></path></svg><span class="question">What is Freedom Tech?</span><span aria-hidden="true" class="cross"></span></summary><div class="answer"><p>Freedom tech gives you more control over your money, your data and how you communicate. We started as a Bitcoin meetup. Today we also teach people to run AI models on their own computers, use encrypted messaging and host their own services.</p><div class="tech-grid"><div><div aria-hidden="true" class="tech-icon">
+<svg fill="#32D011" viewbox="0 0 24 24">
+<path d="M23.638 14.904c-1.602 6.43-8.113 10.34-14.542 8.736C2.67 22.05-1.244 15.525.362 9.105 1.962 2.67 8.475-1.243 14.9.358c6.43 1.605 10.342 8.115 8.738 14.546zm-6.35-4.613c.24-1.59-.974-2.45-2.64-3.03l.54-2.153-1.315-.33-.525 2.107c-.345-.087-.705-.167-1.064-.25l.526-2.127-1.32-.33-.54 2.165c-.285-.067-.565-.132-.84-.2l-1.815-.45-.35 1.407s.975.225.955.236c.535.136.63.486.615.766l-1.477 5.92c-.075.166-.24.406-.614.314.015.02-.96-.24-.96-.24l-.66 1.51 1.71.426.93.242-.54 2.19 1.32.327.54-2.17c.36.1.705.19 1.05.273l-.51 2.154 1.32.33.545-2.19c2.24.427 3.93.257 4.64-1.774.57-1.637-.03-2.58-1.217-3.196.854-.193 1.5-.76 1.68-1.93h.01zm-3.01 4.22c-.404 1.64-3.157.75-4.05.53l.72-2.9c.896.23 3.757.67 3.33 2.37zm.41-4.24c-.37 1.49-2.662.735-3.405.55l.654-2.64c.744.18 3.137.52 2.75 2.084v.006z"></path>
+</svg>
+</div><span>Bitcoin</span></div><div><div aria-hidden="true" class="tech-icon">
+<img alt="" aria-hidden="true" class="tech-icon-img-nofilter" src="open-weight-ai-icon-fl.png"/>
+</div><span>Open-weight AI</span></div><div><div aria-hidden="true" class="tech-icon">
+<img alt="" aria-hidden="true" class="tech-icon-img-nofilter" src="open-source-agents-icon-fl.png"/>
+</div><span>Open-source agents</span></div><div><div aria-hidden="true" class="tech-icon">
+<svg fill="#32D011" viewbox="0 0 24 24">
+<path d="M12.504 0c-.155 0-.315.008-.48.021-4.226.333-3.105 4.807-3.17 6.298-.076 1.092-.3 1.953-1.05 3.02-.885 1.051-2.127 2.75-2.716 4.521-.278.832-.41 1.684-.287 2.489a.424.424 0 00-.11.135c-.26.268-.45.6-.663.839-.199.199-.485.267-.797.4-.313.136-.658.269-.864.68-.09.189-.136.394-.132.602 0 .199.027.4.055.536.058.399.116.728.04.97-.249.68-.28 1.145-.106 1.484.174.334.535.47.94.601.81.2 1.91.135 2.774.6.926.466 1.866.67 2.616.47.526-.116.97-.464 1.208-.946.587-.003 1.23-.269 2.26-.334.699-.058 1.574.267 2.577.2.025.134.063.198.114.333l.003.003c.391.778 1.113 1.132 1.884 1.071.771-.06 1.592-.536 2.257-1.306.631-.765 1.683-1.084 2.378-1.503.348-.199.629-.469.649-.853.023-.4-.2-.811-.714-1.376v-.097l-.003-.003c-.17-.2-.25-.535-.338-.926-.085-.401-.182-.786-.492-1.046h-.003c-.059-.054-.123-.067-.188-.135a.357.357 0 00-.19-.064c.431-1.278.264-2.55-.173-3.694-.533-1.41-1.465-2.638-2.175-3.483-.796-1.005-1.576-1.957-1.56-3.368.026-2.152.236-6.133-3.544-6.139zm.529 3.405h.013c.213 0 .396.062.584.198.19.135.33.332.438.533.105.259.158.459.166.724 0-.02.006-.04.006-.06v.105a.086.086 0 01-.004-.021l-.004-.024a1.807 1.807 0 01-.15.706.953.953 0 01-.213.335.71.71 0 00-.088-.042c-.104-.045-.198-.064-.284-.133a1.312 1.312 0 00-.22-.066c.05-.06.146-.133.183-.198.053-.128.082-.264.088-.402v-.02a1.21 1.21 0 00-.061-.4c-.045-.134-.101-.2-.183-.333-.084-.066-.167-.132-.267-.132h-.016c-.093 0-.176.03-.262.132a.8.8 0 00-.205.334 1.18 1.18 0 00-.09.4v.019c.002.089.008.179.02.267-.193-.067-.438-.135-.607-.202a1.635 1.635 0 01-.018-.2v-.02a1.772 1.772 0 01.15-.768c.082-.22.232-.406.43-.533a.985.985 0 01.594-.2zm-2.962.059h.036c.142 0 .27.048.399.135.146.129.264.288.344.465.09.199.14.4.153.667v.004c.007.134.006.2-.002.266v.08c-.03.007-.056.018-.083.024-.152.055-.274.135-.393.2.012-.09.013-.18.003-.267v-.015c-.012-.133-.04-.2-.082-.333a.613.613 0 00-.166-.267.248.248 0 00-.183-.064h-.021c-.071.006-.13.04-.186.132a.552.552 0 00-.12.27.944.944 0 00-.023.33v.015c.012.135.037.2.08.334.046.134.098.2.166.268.01.009.02.018.034.024-.07.057-.117.07-.176.136a.304.304 0 01-.131.068 2.62 2.62 0 01-.275-.402 1.772 1.772 0 01-.155-.667 1.759 1.759 0 01.08-.668 1.43 1.43 0 01.283-.535c.128-.133.26-.2.418-.2zm1.37 1.706c.332 0 .733.065 1.216.399.293.2.523.269 1.052.468h.003c.255.136.405.266.478.399v-.131a.571.571 0 01.016.47c-.123.31-.516.643-1.063.842v.002c-.268.135-.501.333-.775.465-.276.135-.588.292-1.012.267a1.139 1.139 0 01-.448-.067 3.566 3.566 0 01-.322-.198c-.195-.135-.363-.332-.612-.465v-.005h-.005c-.4-.246-.616-.512-.686-.71-.07-.268-.005-.47.193-.6.224-.135.38-.271.483-.336.104-.074.143-.102.176-.131h.002v-.003c.169-.202.436-.47.839-.601.139-.036.294-.065.466-.065zm2.8 2.142c.358 1.417 1.196 3.475 1.735 4.473.286.534.855 1.659 1.102 3.024.156-.005.33.018.513.064.646-1.671-.546-3.467-1.089-3.966-.22-.2-.232-.335-.123-.335.59.534 1.365 1.572 1.646 2.757.13.535.16 1.104.021 1.67.067.028.135.06.205.067 1.032.534 1.413.938 1.23 1.537v-.002c-.06.194-.24.4-.615.468-.046.464-.27.86-.595 1.197l.003.005c-.187.191-.449.383-.703.536-.323.2-.617.336-.91.469-.634.27-1.037.467-1.3.668-.263.2-.466.467-.58.668-.22.4-.184.72.072 1.004.166.2.397.336.6.468.208.135.4.2.548.266.12.06.192.063.24.135.593-.995.986-2.064 1.36-3.2.376-1.136.712-2.335.926-3.603.073-.455.153-.655.105-1.104-.38-.2-.872-.534-1.274-.87-.404-.27-.777-.603-1.097-.803-.32-.2-.534-.266-.614-.333-.079-.064-.094-.2.04-.465.134-.266.64-.735 1.206-.939.478-.2.856-.266 1.21-.4v-.003c.226-.466.325-.933.237-1.406-.087-.467-.304-.93-.612-1.335-.498-.665-1.137-1.212-1.59-1.535-.037-.067-.085-.135-.097-.2-.065-.136-.17-.537-.143-.668zm-2.166.808c.058 0 .118.01.18.03.119.04.225.105.313.2.172.133.247.4.25.6v.003c.034.199.043.401.023.6-.267.067-.474.267-.6.398l-.003.003c-.094.068-.163.2-.282.2h-.017c-.134-.064-.232-.2-.322-.334a1.443 1.443 0 01-.174-.468v-.003a1.457 1.457 0 01-.011-.6c.038-.2.1-.334.235-.467a.56.56 0 01.406-.162z"></path>
+</svg>
+</div><span>Linux</span></div><div><div aria-hidden="true" class="tech-icon">
+<img alt="" class="tech-icon-img-nofilter" src="nostr_logo-fl.png"/>
+</div><span>Nostr</span></div><div><div aria-hidden="true" class="tech-icon">
+<img alt="" class="tech-icon-img-nofilter" src="Signal_logo.svg"/>
+</div><span>Encrypted messaging</span></div><div><div aria-hidden="true" class="tech-icon">
+<img alt="" class="tech-icon-img-nofilter" src="tor_logo.png"/>
+</div><span>Tor</span></div><div><div aria-hidden="true" class="tech-icon">
+<img alt="" class="tech-icon-img-nofilter" src="Start9_logo.svg"/>
+</div><span>Self-hosting</span></div><div><div aria-hidden="true" class="tech-icon">
+<img alt="" class="tech-icon-img-nofilter" src="bitaxe_logo.png"/>
+</div><span>Open-source hardware</span></div></div></div></details><details class="" name="faq"><summary><span aria-hidden="true" class="num">03</span><svg aria-hidden="true" class="symbol" viewbox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0M15 10a3 3 0 1 0-6 0 3 3 0 1 0 6 0"></path></svg><span class="question">Where will the coworking space and hackerspace be?</span><span aria-hidden="true" class="cross"></span></summary><div class="answer"><p>Our first choice is <a href="https://www.selectofficesuites.com/office-space-for-rent-flatiron-district-new-york-city/" rel="noopener noreferrer" target="_blank">Select Office Suites in Manhattan’s Flatiron District ↗</a>. They have offices across several floors, so we could start small and expand in the same building.</p><p>Over the next six weeks, we’ll ask members and potential partner organizations what they need. Deposits will help us decide how much space to rent. We haven’t set an opening date yet.</p></div></details><details class="" name="faq"><summary><span aria-hidden="true" class="num">04</span><svg aria-hidden="true" class="symbol" viewbox="0 0 24 24"><path d="M2 5h20v10H2ZM9 15v4m6-4v4M6 19h12"></path></svg><span class="question">Tell me more about the space.</span><span aria-hidden="true" class="cross"></span></summary><div class="answer"><p>We’re aiming to start with a six- to eight-person office with shared desks and expand from there. We want it to work just as well for a day of focused work as it does for building and testing hardware. What would you put in the room first?</p><figure><img alt="Concept for the Freedom Lab workspace with shared desks, computers and a project area" src="freedom-lab-concept-render.jpg"/><figcaption>Concept rendering · Layout and equipment are still open for member feedback.</figcaption></figure></div></details><details class="" name="faq"><summary><span aria-hidden="true" class="num">05</span><svg aria-hidden="true" class="symbol" viewbox="0 0 24 24"><path d="M4 5h16v16H4ZM4 10h16M8 3v4m8-4v4M8 14h3"></path></svg><span class="question">How often will we meet?</span><span aria-hidden="true" class="cross"></span></summary><div class="answer"><p>We’re aiming for at least one meetup a week, every Tuesday, with special members-only events throughout the year.</p></div></details><details class="" name="faq"><summary><span aria-hidden="true" class="num">06</span><svg aria-hidden="true" class="symbol" viewbox="0 0 24 24"><path d="M3 3h9l10 10-9 9L3 12ZM8 8h.1"></path></svg><span class="question">What is founding member pricing?</span><span aria-hidden="true" class="cross"></span></summary><div class="answer"><p>To thank the people helping us open the space, we’re offering a lower monthly rate. You’ll keep your founding rate for as long as you stay a member, even if prices go up for new members.</p></div></details><details class="extra" name="faq"><summary><span aria-hidden="true" class="num">07</span><svg aria-hidden="true" class="symbol" viewbox="0 0 24 24"><path d="M2 5h20v14H2ZM2 10h20M6 15h4"></path></svg><span class="question">What does my deposit cover?<span class="tag">Suggested</span></span><span aria-hidden="true" class="cross"></span></summary><div class="answer"><p>Your deposit covers your first month. You won’t pay again when your membership starts. Monthly card billing begins one calendar month after activation.</p></div></details><details class="extra" name="faq"><summary><span aria-hidden="true" class="num">08</span><svg aria-hidden="true" class="symbol" viewbox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 7M4 5v6h6"></path></svg><span class="question">Can I get my deposit back?<span class="tag">Suggested</span></span><span aria-hidden="true" class="cross"></span></summary><div class="answer"><p>Yes. Cancel before your membership starts for a full refund. After activation, your deposit covers the first month. Cancel before your next renewal to avoid another charge.</p></div></details><details class="extra" name="faq"><summary><span aria-hidden="true" class="num">09</span><svg aria-hidden="true" class="symbol" viewbox="0 0 24 24"><path d="M3 13a9 9 0 1 1 18 0 9 9 0 1 1-18 0M12 7v6l4 2"></path></svg><span class="question">Which memberships include 24/7 access?<span class="tag">Suggested</span></span><span aria-hidden="true" class="cross"></span></summary><div class="answer"><p>Torch and Fire include 24/7 access. Spark includes two coworking days a week. Pixel includes a monthly day pass, and you can save up to three passes.</p></div></details></div></section><section aria-labelledby="amenities-title" class="member-amenities" id="amenities">
+<h2 id="amenities-title">Amenities</h2>
+<p class="amenity-subtitle">The building we’re considering offers these amenities:</p>
+<svg aria-hidden="true" class="amenity-symbols"><symbol id="icon-staff" viewbox="0 0 24 24"><circle cx="8" cy="7" r="3"></circle><circle cx="17" cy="8.5" r="2.5"></circle><path d="M2.5 21c.5-4.4 2.3-6.5 5.5-6.5s5 2.1 5.5 6.5M13.5 15.5c.9-.7 2-1 3.3-1 2.8.2 4.2 2.3 4.7 6.5"></path></symbol><symbol id="icon-refreshments" viewbox="0 0 24 24"><path d="M5 9h12v6a5 5 0 0 1-5 5h-2a5 5 0 0 1-5-5V9Z"></path><path d="M17 11h1.5a2.5 2.5 0 0 1 0 5H17M8 3.5c0 1.3 1 1.5 1 2.7M12 3.5c0 1.3 1 1.5 1 2.7"></path></symbol><symbol id="icon-technology" viewbox="0 0 24 24"><rect height="6" rx="2" width="16" x="4" y="14"></rect><path d="M7 17h.01M11 17h.01M6 10a9 9 0 0 1 12 0M9 12a4.8 4.8 0 0 1 6 0"></path></symbol><symbol id="icon-facility" viewbox="0 0 24 24"><path d="M4 21V7l8-4 8 4v14M8 10h2m4 0h2m-8 4h2m4 0h2M8 21v-4h8v4"></path></symbol><symbol id="icon-open" viewbox="0 0 24 24"><circle cx="10" cy="12" r="8"></circle><path d="M10 7v5l3 2M18 4h3v16h-3"></path></symbol></svg>
+<div class="amenity-modules">
+<article class="amenity-module"><svg aria-hidden="true" class="amenity-icon"><use href="#icon-open"></use></svg><h3>24/7 Access</h3><p>Building access, heating, and air conditioning are available around the clock.</p><span class="amenity-qualifier">Full-time members</span></article>
+<article class="amenity-module"><svg aria-hidden="true" class="amenity-icon"><use href="#icon-staff"></use></svg><h3>Building staff</h3><p>Reception, IT, and management staff are on site to keep the workday running smoothly.</p></article>
+<article class="amenity-module"><svg aria-hidden="true" class="amenity-icon"><use href="#icon-refreshments"></use></svg><h3>Refreshments</h3><p>Fresh coffee, fruit-infused water, seltzer on tap, and a stocked wine bar are available.</p></article>
+<article class="amenity-module"><svg aria-hidden="true" class="amenity-icon"><use href="#icon-technology"></use></svg><h3>Technology</h3><p>Redundant fiber and building-wide Wi-Fi include dedicated bandwidth and secure network options.</p></article>
+<article class="amenity-module"><svg aria-hidden="true" class="amenity-icon"><use href="#icon-facility"></use></svg><h3>Facility Services</h3><p>An attended lobby, café, lounges, housekeeping, and maintenance keep the space ready to use.</p></article>
+</div>
+<p class="amenity-source">Amenity details: <a href="https://www.selectofficesuites.com/office-space-for-rent-flatiron-district-new-york-city/" rel="noopener noreferrer" target="_blank">Select Office Suites — Flatiron</a>.</p>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="footer-social">
+<a aria-label="Email" class="footer-social-link" href="https://freedomlab.nyc/contact/">
+<svg aria-hidden="true" class="footer-social-svg" fill="currentColor" viewbox="0 0 24 24">
+<path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"></path>
+</svg>
+</a>
+<a aria-label="Nostr" class="footer-social-link" href="https://primal.net/p/nprofile1qqsrzwgcg39ck26lc3e2yfjhntgcecnlgy9evsuxrfsxx6p46r5s3pgzdvhyj" rel="noopener noreferrer" target="_blank">
+<span aria-hidden="true" class="footer-social-icon footer-social-icon-nostr"></span>
+</a>
+<a aria-label="X" class="footer-social-link" href="https://x.com/freedomlabnyc" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="footer-social-svg" fill="currentColor" viewbox="0 0 24 24">
+<path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+</svg>
+</a>
+<a aria-label="LinkedIn" class="footer-social-link" href="https://www.linkedin.com/company/freedom-lab-nyc/" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" class="footer-social-svg" fill="currentColor" viewbox="0 0 24 24">
+<path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+</svg>
+</a>
+<a aria-label="Onion Site" class="footer-social-link" href="https://freedomlab.nyc/onion/">
+<span aria-hidden="true" class="footer-social-icon footer-social-icon-onion"></span>
+</a>
+</div>
+</footer>
+
+<dialog><form method="dialog"><h2>Design preview</h2><p>Applications and deposits are disabled here.</p><button>Close</button></form></dialog><script src="nav.js"></script><script src="review.js"></script></body>
+</html>
