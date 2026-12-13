@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-13T10:36:26Z",
+  "checked_at": "2026-12-13T16:37:07Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-13T10:36:06.252591+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-13T16:36:09.448334+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -23,7 +23,7 @@
       "name": "ARKET",
       "source": "https://www.arket.com/en/",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-11T16:36+00:00: Page HTTP 403."
+      "note": "Page HTTP 403."
     },
     {
       "name": "ASKET",
@@ -34,8 +34,8 @@
     {
       "name": "Carhartt",
       "source": "https://www.carhartt.com/c/black-friday",
-      "status": "ambiguous",
-      "note": "Campaign or discount wording found; no verified general terms."
+      "status": "stale_evidence",
+      "note": "Rendered check failed. Last public offer observation: 2026-12-07. Current terms unverified. Prior advertisement: Observed 2026-12-07T04:36:27.651792+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
     },
     {
       "name": "Carhartt WIP",
@@ -47,19 +47,19 @@
       "name": "COS",
       "source": "https://www.cos.com/en-us/black-friday",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-11T10:36+00:00: Page HTTP 403."
+      "note": "Page HTTP 403."
     },
     {
       "name": "Hawes & Curtis",
       "source": "https://www.hawesandcurtis.com/sale",
-      "status": "ambiguous",
-      "note": "Campaign or discount wording found; no verified general terms."
+      "status": "stale_evidence",
+      "note": "Rendered check failed. Last public offer observation: 2026-12-01. Current terms unverified. Prior advertisement: Observed 2026-12-01T04:36:16.860821+00:00 · Black Friday sale: up to 60% off sale styles, not a uniform discount."
     },
     {
       "name": "Helmut Lang",
       "source": "https://www.helmutlang.com/sale/",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-11T10:36+00:00: Page HTTP 403."
+      "note": "Page HTTP 403."
     },
     {
       "name": "Industry of All Nations",
@@ -71,7 +71,7 @@
       "name": "Massimo Dutti",
       "source": "https://www.massimodutti.com/us/",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-11T10:36+00:00: Page HTTP 403."
+      "note": "Page HTTP 403."
     },
     {
       "name": "PRM",
@@ -89,7 +89,7 @@
       "name": "Saks Fifth Avenue",
       "source": "https://www.saksfifthavenue.com/c/content/black-friday",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-11T10:36+00:00: Robots HTTP 403."
+      "note": "Robots HTTP 403."
     },
     {
       "name": "Sandro",
@@ -107,7 +107,7 @@
       "name": "SSENSE",
       "source": "https://www.ssense.com/en-us/men/sale",
       "status": "blocked",
-      "note": "Not rechecked during retry delay. Last check 2026-12-11T10:36+00:00: Robots HTTP 403."
+      "note": "Robots HTTP 403."
     },
     {
       "name": "The Frankie Shop",
