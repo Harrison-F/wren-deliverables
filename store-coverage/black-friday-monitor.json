@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-13T22:36:27Z",
+  "checked_at": "2026-12-14T04:36:26Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-13T22:36:07.744994+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-14T04:36:07.330762+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -34,8 +34,8 @@
     {
       "name": "Carhartt",
       "source": "https://www.carhartt.com/c/black-friday",
-      "status": "stale_evidence",
-      "note": "Not rechecked during retry delay. Last check 2026-12-13T16:36+00:00: Rendered check failed. Last public offer observation: 2026-12-07. Current terms unverified. Prior advertisement: Observed 2026-12-07T04:36:27.651792+00:00 · Black Friday: hoodies up to 40% off; footwear, socks, gloves and pet gear advertised at 25% off."
+      "status": "ambiguous",
+      "note": "Campaign or discount wording found; no verified general terms."
     },
     {
       "name": "Carhartt WIP",
@@ -52,8 +52,8 @@
     {
       "name": "Hawes & Curtis",
       "source": "https://www.hawesandcurtis.com/sale",
-      "status": "stale_evidence",
-      "note": "Not rechecked during retry delay. Last check 2026-12-13T16:36+00:00: Rendered check failed. Last public offer observation: 2026-12-01. Current terms unverified. Prior advertisement: Observed 2026-12-01T04:36:16.860821+00:00 · Black Friday sale: up to 60% off sale styles, not a uniform discount."
+      "status": "ambiguous",
+      "note": "Campaign or discount wording found; no verified general terms."
     },
     {
       "name": "Helmut Lang",
