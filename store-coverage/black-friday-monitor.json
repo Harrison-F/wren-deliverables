@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-27T16:36:26Z",
+  "checked_at": "2026-12-27T22:36:26Z",
   "stores": [
     {
       "name": "A.P.C.",
       "source": "https://www.apc-us.com/",
       "status": "verified_offer",
-      "note": "Observed 2026-12-27T16:36:07.333250+00:00 · New sale selections advertised for women and men; no general percentage verified."
+      "note": "Observed 2026-12-27T22:36:05.257321+00:00 · New sale selections advertised for women and men; no general percentage verified."
     },
     {
       "name": "Abercrombie",
@@ -16,8 +16,8 @@
     {
       "name": "Arc’teryx",
       "source": "https://arcteryx.com/us/en",
-      "status": "stale_evidence",
-      "note": "Not rechecked during retry delay. Last check 2026-12-27T10:36+00:00: Network or TLS request failed. Last public offer observation: 2026-11-30. Current terms unverified. Prior advertisement: Observed 2026-11-30T16:36:07.275020+00:00 · Black Friday sale: up to 40% off select gear, not a uniform discount."
+      "status": "no_verified_offer",
+      "note": "No general promotion verified on the checked public page."
     },
     {
       "name": "ARKET",
